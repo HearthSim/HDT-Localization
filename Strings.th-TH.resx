@@ -3428,37 +3428,37 @@
     <value>ต้องใช้ HDT v{0}: &lt;0&gt;อัปเดตตอนนี้&lt;/0&gt;</value>
   </data>
   <data name="BobsBuddyStatusMessage_NotEnoughData" xml:space="preserve">
-    <value>Could not get accurate results</value>
+    <value>ไม่สามารถคำนวณผลที่แม่นยำได้</value>
   </data>
   <data name="BobsBuddyStatusMessage_WaitingForTeammates" xml:space="preserve">
-    <value>Waiting For Teammates...</value>
+    <value>กำลังรอเพื่อนร่วมทีม...</value>
   </data>
   <data name="BobsBuddyStatusMessage_WaitingForCombat" xml:space="preserve">
-    <value>Waiting For Combat...</value>
+    <value>กำลังรอการต่อสู้...</value>
   </data>
   <data name="BobsBuddyStatusMessage_CurrentCombat" xml:space="preserve">
-    <value>Current Combat</value>
+    <value>การต่อสู้ปัจจุบัน</value>
   </data>
   <data name="BobsBuddyStatusMessage_ShowCurrentCombat" xml:space="preserve">
-    <value>Show Current Combat</value>
+    <value>แสดงการต่อสู้ปัจจุบัน</value>
   </data>
   <data name="BobsBuddyStatusMessage_PreviousCombat" xml:space="preserve">
-    <value>Previous Combat</value>
+    <value>การต่อสู้ก่อนหน้า</value>
   </data>
   <data name="BobsBuddyStatusMessage_ShowPreviousCombat" xml:space="preserve">
-    <value>Show Previous Combat</value>
+    <value>แสดงการต่อสู้ก่อนหน้า</value>
   </data>
   <data name="BobsBuddyStatusMessage_CurrentCombatPartial" xml:space="preserve">
-    <value>Current Combat (1 Player Not Seen)</value>
+    <value>การต่อสู้ปัจจุบัน (ไม่เห็นผู้เล่น 1 คน)</value>
   </data>
   <data name="BobsBuddyStatusMessage_ShowCurrentCombatPartial" xml:space="preserve">
-    <value>Show Current Combat (1 Player Not Seen)</value>
+    <value>แสดงการต่อสู้ปัจจุบัน (ไม่เห็นผู้เล่น 1 คน)</value>
   </data>
   <data name="BobsBuddyStatusMessage_PreviousCombatPartial" xml:space="preserve">
-    <value>Previous Combat (1 Player Not Seen)</value>
+    <value>การต่อสู้ก่อนหน้า (ไม่เห็นผู้เล่น 1 คน)</value>
   </data>
   <data name="BobsBuddyStatusMessage_ShowPreviousCombatPartial" xml:space="preserve">
-    <value>Show Previous Combat (1 Player Not Seen)</value>
+    <value>แสดงการต่อสู้ก่อนหน้า (ไม่เห็นผู้เล่น 1 คน)</value>
   </data>
   <data name="BobsBuddyPanel_Label_Lethal" xml:space="preserve">
     <value>สังหาร</value>
@@ -3482,7 +3482,7 @@
     <value>Learn more.</value>
   </data>
   <data name="BobsBuddyStatusMessage_UnknownCards" xml:space="preserve">
-    <value>Found unknown cards</value>
+    <value>พบการ์ดที่ไม่รู้จัก</value>
   </data>
   <data name="CardTooltip_Label_CreatedBy" xml:space="preserve">
     <value>Created by</value>
@@ -3614,7 +3614,7 @@
     <value>United in Stormwind:</value>
   </data>
   <data name="BobsBuddyStatusMessage_AwaitingShopping" xml:space="preserve">
-    <value>Awaiting Shopping Phase</value>
+    <value>กำลังรอเฟสจับจ่าย</value>
   </data>
   <data name="LinkOpponentDeck_Panel_Title" xml:space="preserve">
     <value>Know your opponent's deck?</value>
@@ -4109,7 +4109,7 @@
     <value>ซ่อนสถิติฮีโร่</value>
   </data>
   <data name="BobsBuddyStatusMessage_UnsupportedCards" xml:space="preserve">
-    <value>Found unsupported cards</value>
+    <value>พบการ์ดที่ไม่รองรับ</value>
   </data>
   <data name="Enum_DeckPanel_ETCBand" xml:space="preserve">
     <value>E.T.C.'s Band</value>
@@ -4130,7 +4130,7 @@
     <value>Festival of Legends</value>
   </data>
   <data name="BobsBuddyStatusMessage_UnsupportedInteraction" xml:space="preserve">
-    <value>Unsupported Interaction</value>
+    <value>การโต้ตอบที่ไม่รองรับ</value>
   </data>
   <data name="Enum_DeckType_Twist" xml:space="preserve">
     <value>Twist</value>
@@ -4301,16 +4301,16 @@
     <value>Spells</value>
   </data>
   <data name="BobsBuddyStatusMessage_ShowFinalCombat" xml:space="preserve">
-    <value>Show Final Combat</value>
+    <value>แสดงการต่อสู้ครั้งสุดท้าย</value>
   </data>
   <data name="BobsBuddyStatusMessage_FinalCombat" xml:space="preserve">
-    <value>Final Combat</value>
+    <value>การต่อสู้ครั้งสุดท้าย</value>
   </data>
   <data name="BobsBuddyStatusMessage_ShowFinalCombatPartial" xml:space="preserve">
-    <value>Show Final Combat (1 Player Not Seen)</value>
+    <value>แสดงการต่อสู้ครั้งสุดท้าย (ไม่เห็นผู้เล่น 1 คน)</value>
   </data>
   <data name="BobsBuddyStatusMessage_FinalCombatPartial" xml:space="preserve">
-    <value>Final Combat (1 Player Not Seen)</value>
+    <value>การต่อสู้ครั้งสุดท้าย (ไม่เห็นผู้เล่น 1 คน)</value>
   </data>
   <data name="BattlegroundsPreLobby_TrialsRemaining_Tooltip" xml:space="preserve">
     <value>ลองใช้โอเวอร์เลย์ Tier7 ได้ฟรีในจำนวนเกมที่จำกัด และเราจะมอบจำนวนเพิ่มเติมให้คุณเป็นระยะ ๆ</value>
