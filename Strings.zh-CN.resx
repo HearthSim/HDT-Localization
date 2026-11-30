@@ -471,8 +471,8 @@
   <data name="Options_DeckWindows_CheckBox_HsForeground" xml:space="preserve">
     <value>只在炉石传说窗口活跃时</value>
   </data>
-  <data name="Options_DeckWindows_CheckBox_BattlegroundsMechanic" xml:space="preserve">
-    <value>酒馆战棋机制（畸变/神明）</value>
+  <data name="Options_DeckWindows_CheckBox_BattlegroundsSessionRecap" xml:space="preserve">
+    <value>Battlegrounds Session Recap</value>
   </data>
   <data name="Options_DeckWindows_CheckBox_CardTooltips" xml:space="preserve">
     <value>显示卡牌信息</value>
@@ -3760,6 +3760,9 @@
   <data name="Battlegrounds_Session_Header_Label_Latest_Games" xml:space="preserve">
     <value>最近的对局</value>
   </data>
+  <data name="Battlegrounds_Session_Header_Label_LeaderboardRatings" xml:space="preserve">
+    <value>Leaderboard Ratings</value>
+  </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowSessionRecap" xml:space="preserve">
     <value>启用时段回顾内嵌</value>
   </data>
@@ -3771,6 +3774,9 @@
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowLatestGames" xml:space="preserve">
     <value>显示本次会话中玩过的最新对局</value>
+  </data>
+  <data name="Options_Overlay_Battlegrounds_CheckBox_ShowLeaderboardRatings" xml:space="preserve">
+    <value>Show list of leaderboard ratings</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowExternalWindow" xml:space="preserve">
     <value>显示对局回顾窗口</value>
@@ -3858,6 +3864,9 @@
   </data>
   <data name="Battlegrounds_Session_Text_WaitingNextGame" xml:space="preserve">
     <value>等待下次对局</value>
+  </data>
+  <data name="Battlegrounds_Session_Text_WaitingHeroPicks" xml:space="preserve">
+    <value>Waiting for hero picks</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowSessionRecapBetweenGames" xml:space="preserve">
     <value>在对局之间显示时段回顾的内嵌窗口</value>
