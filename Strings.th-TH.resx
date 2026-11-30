@@ -471,8 +471,8 @@
   <data name="Options_DeckWindows_CheckBox_HsForeground" xml:space="preserve">
     <value>Only if HS in foreground</value>
   </data>
-  <data name="Options_DeckWindows_CheckBox_BattlegroundsMechanic" xml:space="preserve">
-    <value>กลไก Battlegrounds (Anomaly/Deity)</value>
+  <data name="Options_DeckWindows_CheckBox_BattlegroundsSessionRecap" xml:space="preserve">
+    <value>สรุปเซสชัน Battlegrounds</value>
   </data>
   <data name="Options_DeckWindows_CheckBox_CardTooltips" xml:space="preserve">
     <value>Card tooltips</value>
@@ -2984,6 +2984,15 @@
   <data name="Banner_PluginsDeprecation" xml:space="preserve">
     <value>ปลั๊กอินจะหยุดทำงานใน Hearthstone Deck Tracker ในวันที่ 30 พฤศจิกายน 2026 &lt;0&gt;เรียนรู้เพิ่มเติม&lt;/0&gt;</value>
   </data>
+  <data name="Banner_PluginsRemoved" xml:space="preserve">
+    <value>เพื่อความปลอดภัยของ Hearthstone Deck Tracker ปลั๊กอินจะไม่ได้รับการสนับสนุนอีกต่อไป &lt;0&gt;เรียนรู้เพิ่มเติม&lt;/0&gt;</value>
+  </data>
+  <data name="Banner_PluginsRemoved_SomeMigrated" xml:space="preserve">
+    <value>ปลั๊กอินบางส่วนที่คุณมีอยู่ได้ถูกย้ายไปยังฟีเจอร์ที่เกี่ยวข้องใน Hearthstone Deck Tracker แล้ว &lt;0&gt;เรียนรู้เพิ่มเติม&lt;/0&gt;</value>
+  </data>
+  <data name="Banner_PluginsRemoved_AllMigrated" xml:space="preserve">
+    <value>ปลั๊กอินที่คุณมีอยู่ได้ถูกย้ายไปยังฟีเจอร์ที่เกี่ยวข้องใน Hearthstone Deck Tracker แล้ว &lt;0&gt;เรียนรู้เพิ่มเติม&lt;/0&gt;</value>
+  </data>
   <data name="Options_HSReplay_Account_LoginPrompt1" xml:space="preserve">
     <value>Login to claim your replays and enable all HSReplay.net features.</value>
   </data>
@@ -3316,6 +3325,9 @@
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowTurnCounter" xml:space="preserve">
     <value>Show turn counter</value>
   </data>
+  <data name="Options_Overlay_Battlegrounds_CheckBox_ShowApmCounter" xml:space="preserve">
+    <value>แสดงจำนวนการกระทำต่อนาที (APM)</value>
+  </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_LeaderboardTierAndTribe" xml:space="preserve">
     <value>แสดงระดับโรงเตี๊ยมและประเภทมินเนี่ยนหลักข้างกระดานผู้นำ</value>
   </data>
@@ -3330,6 +3342,9 @@
   </data>
   <data name="Overlay_Battlegrounds_Turn_Counter" xml:space="preserve">
     <value>Turn {0}</value>
+  </data>
+  <data name="Overlay_Battlegrounds_Apm_Counter" xml:space="preserve">
+    <value>{0} APM</value>
   </data>
   <data name="Toast_Battlegrounds_Compare_Heroes" xml:space="preserve">
     <value>Compare Heroes</value>
@@ -3428,37 +3443,37 @@
     <value>ต้องใช้ HDT v{0}: &lt;0&gt;อัปเดตตอนนี้&lt;/0&gt;</value>
   </data>
   <data name="BobsBuddyStatusMessage_NotEnoughData" xml:space="preserve">
-    <value>Could not get accurate results</value>
+    <value>ไม่สามารถคำนวณผลที่แม่นยำได้</value>
   </data>
   <data name="BobsBuddyStatusMessage_WaitingForTeammates" xml:space="preserve">
-    <value>Waiting For Teammates...</value>
+    <value>กำลังรอเพื่อนร่วมทีม...</value>
   </data>
   <data name="BobsBuddyStatusMessage_WaitingForCombat" xml:space="preserve">
-    <value>Waiting For Combat...</value>
+    <value>กำลังรอการต่อสู้...</value>
   </data>
   <data name="BobsBuddyStatusMessage_CurrentCombat" xml:space="preserve">
-    <value>Current Combat</value>
+    <value>การต่อสู้ปัจจุบัน</value>
   </data>
   <data name="BobsBuddyStatusMessage_ShowCurrentCombat" xml:space="preserve">
-    <value>Show Current Combat</value>
+    <value>แสดงการต่อสู้ปัจจุบัน</value>
   </data>
   <data name="BobsBuddyStatusMessage_PreviousCombat" xml:space="preserve">
-    <value>Previous Combat</value>
+    <value>การต่อสู้ก่อนหน้า</value>
   </data>
   <data name="BobsBuddyStatusMessage_ShowPreviousCombat" xml:space="preserve">
-    <value>Show Previous Combat</value>
+    <value>แสดงการต่อสู้ก่อนหน้า</value>
   </data>
   <data name="BobsBuddyStatusMessage_CurrentCombatPartial" xml:space="preserve">
-    <value>Current Combat (1 Player Not Seen)</value>
+    <value>การต่อสู้ปัจจุบัน (ไม่เห็นผู้เล่น 1 คน)</value>
   </data>
   <data name="BobsBuddyStatusMessage_ShowCurrentCombatPartial" xml:space="preserve">
-    <value>Show Current Combat (1 Player Not Seen)</value>
+    <value>แสดงการต่อสู้ปัจจุบัน (ไม่เห็นผู้เล่น 1 คน)</value>
   </data>
   <data name="BobsBuddyStatusMessage_PreviousCombatPartial" xml:space="preserve">
-    <value>Previous Combat (1 Player Not Seen)</value>
+    <value>การต่อสู้ก่อนหน้า (ไม่เห็นผู้เล่น 1 คน)</value>
   </data>
   <data name="BobsBuddyStatusMessage_ShowPreviousCombatPartial" xml:space="preserve">
-    <value>Show Previous Combat (1 Player Not Seen)</value>
+    <value>แสดงการต่อสู้ก่อนหน้า (ไม่เห็นผู้เล่น 1 คน)</value>
   </data>
   <data name="BobsBuddyPanel_Label_Lethal" xml:space="preserve">
     <value>สังหาร</value>
@@ -3482,7 +3497,7 @@
     <value>Learn more.</value>
   </data>
   <data name="BobsBuddyStatusMessage_UnknownCards" xml:space="preserve">
-    <value>Found unknown cards</value>
+    <value>พบการ์ดที่ไม่รู้จัก</value>
   </data>
   <data name="CardTooltip_Label_CreatedBy" xml:space="preserve">
     <value>Created by</value>
@@ -3614,7 +3629,7 @@
     <value>United in Stormwind:</value>
   </data>
   <data name="BobsBuddyStatusMessage_AwaitingShopping" xml:space="preserve">
-    <value>Awaiting Shopping Phase</value>
+    <value>กำลังรอเฟสจับจ่าย</value>
   </data>
   <data name="LinkOpponentDeck_Panel_Title" xml:space="preserve">
     <value>Know your opponent's deck?</value>
@@ -3745,6 +3760,9 @@
   <data name="Battlegrounds_Session_Header_Label_Latest_Games" xml:space="preserve">
     <value>เกมล่าสุด</value>
   </data>
+  <data name="Battlegrounds_Session_Header_Label_LeaderboardRatings" xml:space="preserve">
+    <value>คะแนนตารางจัดอันดับ</value>
+  </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowSessionRecap" xml:space="preserve">
     <value>Enable session recap overlay</value>
   </data>
@@ -3752,10 +3770,13 @@
     <value>Show banned minion types</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowMMR" xml:space="preserve">
-    <value>Show start and current MMR</value>
+    <value>แสดงเรตติ้งเริ่มต้นและปัจจุบัน (MMR)</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowLatestGames" xml:space="preserve">
     <value>Show latest games played this session</value>
+  </data>
+  <data name="Options_Overlay_Battlegrounds_CheckBox_ShowLeaderboardRatings" xml:space="preserve">
+    <value>แสดงรายการคะแนนตารางจัดอันดับ</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowExternalWindow" xml:space="preserve">
     <value>Show session recap window</value>
@@ -3809,7 +3830,7 @@
     <value>Resetting the session will clear the Latest Games list and set the Start MMR to match your current MMR.</value>
   </data>
   <data name="Battlegrounds_Session_Games_Text_EmptyState2" xml:space="preserve">
-    <value>{0} เกมล่าสุดจะปรากฏที่นี่</value>
+    <value>เกมล่าสุด {0} เกมจะปรากฏที่นี่</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_Confirmation_Reset" xml:space="preserve">
     <value>Reset</value>
@@ -3843,6 +3864,9 @@
   </data>
   <data name="Battlegrounds_Session_Text_WaitingNextGame" xml:space="preserve">
     <value>กำลังรอเกมถัดไป</value>
+  </data>
+  <data name="Battlegrounds_Session_Text_WaitingHeroPicks" xml:space="preserve">
+    <value>กำลังรอการเลือกฮีโร่</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowSessionRecapBetweenGames" xml:space="preserve">
     <value>Show session recap between games</value>
@@ -4109,7 +4133,7 @@
     <value>ซ่อนสถิติฮีโร่</value>
   </data>
   <data name="BobsBuddyStatusMessage_UnsupportedCards" xml:space="preserve">
-    <value>Found unsupported cards</value>
+    <value>พบการ์ดที่ไม่รองรับ</value>
   </data>
   <data name="Enum_DeckPanel_ETCBand" xml:space="preserve">
     <value>E.T.C.'s Band</value>
@@ -4130,7 +4154,7 @@
     <value>Festival of Legends</value>
   </data>
   <data name="BobsBuddyStatusMessage_UnsupportedInteraction" xml:space="preserve">
-    <value>Unsupported Interaction</value>
+    <value>การโต้ตอบที่ไม่รองรับ</value>
   </data>
   <data name="Enum_DeckType_Twist" xml:space="preserve">
     <value>Twist</value>
@@ -4301,16 +4325,16 @@
     <value>Spells</value>
   </data>
   <data name="BobsBuddyStatusMessage_ShowFinalCombat" xml:space="preserve">
-    <value>Show Final Combat</value>
+    <value>แสดงการต่อสู้ครั้งสุดท้าย</value>
   </data>
   <data name="BobsBuddyStatusMessage_FinalCombat" xml:space="preserve">
-    <value>Final Combat</value>
+    <value>การต่อสู้ครั้งสุดท้าย</value>
   </data>
   <data name="BobsBuddyStatusMessage_ShowFinalCombatPartial" xml:space="preserve">
-    <value>Show Final Combat (1 Player Not Seen)</value>
+    <value>แสดงการต่อสู้ครั้งสุดท้าย (ไม่เห็นผู้เล่น 1 คน)</value>
   </data>
   <data name="BobsBuddyStatusMessage_FinalCombatPartial" xml:space="preserve">
-    <value>Final Combat (1 Player Not Seen)</value>
+    <value>การต่อสู้ครั้งสุดท้าย (ไม่เห็นผู้เล่น 1 คน)</value>
   </data>
   <data name="BattlegroundsPreLobby_TrialsRemaining_Tooltip" xml:space="preserve">
     <value>ลองใช้โอเวอร์เลย์ Tier7 ได้ฟรีในจำนวนเกมที่จำกัด และเราจะมอบจำนวนเพิ่มเติมให้คุณเป็นระยะ ๆ</value>
@@ -5572,5 +5596,593 @@
   </data>
   <data name="MessageDialogs_AutosquelchMigrated_Text" xml:space="preserve">
     <value>ตอนนี้ฟีเจอร์ปิดการโต้ตอบอัตโนมัติรวมอยู่ใน HDT แล้ว และปลั๊กอินนี้ถูกปิดใช้งานแล้ว คุณสามารถปิดฟีเจอร์นี้ได้ที่ Options &gt; Overlay &gt; General (เปิดใช้งาน Advanced options เพื่อแสดงตัวเลือกนี้)</value>
+  </data>
+  <data name="PackTracker_Booster_Unknown" xml:space="preserve">
+    <value>แพ็กที่ไม่รู้จัก ({0})</value>
+  </data>
+  <data name="PackTracker_Booster_Golden" xml:space="preserve">
+    <value>{0}สีทอง</value>
+  </data>
+  <data name="PackTracker_Booster_SignatureGolden" xml:space="preserve">
+    <value>ซิกเนเจอร์สีทอง {0}</value>
+  </data>
+  <data name="PackTracker_Booster_CatchUp" xml:space="preserve">
+    <value>{0} ไล่ตามคอลเลคชัน</value>
+  </data>
+  <data name="PackTracker_Booster_ClassPack" xml:space="preserve">
+    <value>ซอง {0}</value>
+  </data>
+  <data name="PackTracker_Booster_YearOfTheDragon" xml:space="preserve">
+    <value>ปีแห่งมังกร</value>
+  </data>
+  <data name="PackTracker_Booster_YearOfThePhoenix" xml:space="preserve">
+    <value>ปีแห่งฟีนิกซ์</value>
+  </data>
+  <data name="PackTracker_Booster_YearOfThePegasus" xml:space="preserve">
+    <value>ปีแห่งเพกาซัส</value>
+  </data>
+  <data name="PackTracker_Booster_YearOfTheRaptor" xml:space="preserve">
+    <value>ปีแห่งแรปเตอร์</value>
+  </data>
+  <data name="PackTracker_Booster_FirstPurchaseLegacy" xml:space="preserve">
+    <value>ซองซื้อครั้งแรก (ชุดเก่า)</value>
+  </data>
+  <data name="PackTracker_Booster_SignUpReward" xml:space="preserve">
+    <value>คลาสสิค (รางวัลการสมัคร)</value>
+  </data>
+  <data name="PackTracker_Booster_MammothBundle" xml:space="preserve">
+    <value>ซองชุดแมมมอธ</value>
+  </data>
+  <data name="PackTracker_Booster_FirstPurchase" xml:space="preserve">
+    <value>ซองซื้อครั้งแรก</value>
+  </data>
+  <data name="PackTracker_Window_Title" xml:space="preserve">
+    <value>การติดตามซอง</value>
+  </data>
+  <data name="PackTracker_Tab_PityTimers" xml:space="preserve">
+    <value>การดรอปที่รับประกัน</value>
+  </data>
+  <data name="PackTracker_Boosters_OnlyBuyable" xml:space="preserve">
+    <value>แสดงเฉพาะซองที่ซื้อได้</value>
+  </data>
+  <data name="PackTracker_Boosters_Search" xml:space="preserve">
+    <value>ค้นหาซอง</value>
+  </data>
+  <data name="PackTracker_Group_Expansions" xml:space="preserve">
+    <value>ส่วนขยาย</value>
+  </data>
+  <data name="PackTracker_Group_GoldenAndSpecial" xml:space="preserve">
+    <value>สีทองและพิเศษ</value>
+  </data>
+  <data name="PackTracker_Group_Other" xml:space="preserve">
+    <value>อื่นๆ</value>
+  </data>
+  <data name="PackTracker_PityTimer_ValueCaption" xml:space="preserve">
+    <value>ซองนับตั้งแต่ครั้งล่าสุด</value>
+  </data>
+  <data name="PackTracker_PityTimer_NextPackChance" xml:space="preserve">
+    <value>โอกาส {0}% ในซองถัดไป</value>
+  </data>
+  <data name="PackTracker_PityTimer_GuaranteedNextPack" xml:space="preserve">
+    <value>รับประกันในซองถัดไป</value>
+  </data>
+  <data name="PackTracker_PityTimer_PacksUntilGuaranteed" xml:space="preserve">
+    <value>รับประกันภายใน {0} ซอง</value>
+  </data>
+  <data name="PackTracker_PityTimer_Synced" xml:space="preserve">
+    <value>ซิงค์แล้ว</value>
+  </data>
+  <data name="PackTracker_PityTimer_Syncing" xml:space="preserve">
+    <value>กำลังซิงค์</value>
+  </data>
+  <data name="PackTracker_PityTimer_SyncingExplanation" xml:space="preserve">
+    <value>กำลังซิงค์: HDT ไม่ทราบว่าคุณเปิดซองเหล่านี้ไปกี่ซองก่อนที่จะเริ่มบันทึก ดังนั้นจำนวนอาจต่ำเกินไป จำนวนจะแม่นยำในครั้งถัดไปที่คุณเปิดการ์ดชนิดนั้น</value>
+  </data>
+  <data name="PackTracker_NoPityTimers" xml:space="preserve">
+    <value>ซองเหล่านี้ไม่มี Guaranteed Drops ระดับสุดยอดหรือตำนาน</value>
+  </data>
+  <data name="PackTracker_NoAccount" xml:space="preserve">
+    <value>เปิด Hearthstone เพื่อให้ HDT รู้ว่าจะแสดง Guaranteed Drops ของบัญชีใด</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_Label_Recording" xml:space="preserve">
+    <value>การบันทึก</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_CheckBox_Tracking" xml:space="preserve">
+    <value>บันทึกซองที่ฉันเปิด</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_Tracking_Description" xml:space="preserve">
+    <value>เมื่อเปิดใช้งาน ซองทุกซองที่คุณเปิดใน Hearthstone ขณะ HDT ทำงานอยู่จะถูกบันทึกลงในประวัติซองของคุณบนคอมพิวเตอร์เครื่องนี้</value>
+  </data>
+  <data name="PackTracker_Overlay_NextPack" xml:space="preserve">
+    <value>ซองถัดไป: {0}%</value>
+  </data>
+  <data name="PackTracker_Overlay_NextPackGuaranteed" xml:space="preserve">
+    <value>ซองถัดไป: รับประกัน</value>
+  </data>
+  <data name="PackTracker_Overlay_PacksThisVisit" xml:space="preserve">
+    <value>ซองในครั้งนี้: {0}</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_CheckBox_Overlay" xml:space="preserve">
+    <value>แสดง Guaranteed Drops บนหน้าจอเปิดซอง</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_Label_OverlaySide" xml:space="preserve">
+    <value>ด้านของหน้าต่าง Hearthstone</value>
+  </data>
+  <data name="Enum_PackTrackerOverlaySide_Right" xml:space="preserve">
+    <value>ขวา</value>
+  </data>
+  <data name="Enum_PackTrackerOverlaySide_Left" xml:space="preserve">
+    <value>ซ้าย</value>
+  </data>
+  <data name="PackTracker_PityTimer_Overdue" xml:space="preserve">
+    <value>เกินกำหนด</value>
+  </data>
+  <data name="PackTracker_PityTimer_Uncertain" xml:space="preserve">
+    <value>ไม่แน่นอน</value>
+  </data>
+  <data name="PackTracker_PityTimer_OverdueExplanation" xml:space="preserve">
+    <value>เกินกำหนด: ซองที่รับประกันการ์ดใบนี้ผ่านไปโดยยังไม่ได้การ์ด เป็นเรื่องปกติ: การ์ดที่มีมูลค่าสูงกว่าสามารถเข้ามาแทนที่และผลักมันไปยังซองถัดๆ ไปได้</value>
+  </data>
+  <data name="PackTracker_PityTimer_UncertainExplanation" xml:space="preserve">
+    <value>ไม่แน่นอน: จำนวนนี้ล้ำเลยการรับประกันไปมากกว่าที่กฎของ Blizzard อนุญาต ดังนั้นซองเหล่านี้บางส่วนน่าจะถูกเปิดโดยที่ HDT ไม่ได้บันทึก จำนวนนี้น่าจะผิด จำนวนจะแม่นยำอีกครั้งในครั้งถัดไปที่คุณเปิดการ์ดชนิดนั้น</value>
+  </data>
+  <data name="PackTracker_PityTimer_FirstTenPacks" xml:space="preserve">
+    <value>การ์ดตำนานจะรับประกันภายใน 10 ซองแรกของซองเหล่านี้ ดังนั้นการรับประกันคือ 10 จนกว่าคุณจะเปิดได้</value>
+  </data>
+  <data name="PackTracker_PityTimer_StreakStats" xml:space="preserve">
+    <value>เฉลี่ย {0} · ยาวสุด {1} · {2} ช่วง</value>
+  </data>
+  <data name="PackTracker_PityTimer_NoStreaks" xml:space="preserve">
+    <value>ยังไม่มีช่วงที่เสร็จสมบูรณ์</value>
+  </data>
+  <data name="PackTracker_PityTimer_StreaksChartTooltip" xml:space="preserve">
+    <value>แต่ละแท่งคือช่วงที่ผ่านมาของคุณ: จำนวนซองที่คุณเปิดก่อนที่การ์ดจะตก เส้นสีแดง: ช่วงที่ยาวที่สุดที่การรับประกันอนุญาต เส้นประ: ค่าเฉลี่ยของคุณ</value>
+  </data>
+  <data name="PackTracker_Extended_Header" xml:space="preserve">
+    <value>Guaranteed Drops แบบสีทองและซิกเนเจอร์</value>
+  </data>
+  <data name="PackTracker_Extended_Column_DropType" xml:space="preserve">
+    <value>ชนิดการตก</value>
+  </data>
+  <data name="PackTracker_Extended_Column_NextPack" xml:space="preserve">
+    <value>ซองถัดไป</value>
+  </data>
+  <data name="PackTracker_Extended_Column_Longest" xml:space="preserve">
+    <value>ยาวสุด</value>
+  </data>
+  <data name="PackTracker_Extended_Column_Status" xml:space="preserve">
+    <value>สถานะ</value>
+  </data>
+  <data name="PackTracker_Extended_Guaranteed" xml:space="preserve">
+    <value>รับประกัน</value>
+  </data>
+  <data name="PackTracker_Extended_NextPackChance" xml:space="preserve">
+    <value>{0}%</value>
+  </data>
+  <data name="PackTracker_HowItWorks_Header" xml:space="preserve">
+    <value>Guaranteed Drops ทำงานอย่างไร</value>
+  </data>
+  <data name="PackTracker_HowItWorks_Guarantee" xml:space="preserve">
+    <value>Blizzard รับประกันการ์ดแต่ละชนิดภายในจำนวนซองที่คงที่ของซองชนิดเดียวกัน เรียกว่าการรับประกัน ทุกซองที่คุณเปิดโดยไม่ได้การ์ดจะลดช่วงนั้นลง ดังนั้นโอกาสในแต่ละซองที่เหลือจะเพิ่มขึ้น: โอกาสในซองถัดไป = 100 ÷ (การรับประกัน − ซองนับตั้งแต่ครั้งล่าสุด) ที่ 100% หรือมากกว่า การ์ดจะรับประกันในซองถัดไปของคุณ</value>
+  </data>
+  <data name="PackTracker_HowItWorks_DropTypes" xml:space="preserve">
+    <value>การ์ดแต่ละชนิดมี Guaranteed Drop ของตัวเอง: สุดยอด, ตำนาน, แต่ละระดับความหายากสีทอง และตำนานซิกเนเจอร์ การ์ดสุดยอดสีทองจะไม่รีเซ็ตจำนวนสุดยอดของคุณ Guaranteed Drops จะถูกเก็บแยกตามชนิดของซองและตามบัญชี</value>
+  </data>
+  <data name="PackTracker_HowItWorks_Collisions" xml:space="preserve">
+    <value>สูตรของ Blizzard ไม่คำนึงถึงการชนกัน: การ์ดที่มีมูลค่าสูงกว่าสามารถตกในซองเดียวกันและผลักการ์ดไปยังซองถัดไป เพราะซองหนึ่งบรรจุได้เพียง 5 ใบ ดังนั้นจำนวนสามารถเกินการรับประกันไปหนึ่งหรือสองซอง HDT จะแสดงสิ่งนั้นเป็นเกินกำหนด หากล้ำเลยการรับประกันไปมาก HDT จะแสดงจำนวนเป็นไม่แน่นอน เพราะซองน่าจะถูกเปิดโดยไม่มี HDT</value>
+  </data>
+  <data name="PackTracker_HowItWorks_FirstTenPacks" xml:space="preserve">
+    <value>ในส่วนขยายใหม่ การ์ดตำนานหนึ่งใบจะรับประกันภายใน 10 ซองแรกของคุณ จนกว่าคุณจะเปิดได้ การรับประกันตำนานสำหรับซองเหล่านั้นคือ 10 แทนที่จะเป็น 40 ซองคลาส, ซองปี และซองไล่ตามคอลเลคชันไม่มีกฎนี้</value>
+  </data>
+  <data name="PackTracker_Overlay_NextPackOverdue" xml:space="preserve">
+    <value>ซองถัดไป: เกินกำหนด</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_CheckBox_ExtendedOverlay" xml:space="preserve">
+    <value>แสดง Guaranteed Drops แบบสีทองและซิกเนเจอร์ด้วย</value>
+  </data>
+  <data name="PackTracker_PityReset_CountFromNow" xml:space="preserve">
+    <value>นับจากตอนนี้</value>
+  </data>
+  <data name="PackTracker_PityReset_CountFromNow_Tooltip" xml:space="preserve">
+    <value>เริ่มนับ Guaranteed Drops สำหรับซองเหล่านี้ใหม่ตั้งแต่ซองถัดไปของคุณ เช่น หลังจากเปิดซองบนมือถือหรือขณะ HDT ปิดอยู่ ประวัติของคุณจะไม่เปลี่ยนแปลง และคุณสามารถเลิกทำได้</value>
+  </data>
+  <data name="PackTracker_PityReset_Active" xml:space="preserve">
+    <value>นับตั้งแต่ {0} ซองที่เปิดก่อนหน้านั้นจะไม่นับรวมเข้ากับ Guaranteed Drops เหล่านี้</value>
+  </data>
+  <data name="PackTracker_Undo" xml:space="preserve">
+    <value>เลิกทำ</value>
+  </data>
+  <data name="PackTracker_Tab_History" xml:space="preserve">
+    <value>ประวัติ</value>
+  </data>
+  <data name="PackTracker_History_NoPacks" xml:space="preserve">
+    <value>ยังไม่มีซองที่บันทึกไว้ในบัญชีนี้</value>
+  </data>
+  <data name="PackTracker_History_OlderDay" xml:space="preserve">
+    <value>วันก่อนหน้าที่มีซอง</value>
+  </data>
+  <data name="PackTracker_History_NewerDay" xml:space="preserve">
+    <value>วันถัดไปที่มีซอง</value>
+  </data>
+  <data name="PackTracker_History_DeleteConfirm_Title" xml:space="preserve">
+    <value>ลบซองนี้?</value>
+  </data>
+  <data name="PackTracker_History_DeleteConfirm_Message" xml:space="preserve">
+    <value>ซองจะถูกลบออกจากประวัติของคุณและ Guaranteed Drops ของคุณจะถูกคำนวณใหม่โดยไม่รวมมัน การกระทำนี้ไม่สามารถเลิกทำได้</value>
+  </data>
+  <data name="PackTracker_History_UnknownCard" xml:space="preserve">
+    <value>{0} ปริศนา</value>
+  </data>
+  <data name="PackTracker_History_UnknownCardOfUnknownRarity" xml:space="preserve">
+    <value>การ์ดปริศนา</value>
+  </data>
+  <data name="PackTracker_History_BatchOpen" xml:space="preserve">
+    <value>เปิด {0} ซองพร้อมกัน</value>
+  </data>
+  <data name="PackTracker_History_CardCount" xml:space="preserve">
+    <value>×{0}</value>
+  </data>
+  <data name="PackTracker_History_DeleteBatchConfirm_Title" xml:space="preserve">
+    <value>ลบ {0} ซองเหล่านี้?</value>
+  </data>
+  <data name="PackTracker_History_DeleteBatchConfirm_Message" xml:space="preserve">
+    <value>ซองเหล่านี้ถูกเปิดพร้อมกัน ดังนั้นจึงถูกลบออกจากประวัติของคุณพร้อมกัน และ Guaranteed Drops ของคุณจะถูกคำนวณใหม่โดยไม่รวมมัน การกระทำนี้ไม่สามารถเลิกทำได้</value>
+  </data>
+  <data name="PackTracker_Source_Captured" xml:space="preserve">
+    <value>บันทึกอัตโนมัติ</value>
+  </data>
+  <data name="PackTracker_Source_Imported" xml:space="preserve">
+    <value>นำเข้าแล้ว</value>
+  </data>
+  <data name="PackTracker_Source_Manual" xml:space="preserve">
+    <value>ด้วยตนเอง</value>
+  </data>
+  <data name="PackTracker_Source_Bulk" xml:space="preserve">
+    <value>จำนวนมาก</value>
+  </data>
+  <data name="PackTracker_Rarity_COMMON" xml:space="preserve">
+    <value>ทั่วไป</value>
+  </data>
+  <data name="PackTracker_Rarity_RARE" xml:space="preserve">
+    <value>หายาก</value>
+  </data>
+  <data name="PackTracker_Rarity_EPIC" xml:space="preserve">
+    <value>สุดยอด</value>
+  </data>
+  <data name="PackTracker_Rarity_LEGENDARY" xml:space="preserve">
+    <value>ตำนาน</value>
+  </data>
+  <data name="PackTracker_Premium_Golden" xml:space="preserve">
+    <value>สีทอง</value>
+  </data>
+  <data name="PackTracker_Premium_Diamond" xml:space="preserve">
+    <value>ขอบเพชร</value>
+  </data>
+  <data name="PackTracker_Premium_Signature" xml:space="preserve">
+    <value>ซิกเนเจอร์</value>
+  </data>
+  <data name="PackTracker_Tab_AddPacks" xml:space="preserve">
+    <value>เพิ่มซอง</value>
+  </data>
+  <data name="PackTracker_Account" xml:space="preserve">
+    <value>{0} · บัญชี {1}</value>
+  </data>
+  <data name="PackTracker_Account_Current" xml:space="preserve">
+    <value>{0} (บัญชีปัจจุบัน)</value>
+  </data>
+  <data name="PackTracker_Import_Title" xml:space="preserve">
+    <value>นำเข้าประวัติปลั๊กอิน PackTracker</value>
+  </data>
+  <data name="PackTracker_Import_Description" xml:space="preserve">
+    <value>เพิ่มซองจากไฟล์ประวัติปลั๊กอิน PackTracker (History.xml) เช่น ไฟล์ที่คัดลอกมาจาก PC เครื่องอื่น ซองที่มีอยู่แล้วในประวัติของคุณจะถูกข้าม และไฟล์จะไม่เปลี่ยนแปลง</value>
+  </data>
+  <data name="PackTracker_Import_File" xml:space="preserve">
+    <value>ไฟล์</value>
+  </data>
+  <data name="PackTracker_Import_Browse" xml:space="preserve">
+    <value>เรียกดู…</value>
+  </data>
+  <data name="PackTracker_Import_FileFilter" xml:space="preserve">
+    <value>ประวัติ PackTracker (*.xml)|*.xml|ไฟล์ทั้งหมด (*.*)|*.*</value>
+  </data>
+  <data name="PackTracker_Import_ImportsTo" xml:space="preserve">
+    <value>นำเข้าไปยัง {0} ซึ่งเป็นบัญชีปัจจุบัน</value>
+  </data>
+  <data name="PackTracker_Import_NoAccount" xml:space="preserve">
+    <value>เปิด Hearthstone เพื่อให้ HDT รู้ว่าจะนำเข้าไปยังบัญชีใด</value>
+  </data>
+  <data name="PackTracker_Import_Imported" xml:space="preserve">
+    <value>นำเข้า {0} ซองแล้ว</value>
+  </data>
+  <data name="PackTracker_Import_Duplicates" xml:space="preserve">
+    <value>{0} มีอยู่แล้วในประวัติของคุณ</value>
+  </data>
+  <data name="PackTracker_Import_Malformed" xml:space="preserve">
+    <value>ข้าม {0} รายการที่อ่านไม่ได้</value>
+  </data>
+  <data name="PackTracker_Import_FileUnreadable" xml:space="preserve">
+    <value>ไม่สามารถอ่านไฟล์ได้ ไม่มีการนำเข้าใดๆ</value>
+  </data>
+  <data name="PackTracker_Import_Undone" xml:space="preserve">
+    <value>เลิกทำการนำเข้าแล้ว</value>
+  </data>
+  <data name="PackTracker_ImportNotice_Message" xml:space="preserve">
+    <value>นำเข้า {0} ซองจากปลั๊กอิน PackTracker ไปยัง {1} แล้ว</value>
+  </data>
+  <data name="PackTracker_ImportNotice_OneAccount" xml:space="preserve">
+    <value>การนำเข้าทั้งหมดไปยังบัญชีเดียวนี้ หากปลั๊กอินติดตามซองจากหลายบัญชี Guaranteed Drops บางส่วนอาจดูไม่แน่นอน และคุณสามารถลบซองแต่ละซองได้ในประวัติ</value>
+  </data>
+  <data name="PackTracker_ImportNotice_Malformed" xml:space="preserve">
+    <value>ข้าม {0} รายการที่อ่านไม่ได้ในไฟล์ของปลั๊กอิน</value>
+  </data>
+  <data name="PackTracker_ImportNotice_WaitingForNextAccount" xml:space="preserve">
+    <value>การนำเข้าจะย้ายไปยังบัญชีถัดไปที่คุณล็อกอินใน Hearthstone</value>
+  </data>
+  <data name="PackTracker_ImportNotice_Undone" xml:space="preserve">
+    <value>การนำเข้าถูกเลิกทำแล้ว ไฟล์ของปลั๊กอินไม่เปลี่ยนแปลง และคุณสามารถนำเข้าอีกครั้งได้จากเพิ่มซอง</value>
+  </data>
+  <data name="PackTracker_ImportNotice_ChangeAccount" xml:space="preserve">
+    <value>เปลี่ยนบัญชี</value>
+  </data>
+  <data name="PackTracker_ImportNotice_MoveTo" xml:space="preserve">
+    <value>ย้ายการนำเข้าทั้งหมดไปยัง</value>
+  </data>
+  <data name="PackTracker_ImportNotice_NextAccount" xml:space="preserve">
+    <value>บัญชีถัดไปที่ฉันล็อกอิน</value>
+  </data>
+  <data name="PackTracker_ImportNotice_Undo" xml:space="preserve">
+    <value>เลิกทำการนำเข้า</value>
+  </data>
+  <data name="PackTracker_Coverage" xml:space="preserve">
+    <value>{0} บันทึกแล้ว · {1} เปิดแล้ว · {2} ยังไม่เปิด</value>
+  </data>
+  <data name="PackTracker_Coverage_Tooltip" xml:space="preserve">
+    <value>บันทึกแล้ว: ซองชนิดนี้ในประวัติของคุณ เปิดแล้ว: ซองชนิดนี้ที่ Hearthstone ระบุว่าบัญชีนี้เปิดไปแล้ว ยังไม่เปิด: ซองชนิดนี้ที่ยังรอการเปิด</value>
+  </data>
+  <data name="PackTracker_Coverage_GapExplanation" xml:space="preserve">
+    <value>ไม่แน่นอน: {0} ของซองเหล่านี้ถูกเปิดโดยที่ HDT ไม่ได้บันทึก เช่น ซองที่เปิดหลายซองพร้อมกัน บนมือถือ หรือขณะ HDT ปิดอยู่ Guaranteed Drops เหล่านี้ไม่สามารถรับประกันได้ เลือก "นับจากตอนนี้" เพื่อเริ่มใหม่ หรือ "ไม่สนใจ" ที่ด้านบนของหน้าต่างเพื่อคงไว้ตามเดิม</value>
+  </data>
+  <data name="PackTracker_CoverageGap_Message" xml:space="preserve">
+    <value>เปิด {0} ซองของ {1} โดยที่ HDT ไม่ได้บันทึก</value>
+  </data>
+  <data name="PackTracker_CoverageGap_Detail" xml:space="preserve">
+    <value>HDT ไม่สามารถบันทึกซองที่เปิดหลายซองพร้อมกัน, ซองไล่ตามคอลเลคชัน หรือซองที่เปิดบนมือถือหรือขณะ HDT ปิดอยู่ จนกว่าคุณจะเลือก Guaranteed Drops ของซองเหล่านี้จะไม่แน่นอน</value>
+  </data>
+  <data name="PackTracker_CoverageGap_Ignore" xml:space="preserve">
+    <value>ไม่สนใจ</value>
+  </data>
+  <data name="PackTracker_CoverageGap_Ignore_Tooltip" xml:space="preserve">
+    <value>คง Guaranteed Drops ไว้ตามเดิม คุณจะถูกถามอีกครั้งเฉพาะเมื่อมีซองเพิ่มเติมที่ไม่ได้บันทึก</value>
+  </data>
+  <data name="PackTracker_Manual_Title" xml:space="preserve">
+    <value>เพิ่มซอง</value>
+  </data>
+  <data name="PackTracker_Manual_Description" xml:space="preserve">
+    <value>ป้อนซองที่เปิดในที่ที่ HDT มองไม่เห็น เช่น บนมือถือ ความหายากและความพรีเมียมของแต่ละการ์ดเพียงพอแล้ว การระบุชื่อการ์ดเป็นทางเลือก</value>
+  </data>
+  <data name="PackTracker_Manual_Booster" xml:space="preserve">
+    <value>ซอง</value>
+  </data>
+  <data name="PackTracker_Manual_Opened" xml:space="preserve">
+    <value>เปิดแล้ว</value>
+  </data>
+  <data name="PackTracker_Manual_Account" xml:space="preserve">
+    <value>บัญชี</value>
+  </data>
+  <data name="PackTracker_Rarity" xml:space="preserve">
+    <value>Rarity</value>
+  </data>
+  <data name="PackTracker_Manual_Premium" xml:space="preserve">
+    <value>Premium</value>
+  </data>
+  <data name="PackTracker_Manual_Card" xml:space="preserve">
+    <value>การ์ด (ไม่บังคับ)</value>
+  </data>
+  <data name="PackTracker_Manual_Save" xml:space="preserve">
+    <value>บันทึกซอง</value>
+  </data>
+  <data name="PackTracker_Manual_SaveChanges" xml:space="preserve">
+    <value>บันทึกการเปลี่ยนแปลง</value>
+  </data>
+  <data name="PackTracker_Manual_Save_Tooltip" xml:space="preserve">
+    <value>Ctrl+Enter</value>
+  </data>
+  <data name="PackTracker_Manual_Saved" xml:space="preserve">
+    <value>บันทึก {0} เมื่อ {1} แล้ว พร้อมสำหรับซองถัดไป</value>
+  </data>
+  <data name="PackTracker_Manual_SavedChanges" xml:space="preserve">
+    <value>บันทึกการเปลี่ยนแปลงแล้ว</value>
+  </data>
+  <data name="PackTracker_Manual_EditedPackGone" xml:space="preserve">
+    <value>ซองถูกลบไปในระหว่างนี้ ดังนั้นการเปลี่ยนแปลงจึงไม่ถูกบันทึก</value>
+  </data>
+  <data name="PackTracker_Manual_Editing" xml:space="preserve">
+    <value>กำลังแก้ไขซอง {0} ที่เปิด {1}</value>
+  </data>
+  <data name="PackTracker_Manual_NoAccount" xml:space="preserve">
+    <value>HDT ยังไม่รู้จักบัญชีของคุณ เปิด Hearthstone หนึ่งครั้ง จากนั้นเพิ่มซอง</value>
+  </data>
+  <data name="PackTracker_Manual_InvalidTime" xml:space="preserve">
+    <value>ป้อนเวลาเป็น ชั่วโมง:นาที:วินาที เช่น 14:32:05</value>
+  </data>
+  <data name="PackTracker_Manual_Warning_NoRareOrBetter" xml:space="preserve">
+    <value>ไม่มีการ์ดหายากหรือดีกว่า: ทุกซองมีอย่างน้อยหนึ่งใบ</value>
+  </data>
+  <data name="PackTracker_Manual_Warning_PremiumDoesNotFitBooster" xml:space="preserve">
+    <value>ความพรีเมียมของการ์ดไม่สามารถมาจากซองชนิดนี้ได้</value>
+  </data>
+  <data name="PackTracker_Manual_Warning_TimerPastLimit" xml:space="preserve">
+    <value>{0}: ซองนี้ทำให้ครบ {1} ซองติดต่อกันโดยไม่มี แต่รับประกันภายใน {2}</value>
+  </data>
+  <data name="PackTracker_AddPacks_OnePack" xml:space="preserve">
+    <value>หนึ่งซอง</value>
+  </data>
+  <data name="PackTracker_AddPacks_SeveralPacks" xml:space="preserve">
+    <value>หลายซอง</value>
+  </data>
+  <data name="PackTracker_Bulk_Title" xml:space="preserve">
+    <value>เพิ่มหลายซอง</value>
+  </data>
+  <data name="PackTracker_Bulk_Description" xml:space="preserve">
+    <value>ป้อนซองที่เปิดในที่ที่ HDT มองไม่เห็น เช่น บนมือถือ เมื่อคุณจำได้เพียงว่าซองใดมีการ์ดสุดยอดหรือตำนาน หนึ่งแถวต่อหนึ่งซอง ตามลำดับที่คุณเปิด: ติ๊กซองที่มีแต่ละอย่าง</value>
+  </data>
+  <data name="PackTracker_Bulk_InvalidPackCount" xml:space="preserve">
+    <value>ป้อนจำนวนซองตั้งแต่ 1 ถึง 500</value>
+  </data>
+  <data name="PackTracker_Bulk_Until" xml:space="preserve">
+    <value>จนถึง</value>
+  </data>
+  <data name="PackTracker_Bulk_Until_Tooltip" xml:space="preserve">
+    <value>กระจายซองให้เท่าๆ กันตั้งแต่ครั้งแรกจนถึงครั้งนี้ หากไม่เลือก ซองจะห่างกันหนึ่งวินาที</value>
+  </data>
+  <data name="PackTracker_Bulk_RangeBackwards" xml:space="preserve">
+    <value>จุดสิ้นสุดมาก่อนจุดเริ่มต้น</value>
+  </data>
+  <data name="PackTracker_Bulk_Mandatory_Tooltip" xml:space="preserve">
+    <value>ติ๊กซองที่มี ซองที่ไม่ได้ติ๊กคือไม่มี</value>
+  </data>
+  <data name="PackTracker_Bulk_Known_Tooltip" xml:space="preserve">
+    <value>ติ๊กหากคุณจำได้ว่าซองใดในนี้มี จากนั้นติ๊กซองเหล่านั้น หากไม่ติ๊ก ซองเหล่านี้จะไม่นับรวมเข้ากับ Guaranteed Drop นี้ ซึ่งจะแสดงเป็นกำลังซิงค์จนกว่าจะมีการตกครั้งถัดไป</value>
+  </data>
+  <data name="PackTracker_Bulk_Save" xml:space="preserve">
+    <value>บันทึก {0} ซอง</value>
+  </data>
+  <data name="PackTracker_Bulk_Saved" xml:space="preserve">
+    <value>บันทึก {0} ซองของ {1} แล้ว พร้อมเพิ่มได้อีก</value>
+  </data>
+  <data name="PackTracker_History_Drops_Held" xml:space="preserve">
+    <value>มี: {0}</value>
+  </data>
+  <data name="PackTracker_History_Drops_NotHeld" xml:space="preserve">
+    <value>ไม่มี: {0}</value>
+  </data>
+  <data name="PackTracker_CoverageGap_AddMissing" xml:space="preserve">
+    <value>เพิ่มซองที่ขาดหายไป</value>
+  </data>
+  <data name="PackTracker_CoverageGap_AddMissing_Tooltip" xml:space="preserve">
+    <value>ป้อนซองเหล่านี้แบบกลุ่ม โดยติ๊กว่าซองใดมีการ์ดสุดยอดหรือตำนาน</value>
+  </data>
+  <data name="PackTracker_Premium_Normal" xml:space="preserve">
+    <value>ปกติ</value>
+  </data>
+  <data name="PackTracker_Tab_Statistics" xml:space="preserve">
+    <value>สถิติ</value>
+  </data>
+  <data name="PackTracker_Statistics_AllBoosters" xml:space="preserve">
+    <value>ซองทั้งหมด</value>
+  </data>
+  <data name="PackTracker_Statistics_Packs" xml:space="preserve">
+    <value>{0} ซอง</value>
+  </data>
+  <data name="PackTracker_Statistics_NoPacks" xml:space="preserve">
+    <value>ยังไม่มีซองที่บันทึกไว้สำหรับการเลือกนี้</value>
+  </data>
+  <data name="PackTracker_Statistics_CardShare" xml:space="preserve">
+    <value>% ของการ์ด</value>
+  </data>
+  <data name="PackTracker_Statistics_PackShare" xml:space="preserve">
+    <value>% ของซอง</value>
+  </data>
+  <data name="PackTracker_Statistics_PackShare_Tooltip" xml:space="preserve">
+    <value>ซองที่มีการ์ดเช่นนี้อย่างน้อยหนึ่งใบ</value>
+  </data>
+  <data name="PackTracker_Statistics_Timer" xml:space="preserve">
+    <value>การดรอปที่รับประกัน</value>
+  </data>
+  <data name="PackTracker_Average" xml:space="preserve">
+    <value>เฉลี่ย</value>
+  </data>
+  <data name="PackTracker_Statistics_Average_Tooltip" xml:space="preserve">
+    <value>ค่าเฉลี่ยส่วนตัวของคุณ: ซองต่อการตกในช่วงที่คุณทำสำเร็จ</value>
+  </data>
+  <data name="PackTracker_Statistics_LongestDrought" xml:space="preserve">
+    <value>ช่วงแล้งที่ยาวที่สุด</value>
+  </data>
+  <data name="PackTracker_Statistics_LongestDrought_Tooltip" xml:space="preserve">
+    <value>จำนวนซองที่มากที่สุดติดต่อกันโดยไม่มีการตกนี้ รวมถึงรอบที่ยังดำเนินอยู่</value>
+  </data>
+  <data name="PackTracker_Statistics_Pulled" xml:space="preserve">
+    <value>ดึงได้</value>
+  </data>
+  <data name="PackTracker_Statistics_Pulled_Tooltip" xml:space="preserve">
+    <value>ซองที่รีเซ็ต Guaranteed Drop นี้: ซองที่มีการตกนี้ และเมื่อเปิดการตั้งค่ารีเซ็ตด้วยการ์ดสีทอง ก็รวมการ์ดสีทองในระดับความหายากนั้นด้วย</value>
+  </data>
+  <data name="PackTracker_Tab_Log" xml:space="preserve">
+    <value>บันทึก</value>
+  </data>
+  <data name="PackTracker_Log_Count" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="PackTracker_PremiumRarity" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="PackTracker_Log_UnknownRarity" xml:space="preserve">
+    <value>ปริศนา</value>
+  </data>
+  <data name="PackTracker_Log_NoPacks" xml:space="preserve">
+    <value>ยังไม่มีซองที่บันทึกไว้</value>
+  </data>
+  <data name="PackTracker_Log_ExportCsv" xml:space="preserve">
+    <value>ส่งออก CSV…</value>
+  </data>
+  <data name="PackTracker_Log_ExportCsv_Tooltip" xml:space="preserve">
+    <value>บันทึกซองของทุกบัญชีเป็นไฟล์ CSV หนึ่งแถวต่อหนึ่งซอง</value>
+  </data>
+  <data name="PackTracker_Log_SelectAll" xml:space="preserve">
+    <value>เลือกทั้งหมด</value>
+  </data>
+  <data name="PackTracker_Log_CopyHint" xml:space="preserve">
+    <value>เลือกบรรทัดแล้วกด Ctrl+C เพื่อคัดลอก</value>
+  </data>
+  <data name="PackTracker_Log_Exported" xml:space="preserve">
+    <value>ส่งออก {0} ซองไปยัง {1} แล้ว</value>
+  </data>
+  <data name="PackTracker_Log_ExportFailed" xml:space="preserve">
+    <value>ไม่สามารถบันทึก CSV ได้: {0}</value>
+  </data>
+  <data name="PackTracker_Log_CsvFilter" xml:space="preserve">
+    <value>ไฟล์ CSV (*.csv)|*.csv</value>
+  </data>
+  <data name="PackTracker_Log_CsvFileName" xml:space="preserve">
+    <value>ประวัติซอง</value>
+  </data>
+  <data name="PackTracker_Tab_Sets" xml:space="preserve">
+    <value>เซ็ต</value>
+  </data>
+  <data name="PackTracker_Sets_Playable" xml:space="preserve">
+    <value>เล่นได้</value>
+  </data>
+  <data name="PackTracker_Sets_Playable_Tooltip" xml:space="preserve">
+    <value>คุณสามารถเล่นได้มากแค่ไหนของเซ็ต: การ์ดในความพรีเมียมใดก็ได้นับรวม สูงสุด 2 ใบต่อการ์ดและ 1 ใบต่อการ์ดตำนาน</value>
+  </data>
+  <data name="PackTracker_Sets_PlayableDust_Tooltip" xml:space="preserve">
+    <value>ผงฝุ่นสำหรับคราฟต์การ์ดที่เล่นได้ซึ่งคุณยังขาด</value>
+  </data>
+  <data name="PackTracker_Sets_Golden_Tooltip" xml:space="preserve">
+    <value>คุณเป็นเจ้าของเซ็ตแบบสีทองมากแค่ไหน: นับเฉพาะการ์ดสีทอง สูงสุด 2 ใบต่อการ์ดและ 1 ใบต่อการ์ดตำนาน</value>
+  </data>
+  <data name="PackTracker_Sets_GoldenDust_Tooltip" xml:space="preserve">
+    <value>ผงฝุ่นสำหรับคราฟต์การ์ดสีทองที่คุณยังขาด</value>
+  </data>
+  <data name="PackTracker_Sets_DustToComplete" xml:space="preserve">
+    <value>ผงฝุ่นเพื่อให้ครบ</value>
+  </data>
+  <data name="PackTracker_Sets_Signature_Tooltip" xml:space="preserve">
+    <value>การ์ดตำนานที่คุณเป็นเจ้าของแบบซิกเนเจอร์</value>
+  </data>
+  <data name="PackTracker_Sets_Diamond_Tooltip" xml:space="preserve">
+    <value>การ์ดตำนานที่คุณเป็นเจ้าของแบบขอบเพชร</value>
+  </data>
+  <data name="PackTracker_Sets_DuplicateDust" xml:space="preserve">
+    <value>ผงฝุ่นจากการ์ดซ้ำ</value>
+  </data>
+  <data name="PackTracker_Sets_DuplicateDust_Tooltip" xml:space="preserve">
+    <value>ผงฝุ่นจากการสลายการ์ดที่เกิน 2 ใบต่อการ์ดและ 1 ใบต่อการ์ดตำนาน โดยเก็บการ์ดที่ดีที่สุดของคุณไว้ (ขอบเพชร, ซิกเนเจอร์, สีทอง แล้วจึงปกติ) การ์ดซิกเนเจอร์และขอบเพชรที่เกินมาจะไม่ถูกนับ</value>
+  </data>
+  <data name="PackTracker_Sets_NoCollection" xml:space="preserve">
+    <value>HDT ยังไม่ได้อ่านคอลเลคชันของคุณ เปิด Hearthstone แล้วมันจะปรากฏที่นี่</value>
+  </data>
+  <data name="PackTracker_Sets_Wild_Tooltip" xml:space="preserve">
+    <value>ทุกเซ็ต เนื่องจากรูปแบบอิสระรวมทั้งหมด</value>
   </data>
 </root>

@@ -471,8 +471,8 @@
   <data name="Options_DeckWindows_CheckBox_HsForeground" xml:space="preserve">
     <value>HSがフォアグラウンドの場合のみ</value>
   </data>
-  <data name="Options_DeckWindows_CheckBox_BattlegroundsMechanic" xml:space="preserve">
-    <value>バトルグラウンドのメカニズム（アノマリー/神）</value>
+  <data name="Options_DeckWindows_CheckBox_BattlegroundsSessionRecap" xml:space="preserve">
+    <value>バトルグラウンドのセッションまとめ</value>
   </data>
   <data name="Options_DeckWindows_CheckBox_CardTooltips" xml:space="preserve">
     <value>カードのヒント</value>
@@ -2984,6 +2984,15 @@
   <data name="Banner_PluginsDeprecation" xml:space="preserve">
     <value>プラグインは2026年11月30日をもってHearthstone Deck Tracker上で動作しなくなります。&lt;0&gt;詳しくはこちら&lt;/0&gt;</value>
   </data>
+  <data name="Banner_PluginsRemoved" xml:space="preserve">
+    <value>Hearthstone Deck Trackerの安全性を保つため、プラグインはサポートされなくなりました。&lt;0&gt;詳細はこちら&lt;/0&gt;</value>
+  </data>
+  <data name="Banner_PluginsRemoved_SomeMigrated" xml:space="preserve">
+    <value>既存のプラグインの一部は、Hearthstone Deck Trackerの対応する機能に移行されました。&lt;0&gt;詳細はこちら&lt;/0&gt;</value>
+  </data>
+  <data name="Banner_PluginsRemoved_AllMigrated" xml:space="preserve">
+    <value>既存のプラグインは、Hearthstone Deck Trackerの対応する機能に移行されました。&lt;0&gt;詳細はこちら&lt;/0&gt;</value>
+  </data>
   <data name="Options_HSReplay_Account_LoginPrompt1" xml:space="preserve">
     <value>ログインしてリプレイをリクエストしすべてのHSReplay.netの機能を有効化する。</value>
   </data>
@@ -3316,6 +3325,9 @@
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowTurnCounter" xml:space="preserve">
     <value>Show turn counter</value>
   </data>
+  <data name="Options_Overlay_Battlegrounds_CheckBox_ShowApmCounter" xml:space="preserve">
+    <value>毎分のアクション数(APM)を表示</value>
+  </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_LeaderboardTierAndTribe" xml:space="preserve">
     <value>リーダーボードの横に酒場のグレードとメインのミニオンの種類を表示</value>
   </data>
@@ -3330,6 +3342,9 @@
   </data>
   <data name="Overlay_Battlegrounds_Turn_Counter" xml:space="preserve">
     <value>ターン {0}</value>
+  </data>
+  <data name="Overlay_Battlegrounds_Apm_Counter" xml:space="preserve">
+    <value>{0} APM</value>
   </data>
   <data name="Toast_Battlegrounds_Compare_Heroes" xml:space="preserve">
     <value>ヒーロー比較</value>
@@ -3431,7 +3446,7 @@
     <value>正確な結果を取得できませんでした</value>
   </data>
   <data name="BobsBuddyStatusMessage_WaitingForTeammates" xml:space="preserve">
-    <value>Waiting For Teammates...</value>
+    <value>チームメイトを待っています…</value>
   </data>
   <data name="BobsBuddyStatusMessage_WaitingForCombat" xml:space="preserve">
     <value>戦闘待機中...</value>
@@ -3446,19 +3461,19 @@
     <value>前回の戦闘</value>
   </data>
   <data name="BobsBuddyStatusMessage_ShowPreviousCombat" xml:space="preserve">
-    <value>Show Previous Combat</value>
+    <value>前回の戦闘を表示</value>
   </data>
   <data name="BobsBuddyStatusMessage_CurrentCombatPartial" xml:space="preserve">
-    <value>Current Combat (1 Player Not Seen)</value>
+    <value>現在の戦闘（プレイヤー1人が未確認）</value>
   </data>
   <data name="BobsBuddyStatusMessage_ShowCurrentCombatPartial" xml:space="preserve">
-    <value>Show Current Combat (1 Player Not Seen)</value>
+    <value>現在の戦闘を表示（プレイヤー1人が未確認）</value>
   </data>
   <data name="BobsBuddyStatusMessage_PreviousCombatPartial" xml:space="preserve">
-    <value>Previous Combat (1 Player Not Seen)</value>
+    <value>前回の戦闘（プレイヤー1人が未確認）</value>
   </data>
   <data name="BobsBuddyStatusMessage_ShowPreviousCombatPartial" xml:space="preserve">
-    <value>Show Previous Combat (1 Player Not Seen)</value>
+    <value>前回の戦闘を表示（プレイヤー1人が未確認）</value>
   </data>
   <data name="BobsBuddyPanel_Label_Lethal" xml:space="preserve">
     <value>リーサル</value>
@@ -3745,6 +3760,9 @@
   <data name="Battlegrounds_Session_Header_Label_Latest_Games" xml:space="preserve">
     <value>最近のゲーム</value>
   </data>
+  <data name="Battlegrounds_Session_Header_Label_LeaderboardRatings" xml:space="preserve">
+    <value>リーダーボードレーティング</value>
+  </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowSessionRecap" xml:space="preserve">
     <value>Enable session recap overlay</value>
   </data>
@@ -3752,10 +3770,13 @@
     <value>Show banned minion types</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowMMR" xml:space="preserve">
-    <value>Show start and current MMR</value>
+    <value>開始時と現在のレーティング(MMR)を表示</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowLatestGames" xml:space="preserve">
     <value>Show latest games played this session</value>
+  </data>
+  <data name="Options_Overlay_Battlegrounds_CheckBox_ShowLeaderboardRatings" xml:space="preserve">
+    <value>リーダーボードレーティングのリストを表示</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowExternalWindow" xml:space="preserve">
     <value>Show session recap window</value>
@@ -3843,6 +3864,9 @@
   </data>
   <data name="Battlegrounds_Session_Text_WaitingNextGame" xml:space="preserve">
     <value>次の試合を待っています</value>
+  </data>
+  <data name="Battlegrounds_Session_Text_WaitingHeroPicks" xml:space="preserve">
+    <value>ヒーロー選択を待機中</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowSessionRecapBetweenGames" xml:space="preserve">
     <value>Show session recap between games</value>
@@ -4109,7 +4133,7 @@
     <value>ヒーローの統計を非表示</value>
   </data>
   <data name="BobsBuddyStatusMessage_UnsupportedCards" xml:space="preserve">
-    <value>Found unsupported cards</value>
+    <value>サポート外のカードが見つかりました</value>
   </data>
   <data name="Enum_DeckPanel_ETCBand" xml:space="preserve">
     <value>E.T.C.'s Band</value>
@@ -4130,7 +4154,7 @@
     <value>Festival of Legends</value>
   </data>
   <data name="BobsBuddyStatusMessage_UnsupportedInteraction" xml:space="preserve">
-    <value>Unsupported Interaction</value>
+    <value>サポート外の相互作用</value>
   </data>
   <data name="Enum_DeckType_Twist" xml:space="preserve">
     <value>Twist</value>
@@ -4301,16 +4325,16 @@
     <value>呪文</value>
   </data>
   <data name="BobsBuddyStatusMessage_ShowFinalCombat" xml:space="preserve">
-    <value>Show Final Combat</value>
+    <value>最終戦闘を表示</value>
   </data>
   <data name="BobsBuddyStatusMessage_FinalCombat" xml:space="preserve">
-    <value>Final Combat</value>
+    <value>最終戦闘</value>
   </data>
   <data name="BobsBuddyStatusMessage_ShowFinalCombatPartial" xml:space="preserve">
-    <value>Show Final Combat (1 Player Not Seen)</value>
+    <value>最終戦闘を表示（プレイヤー1人が未確認）</value>
   </data>
   <data name="BobsBuddyStatusMessage_FinalCombatPartial" xml:space="preserve">
-    <value>Final Combat (1 Player Not Seen)</value>
+    <value>最終戦闘（プレイヤー1人が未確認）</value>
   </data>
   <data name="BattlegroundsPreLobby_TrialsRemaining_Tooltip" xml:space="preserve">
     <value>Tier7オーバーレイを限定数の試合で無料体験できます！その後も定期的に追加でプレゼントします。</value>
@@ -5572,5 +5596,593 @@
   </data>
   <data name="MessageDialogs_AutosquelchMigrated_Text" xml:space="preserve">
     <value>自動黙らせ機能がHDTに組み込まれ、プラグインは無効になりました。オプション &gt; オーバーレイ &gt; 一般（詳細オプションを有効にすると表示されます）でオフにできます。</value>
+  </data>
+  <data name="PackTracker_Booster_Unknown" xml:space="preserve">
+    <value>不明なパック（{0}）</value>
+  </data>
+  <data name="PackTracker_Booster_Golden" xml:space="preserve">
+    <value>ゴールデン・{0}</value>
+  </data>
+  <data name="PackTracker_Booster_SignatureGolden" xml:space="preserve">
+    <value>シグネチャー・ゴールデン {0}</value>
+  </data>
+  <data name="PackTracker_Booster_CatchUp" xml:space="preserve">
+    <value>{0}キャッチアップ</value>
+  </data>
+  <data name="PackTracker_Booster_ClassPack" xml:space="preserve">
+    <value>{0}パック</value>
+  </data>
+  <data name="PackTracker_Booster_YearOfTheDragon" xml:space="preserve">
+    <value>ドラゴン年</value>
+  </data>
+  <data name="PackTracker_Booster_YearOfThePhoenix" xml:space="preserve">
+    <value>フェニックス年</value>
+  </data>
+  <data name="PackTracker_Booster_YearOfThePegasus" xml:space="preserve">
+    <value>ペガサス年</value>
+  </data>
+  <data name="PackTracker_Booster_YearOfTheRaptor" xml:space="preserve">
+    <value>ラプター年</value>
+  </data>
+  <data name="PackTracker_Booster_FirstPurchaseLegacy" xml:space="preserve">
+    <value>初回購入パック（レガシー）</value>
+  </data>
+  <data name="PackTracker_Booster_SignUpReward" xml:space="preserve">
+    <value>クラシック（登録報酬）</value>
+  </data>
+  <data name="PackTracker_Booster_MammothBundle" xml:space="preserve">
+    <value>マンモス・バンドルパック</value>
+  </data>
+  <data name="PackTracker_Booster_FirstPurchase" xml:space="preserve">
+    <value>初回購入パック</value>
+  </data>
+  <data name="PackTracker_Window_Title" xml:space="preserve">
+    <value>パック把握</value>
+  </data>
+  <data name="PackTracker_Tab_PityTimers" xml:space="preserve">
+    <value>確定ドロップ</value>
+  </data>
+  <data name="PackTracker_Boosters_OnlyBuyable" xml:space="preserve">
+    <value>購入可能なパックのみ表示</value>
+  </data>
+  <data name="PackTracker_Boosters_Search" xml:space="preserve">
+    <value>パックを検索</value>
+  </data>
+  <data name="PackTracker_Group_Expansions" xml:space="preserve">
+    <value>拡張セット</value>
+  </data>
+  <data name="PackTracker_Group_GoldenAndSpecial" xml:space="preserve">
+    <value>ゴールデン＆特殊</value>
+  </data>
+  <data name="PackTracker_Group_Other" xml:space="preserve">
+    <value>その他</value>
+  </data>
+  <data name="PackTracker_PityTimer_ValueCaption" xml:space="preserve">
+    <value>前回からのパック数</value>
+  </data>
+  <data name="PackTracker_PityTimer_NextPackChance" xml:space="preserve">
+    <value>次のパックで{0}%の確率</value>
+  </data>
+  <data name="PackTracker_PityTimer_GuaranteedNextPack" xml:space="preserve">
+    <value>次のパックで確定</value>
+  </data>
+  <data name="PackTracker_PityTimer_PacksUntilGuaranteed" xml:space="preserve">
+    <value>{0}パック以内に確定</value>
+  </data>
+  <data name="PackTracker_PityTimer_Synced" xml:space="preserve">
+    <value>同期済み</value>
+  </data>
+  <data name="PackTracker_PityTimer_Syncing" xml:space="preserve">
+    <value>同期中</value>
+  </data>
+  <data name="PackTracker_PityTimer_SyncingExplanation" xml:space="preserve">
+    <value>同期中：HDTが記録を開始する前にあなたがこの種類のパックを何個開封したかを把握していないため、カウントが少なすぎる可能性があります。次にその種類のカードを開封したときに正確になります。</value>
+  </data>
+  <data name="PackTracker_NoPityTimers" xml:space="preserve">
+    <value>これらのパックにはエピックまたはレジェンドの確定ドロップがありません。</value>
+  </data>
+  <data name="PackTracker_NoAccount" xml:space="preserve">
+    <value>HDTがどのアカウントの確定ドロップを表示するか把握できるよう、Hearthstoneを起動してください。</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_Label_Recording" xml:space="preserve">
+    <value>記録</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_CheckBox_Tracking" xml:space="preserve">
+    <value>開封したパックを記録する</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_Tracking_Description" xml:space="preserve">
+    <value>オンにすると、HDTの実行中にHearthstoneで開封したすべてのパックが、このコンピューターのパック履歴に保存されます。</value>
+  </data>
+  <data name="PackTracker_Overlay_NextPack" xml:space="preserve">
+    <value>次のパック：{0}%</value>
+  </data>
+  <data name="PackTracker_Overlay_NextPackGuaranteed" xml:space="preserve">
+    <value>次のパック：確定</value>
+  </data>
+  <data name="PackTracker_Overlay_PacksThisVisit" xml:space="preserve">
+    <value>今回のパック数：{0}</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_CheckBox_Overlay" xml:space="preserve">
+    <value>パック開封画面に確定ドロップを表示</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_Label_OverlaySide" xml:space="preserve">
+    <value>Hearthstoneウィンドウの表示位置</value>
+  </data>
+  <data name="Enum_PackTrackerOverlaySide_Right" xml:space="preserve">
+    <value>右</value>
+  </data>
+  <data name="Enum_PackTrackerOverlaySide_Left" xml:space="preserve">
+    <value>左</value>
+  </data>
+  <data name="PackTracker_PityTimer_Overdue" xml:space="preserve">
+    <value>超過</value>
+  </data>
+  <data name="PackTracker_PityTimer_Uncertain" xml:space="preserve">
+    <value>不確定</value>
+  </data>
+  <data name="PackTracker_PityTimer_OverdueExplanation" xml:space="preserve">
+    <value>超過：このカードが確定するはずだったパックを過ぎても出ていません。これは正常です。より高価値のカードがその枠を取り、次のパックに押し出すことがあります。</value>
+  </data>
+  <data name="PackTracker_PityTimer_UncertainExplanation" xml:space="preserve">
+    <value>不確定：このカウントはBlizzardのルールで許される範囲を超えて確定地点を過ぎているため、これらのパックの一部はHDTに記録されずに開封された可能性が高いです。カウントはおそらく間違っています。次にその種類のカードを開封したときに再び正確になります。</value>
+  </data>
+  <data name="PackTracker_PityTimer_FirstTenPacks" xml:space="preserve">
+    <value>これらのパックの最初の10個以内にレジェンドが確定するため、1枚開封するまでその確定地点は10です。</value>
+  </data>
+  <data name="PackTracker_PityTimer_StreakStats" xml:space="preserve">
+    <value>平均 {0} · 最長 {1} · {2}回のストリーク</value>
+  </data>
+  <data name="PackTracker_PityTimer_NoStreaks" xml:space="preserve">
+    <value>完了したストリークはまだありません</value>
+  </data>
+  <data name="PackTracker_PityTimer_StreaksChartTooltip" xml:space="preserve">
+    <value>各バーは過去のストリークのいずれか、つまりカードがドロップするまでに開封したパック数です。赤い線：確定が許す最長ストリーク。破線：あなたの平均。</value>
+  </data>
+  <data name="PackTracker_Extended_Header" xml:space="preserve">
+    <value>ゴールデンおよびシグネチャーの確定ドロップ</value>
+  </data>
+  <data name="PackTracker_Extended_Column_DropType" xml:space="preserve">
+    <value>ドロップ種類</value>
+  </data>
+  <data name="PackTracker_Extended_Column_NextPack" xml:space="preserve">
+    <value>次のパック</value>
+  </data>
+  <data name="PackTracker_Extended_Column_Longest" xml:space="preserve">
+    <value>最長</value>
+  </data>
+  <data name="PackTracker_Extended_Column_Status" xml:space="preserve">
+    <value>状態異常</value>
+  </data>
+  <data name="PackTracker_Extended_Guaranteed" xml:space="preserve">
+    <value>確定</value>
+  </data>
+  <data name="PackTracker_Extended_NextPackChance" xml:space="preserve">
+    <value>{0}%</value>
+  </data>
+  <data name="PackTracker_HowItWorks_Header" xml:space="preserve">
+    <value>確定ドロップの仕組み</value>
+  </data>
+  <data name="PackTracker_HowItWorks_Guarantee" xml:space="preserve">
+    <value>Blizzardは各種類のカードを、同じ種類の一定数のパック以内に確定させます。これを確定地点と呼びます。カードが出ずにパックを開封するたびにその範囲が縮まり、残りの各パックでの確率が上がります：次のパックでの確率 = 100 ÷ (確定地点 − 前回からのパック数)。100%以上で、カードは次のパックで確定します。</value>
+  </data>
+  <data name="PackTracker_HowItWorks_DropTypes" xml:space="preserve">
+    <value>各種類のカードには独自の確定ドロップがあります：エピック、レジェンド、各ゴールデンレアリティ、そしてシグネチャー・レジェンド。ゴールデン・エピックはエピックのカウントをリセットしません。確定ドロップはパックの種類ごと、アカウントごとに保持されます。</value>
+  </data>
+  <data name="PackTracker_HowItWorks_Collisions" xml:space="preserve">
+    <value>Blizzardの計算式は衝突を無視しています：パックは5枚しか入らないため、より高価値のカードが同じパックに出てそのカードを次のパックに押し出すことがあります。そのためカウントは確定地点を数パック過ぎることがあります。HDTはこれを超過として表示します。確定地点をさらに過ぎると、HDTはカウントを不確定として表示します。パックがHDTなしで開封された可能性が高いためです。</value>
+  </data>
+  <data name="PackTracker_HowItWorks_FirstTenPacks" xml:space="preserve">
+    <value>新しい拡張セットでは、最初の10パック以内にレジェンドが1枚確定します。レジェンドを開封するまで、それらのパックのレジェンド確定地点は40ではなく10です。クラス・年・キャッチアップパックにはこのルールはありません。</value>
+  </data>
+  <data name="PackTracker_Overlay_NextPackOverdue" xml:space="preserve">
+    <value>次のパック：超過</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_CheckBox_ExtendedOverlay" xml:space="preserve">
+    <value>ゴールデンおよびシグネチャーの確定ドロップも表示</value>
+  </data>
+  <data name="PackTracker_PityReset_CountFromNow" xml:space="preserve">
+    <value>今からカウント</value>
+  </data>
+  <data name="PackTracker_PityReset_CountFromNow_Tooltip" xml:space="preserve">
+    <value>これらのパックの確定ドロップを次のパックから新たにカウントし始めます。例えばモバイルで、またはHDTを閉じている間にパックを開封した後に使用します。履歴は変更されず、元に戻すことができます。</value>
+  </data>
+  <data name="PackTracker_PityReset_Active" xml:space="preserve">
+    <value>{0}からカウント中。それ以前に開封したパックはこれらの確定ドロップにはカウントされません。</value>
+  </data>
+  <data name="PackTracker_Undo" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="PackTracker_Tab_History" xml:space="preserve">
+    <value>履歴</value>
+  </data>
+  <data name="PackTracker_History_NoPacks" xml:space="preserve">
+    <value>このアカウントにはまだパックが記録されていません。</value>
+  </data>
+  <data name="PackTracker_History_OlderDay" xml:space="preserve">
+    <value>パックのある前の日</value>
+  </data>
+  <data name="PackTracker_History_NewerDay" xml:space="preserve">
+    <value>パックのある次の日</value>
+  </data>
+  <data name="PackTracker_History_DeleteConfirm_Title" xml:space="preserve">
+    <value>このパックを削除しますか？</value>
+  </data>
+  <data name="PackTracker_History_DeleteConfirm_Message" xml:space="preserve">
+    <value>このパックは履歴から削除され、それを除いて確定ドロップが再計算されます。これは元に戻せません。</value>
+  </data>
+  <data name="PackTracker_History_UnknownCard" xml:space="preserve">
+    <value>不明な{0}</value>
+  </data>
+  <data name="PackTracker_History_UnknownCardOfUnknownRarity" xml:space="preserve">
+    <value>不明なカード</value>
+  </data>
+  <data name="PackTracker_History_BatchOpen" xml:space="preserve">
+    <value>{0}パックをまとめて開封</value>
+  </data>
+  <data name="PackTracker_History_CardCount" xml:space="preserve">
+    <value>×{0}</value>
+  </data>
+  <data name="PackTracker_History_DeleteBatchConfirm_Title" xml:space="preserve">
+    <value>これら{0}パックを削除しますか？</value>
+  </data>
+  <data name="PackTracker_History_DeleteBatchConfirm_Message" xml:space="preserve">
+    <value>これらのパックはまとめて開封されたため、履歴から一緒に削除され、それらを除いて確定ドロップが再計算されます。これは元に戻せません。</value>
+  </data>
+  <data name="PackTracker_Source_Captured" xml:space="preserve">
+    <value>キャプチャ済み</value>
+  </data>
+  <data name="PackTracker_Source_Imported" xml:space="preserve">
+    <value>インポート済み</value>
+  </data>
+  <data name="PackTracker_Source_Manual" xml:space="preserve">
+    <value>手動</value>
+  </data>
+  <data name="PackTracker_Source_Bulk" xml:space="preserve">
+    <value>バルク</value>
+  </data>
+  <data name="PackTracker_Rarity_COMMON" xml:space="preserve">
+    <value>コモン</value>
+  </data>
+  <data name="PackTracker_Rarity_RARE" xml:space="preserve">
+    <value>レア</value>
+  </data>
+  <data name="PackTracker_Rarity_EPIC" xml:space="preserve">
+    <value>エピック</value>
+  </data>
+  <data name="PackTracker_Rarity_LEGENDARY" xml:space="preserve">
+    <value>レジェンド</value>
+  </data>
+  <data name="PackTracker_Premium_Golden" xml:space="preserve">
+    <value>ゴールデン</value>
+  </data>
+  <data name="PackTracker_Premium_Diamond" xml:space="preserve">
+    <value>ダイヤモンド</value>
+  </data>
+  <data name="PackTracker_Premium_Signature" xml:space="preserve">
+    <value>シグネチャー</value>
+  </data>
+  <data name="PackTracker_Tab_AddPacks" xml:space="preserve">
+    <value>パックを追加</value>
+  </data>
+  <data name="PackTracker_Account" xml:space="preserve">
+    <value>{0} · アカウント {1}</value>
+  </data>
+  <data name="PackTracker_Account_Current" xml:space="preserve">
+    <value>{0}（現在のアカウント）</value>
+  </data>
+  <data name="PackTracker_Import_Title" xml:space="preserve">
+    <value>PackTrackerプラグイン履歴をインポート</value>
+  </data>
+  <data name="PackTracker_Import_Description" xml:space="preserve">
+    <value>PackTrackerプラグインの履歴ファイル（History.xml）からパックを追加します。例えば別のPCからコピーしたものです。すでに履歴にあるパックはスキップされ、ファイルは変更されません。</value>
+  </data>
+  <data name="PackTracker_Import_File" xml:space="preserve">
+    <value>ファイル</value>
+  </data>
+  <data name="PackTracker_Import_Browse" xml:space="preserve">
+    <value>参照…</value>
+  </data>
+  <data name="PackTracker_Import_FileFilter" xml:space="preserve">
+    <value>PackTracker履歴 (*.xml)|*.xml|すべてのファイル (*.*)|*.*</value>
+  </data>
+  <data name="PackTracker_Import_ImportsTo" xml:space="preserve">
+    <value>現在のアカウント{0}にインポートします。</value>
+  </data>
+  <data name="PackTracker_Import_NoAccount" xml:space="preserve">
+    <value>HDTがどのアカウントにインポートするか把握できるよう、Hearthstoneを起動してください。</value>
+  </data>
+  <data name="PackTracker_Import_Imported" xml:space="preserve">
+    <value>{0}パックをインポートしました</value>
+  </data>
+  <data name="PackTracker_Import_Duplicates" xml:space="preserve">
+    <value>{0}個はすでに履歴にあります</value>
+  </data>
+  <data name="PackTracker_Import_Malformed" xml:space="preserve">
+    <value>{0}件の読み取れないエントリをスキップしました</value>
+  </data>
+  <data name="PackTracker_Import_FileUnreadable" xml:space="preserve">
+    <value>ファイルを読み取れませんでした。何もインポートされていません。</value>
+  </data>
+  <data name="PackTracker_Import_Undone" xml:space="preserve">
+    <value>インポートを元に戻しました。</value>
+  </data>
+  <data name="PackTracker_ImportNotice_Message" xml:space="preserve">
+    <value>PackTrackerプラグインから{0}パックが{1}にインポートされました。</value>
+  </data>
+  <data name="PackTracker_ImportNotice_OneAccount" xml:space="preserve">
+    <value>インポート全体がこのアカウントに入りました。プラグインが複数のアカウントのパックを記録していた場合、一部の確定ドロップが不確定に見えることがあります。履歴で個別のパックを削除できます。</value>
+  </data>
+  <data name="PackTracker_ImportNotice_Malformed" xml:space="preserve">
+    <value>プラグインのファイル内の{0}件の読み取れないエントリをスキップしました。</value>
+  </data>
+  <data name="PackTracker_ImportNotice_WaitingForNextAccount" xml:space="preserve">
+    <value>インポートは、次にHearthstoneでログインするアカウントに移動します。</value>
+  </data>
+  <data name="PackTracker_ImportNotice_Undone" xml:space="preserve">
+    <value>インポートを元に戻しました。プラグインのファイルは変更されておらず、「パックを追加」から再度インポートできます。</value>
+  </data>
+  <data name="PackTracker_ImportNotice_ChangeAccount" xml:space="preserve">
+    <value>アカウントを変更</value>
+  </data>
+  <data name="PackTracker_ImportNotice_MoveTo" xml:space="preserve">
+    <value>インポート全体を次に移動</value>
+  </data>
+  <data name="PackTracker_ImportNotice_NextAccount" xml:space="preserve">
+    <value>次にログインするアカウント</value>
+  </data>
+  <data name="PackTracker_ImportNotice_Undo" xml:space="preserve">
+    <value>インポートを元に戻す</value>
+  </data>
+  <data name="PackTracker_Coverage" xml:space="preserve">
+    <value>{0}記録 · {1}開封 · {2}未開封</value>
+  </data>
+  <data name="PackTracker_Coverage_Tooltip" xml:space="preserve">
+    <value>記録：履歴にあるこの種類のパック。開封：このアカウントが開封したとHearthstoneが示すこの種類のパック。未開封：まだ開封待ちのこの種類のパック。</value>
+  </data>
+  <data name="PackTracker_Coverage_GapExplanation" xml:space="preserve">
+    <value>不確定：これらのパックのうち{0}個がHDTに記録されずに開封されました。例えばまとめて開封したパック、モバイルで開封したパック、またはHDTを閉じている間に開封したパックです。これらの確定ドロップは保証できません。新たに始めるには「今からカウント」を、そのまま保つにはウィンドウ上部の「無視」を選択してください。</value>
+  </data>
+  <data name="PackTracker_CoverageGap_Message" xml:space="preserve">
+    <value>{1}のうち{0}パックがHDTに記録されずに開封されました。</value>
+  </data>
+  <data name="PackTracker_CoverageGap_Detail" xml:space="preserve">
+    <value>HDTはまとめて開封したパック、キャッチアップパック、モバイルやHDTを閉じている間に開封したパックを記録できません。選択するまで、これらのパックの確定ドロップは不確定です。</value>
+  </data>
+  <data name="PackTracker_CoverageGap_Ignore" xml:space="preserve">
+    <value>無視する</value>
+  </data>
+  <data name="PackTracker_CoverageGap_Ignore_Tooltip" xml:space="preserve">
+    <value>確定ドロップをそのまま保ちます。さらにパックが未記録になった場合にのみ再度確認されます。</value>
+  </data>
+  <data name="PackTracker_Manual_Title" xml:space="preserve">
+    <value>パックを追加</value>
+  </data>
+  <data name="PackTracker_Manual_Description" xml:space="preserve">
+    <value>HDTが見られなかった場所で開封したパック、例えばモバイルで開封したパックを入力します。各カードのレアリティと仕様があれば十分です。カード名の指定は任意です。</value>
+  </data>
+  <data name="PackTracker_Manual_Booster" xml:space="preserve">
+    <value>パック</value>
+  </data>
+  <data name="PackTracker_Manual_Opened" xml:space="preserve">
+    <value>開封</value>
+  </data>
+  <data name="PackTracker_Manual_Account" xml:space="preserve">
+    <value>アカウント</value>
+  </data>
+  <data name="PackTracker_Rarity" xml:space="preserve">
+    <value>レアリティ</value>
+  </data>
+  <data name="PackTracker_Manual_Premium" xml:space="preserve">
+    <value>プレミアム版</value>
+  </data>
+  <data name="PackTracker_Manual_Card" xml:space="preserve">
+    <value>カード（任意）</value>
+  </data>
+  <data name="PackTracker_Manual_Save" xml:space="preserve">
+    <value>パックを保存</value>
+  </data>
+  <data name="PackTracker_Manual_SaveChanges" xml:space="preserve">
+    <value>変更を保存</value>
+  </data>
+  <data name="PackTracker_Manual_Save_Tooltip" xml:space="preserve">
+    <value>Ctrl+Enter</value>
+  </data>
+  <data name="PackTracker_Manual_Saved" xml:space="preserve">
+    <value>{1}に{0}を保存しました。次のパックの準備ができました。</value>
+  </data>
+  <data name="PackTracker_Manual_SavedChanges" xml:space="preserve">
+    <value>変更を保存しました。</value>
+  </data>
+  <data name="PackTracker_Manual_EditedPackGone" xml:space="preserve">
+    <value>その間にパックが削除されたため、変更は保存されませんでした。</value>
+  </data>
+  <data name="PackTracker_Manual_Editing" xml:space="preserve">
+    <value>{1}に開封された{0}パックを編集中。</value>
+  </data>
+  <data name="PackTracker_Manual_NoAccount" xml:space="preserve">
+    <value>HDTはまだあなたのアカウントを把握していません。Hearthstoneを一度起動してから、パックを追加してください。</value>
+  </data>
+  <data name="PackTracker_Manual_InvalidTime" xml:space="preserve">
+    <value>時刻を時:分:秒の形式で入力してください。例：14:32:05。</value>
+  </data>
+  <data name="PackTracker_Manual_Warning_NoRareOrBetter" xml:space="preserve">
+    <value>レア以上のカードがありません：すべてのパックには最低でも1枚含まれます。</value>
+  </data>
+  <data name="PackTracker_Manual_Warning_PremiumDoesNotFitBooster" xml:space="preserve">
+    <value>カードの仕様はこの種類のパックからは出ません。</value>
+  </data>
+  <data name="PackTracker_Manual_Warning_TimerPastLimit" xml:space="preserve">
+    <value>{0}：このパックで{1}パック連続で出ていないことになりますが、{2}以内に確定します。</value>
+  </data>
+  <data name="PackTracker_AddPacks_OnePack" xml:space="preserve">
+    <value>1パック</value>
+  </data>
+  <data name="PackTracker_AddPacks_SeveralPacks" xml:space="preserve">
+    <value>複数のパック</value>
+  </data>
+  <data name="PackTracker_Bulk_Title" xml:space="preserve">
+    <value>複数のパックを追加</value>
+  </data>
+  <data name="PackTracker_Bulk_Description" xml:space="preserve">
+    <value>HDTが確認できなかった場所で開封したパック、例えばモバイルで開封したパックのうち、どのパックにエピックまたはレジェンドが含まれていたかだけを覚えている場合に入力します。パックごとに1行、開封した順番に並べ、それぞれが含まれていたパックにチェックを入れてください。</value>
+  </data>
+  <data name="PackTracker_Bulk_InvalidPackCount" xml:space="preserve">
+    <value>1から500までのパック数を入力してください。</value>
+  </data>
+  <data name="PackTracker_Bulk_Until" xml:space="preserve">
+    <value>まで</value>
+  </data>
+  <data name="PackTracker_Bulk_Until_Tooltip" xml:space="preserve">
+    <value>最初の時刻からこの時刻までパックを均等に分配します。これがない場合、パック同士は1秒間隔になります。</value>
+  </data>
+  <data name="PackTracker_Bulk_RangeBackwards" xml:space="preserve">
+    <value>終了が開始より前になっています。</value>
+  </data>
+  <data name="PackTracker_Bulk_Mandatory_Tooltip" xml:space="preserve">
+    <value>含まれていたパックにチェックを入れてください。チェックを入れなかったパックには含まれていません。</value>
+  </data>
+  <data name="PackTracker_Bulk_Known_Tooltip" xml:space="preserve">
+    <value>これらのパックのどれに含まれていたか覚えている場合はチェックを入れ、該当するパックにチェックを入れてください。チェックを入れない場合、これらのパックはこの確定ドロップにカウントされず、次のドロップまで同期中と表示されます。</value>
+  </data>
+  <data name="PackTracker_Bulk_Save" xml:space="preserve">
+    <value>{0}パックを保存</value>
+  </data>
+  <data name="PackTracker_Bulk_Saved" xml:space="preserve">
+    <value>{1}の{0}パックを保存しました。続けて追加できます。</value>
+  </data>
+  <data name="PackTracker_History_Drops_Held" xml:space="preserve">
+    <value>含有：{0}</value>
+  </data>
+  <data name="PackTracker_History_Drops_NotHeld" xml:space="preserve">
+    <value>非含有：{0}</value>
+  </data>
+  <data name="PackTracker_CoverageGap_AddMissing" xml:space="preserve">
+    <value>不足しているパックを追加</value>
+  </data>
+  <data name="PackTracker_CoverageGap_AddMissing_Tooltip" xml:space="preserve">
+    <value>これらのパックをまとめて入力し、どれにエピックまたはレジェンドが含まれていたかにチェックを入れてください。</value>
+  </data>
+  <data name="PackTracker_Premium_Normal" xml:space="preserve">
+    <value>ノーマル</value>
+  </data>
+  <data name="PackTracker_Tab_Statistics" xml:space="preserve">
+    <value>統計</value>
+  </data>
+  <data name="PackTracker_Statistics_AllBoosters" xml:space="preserve">
+    <value>すべてのパック</value>
+  </data>
+  <data name="PackTracker_Statistics_Packs" xml:space="preserve">
+    <value>{0}パック</value>
+  </data>
+  <data name="PackTracker_Statistics_NoPacks" xml:space="preserve">
+    <value>この選択に対して記録されたパックはまだありません。</value>
+  </data>
+  <data name="PackTracker_Statistics_CardShare" xml:space="preserve">
+    <value>カードの割合</value>
+  </data>
+  <data name="PackTracker_Statistics_PackShare" xml:space="preserve">
+    <value>パックの割合</value>
+  </data>
+  <data name="PackTracker_Statistics_PackShare_Tooltip" xml:space="preserve">
+    <value>そのようなカードを最低でも1枚含むパック。</value>
+  </data>
+  <data name="PackTracker_Statistics_Timer" xml:space="preserve">
+    <value>確定ドロップ</value>
+  </data>
+  <data name="PackTracker_Average" xml:space="preserve">
+    <value>平均</value>
+  </data>
+  <data name="PackTracker_Statistics_Average_Tooltip" xml:space="preserve">
+    <value>あなた個人の平均：完了したストリークにおけるドロップあたりのパック数。</value>
+  </data>
+  <data name="PackTracker_Statistics_LongestDrought" xml:space="preserve">
+    <value>最長の不作</value>
+  </data>
+  <data name="PackTracker_Statistics_LongestDrought_Tooltip" xml:space="preserve">
+    <value>このドロップが出ずに連続したパックの最大数。進行中のランも含みます。</value>
+  </data>
+  <data name="PackTracker_Statistics_Pulled" xml:space="preserve">
+    <value>排出</value>
+  </data>
+  <data name="PackTracker_Statistics_Pulled_Tooltip" xml:space="preserve">
+    <value>この確定ドロップをリセットするパック：このドロップを含むパック、およびゴールデンリセット設定がオンの場合はそのレアリティのゴールデン版。</value>
+  </data>
+  <data name="PackTracker_Tab_Log" xml:space="preserve">
+    <value>ログ</value>
+  </data>
+  <data name="PackTracker_Log_Count" xml:space="preserve">
+    <value>{0}・{1}</value>
+  </data>
+  <data name="PackTracker_PremiumRarity" xml:space="preserve">
+    <value>{0}・{1}</value>
+  </data>
+  <data name="PackTracker_Log_UnknownRarity" xml:space="preserve">
+    <value>不明</value>
+  </data>
+  <data name="PackTracker_Log_NoPacks" xml:space="preserve">
+    <value>記録されたパックはまだありません。</value>
+  </data>
+  <data name="PackTracker_Log_ExportCsv" xml:space="preserve">
+    <value>CSVをエクスポート…</value>
+  </data>
+  <data name="PackTracker_Log_ExportCsv_Tooltip" xml:space="preserve">
+    <value>すべてのアカウントのパックをCSVファイルとして保存します。パックごとに1行です。</value>
+  </data>
+  <data name="PackTracker_Log_SelectAll" xml:space="preserve">
+    <value>全て選択</value>
+  </data>
+  <data name="PackTracker_Log_CopyHint" xml:space="preserve">
+    <value>行を選択してCtrl+Cを押すとコピーできます。</value>
+  </data>
+  <data name="PackTracker_Log_Exported" xml:space="preserve">
+    <value>{0}パックを{1}にエクスポートしました。</value>
+  </data>
+  <data name="PackTracker_Log_ExportFailed" xml:space="preserve">
+    <value>CSVを保存できませんでした：{0}</value>
+  </data>
+  <data name="PackTracker_Log_CsvFilter" xml:space="preserve">
+    <value>CSVファイル (*.csv)|*.csv</value>
+  </data>
+  <data name="PackTracker_Log_CsvFileName" xml:space="preserve">
+    <value>パック履歴</value>
+  </data>
+  <data name="PackTracker_Tab_Sets" xml:space="preserve">
+    <value>セット</value>
+  </data>
+  <data name="PackTracker_Sets_Playable" xml:space="preserve">
+    <value>使用可能</value>
+  </data>
+  <data name="PackTracker_Sets_Playable_Tooltip" xml:space="preserve">
+    <value>そのセットでプレイできる割合：任意の仕様のコピーがカウントされ、カードごとに最大2枚、レジェンドごとに1枚まで。</value>
+  </data>
+  <data name="PackTracker_Sets_PlayableDust_Tooltip" xml:space="preserve">
+    <value>不足しているプレイ可能なコピーを作成するためのダスト。</value>
+  </data>
+  <data name="PackTracker_Sets_Golden_Tooltip" xml:space="preserve">
+    <value>そのセットのゴールデン所有割合：ゴールデンのコピーのみカウントされ、カードごとに最大2枚、レジェンドごとに1枚まで。</value>
+  </data>
+  <data name="PackTracker_Sets_GoldenDust_Tooltip" xml:space="preserve">
+    <value>不足しているゴールデンのコピーを作成するためのダスト。</value>
+  </data>
+  <data name="PackTracker_Sets_DustToComplete" xml:space="preserve">
+    <value>完成までのダスト</value>
+  </data>
+  <data name="PackTracker_Sets_Signature_Tooltip" xml:space="preserve">
+    <value>シグネチャーとして所有しているレジェンド。</value>
+  </data>
+  <data name="PackTracker_Sets_Diamond_Tooltip" xml:space="preserve">
+    <value>ダイヤモンドとして所有しているレジェンド。</value>
+  </data>
+  <data name="PackTracker_Sets_DuplicateDust" xml:space="preserve">
+    <value>重複ダスト</value>
+  </data>
+  <data name="PackTracker_Sets_DuplicateDust_Tooltip" xml:space="preserve">
+    <value>カードごとに2枚、レジェンドごとに1枚を超えるコピーを分解して得られるダスト。最良のコピー（ダイヤモンド、シグネチャー、ゴールデン、次に通常）を残します。余分なシグネチャーとダイヤモンドのコピーはカウントされません。</value>
+  </data>
+  <data name="PackTracker_Sets_NoCollection" xml:space="preserve">
+    <value>HDTはまだあなたのコレクションを読み込んでいません。Hearthstoneを起動すると、ここに表示されます。</value>
+  </data>
+  <data name="PackTracker_Sets_Wild_Tooltip" xml:space="preserve">
+    <value>すべてのセット。ワイルドフォーマットはすべてを含むため。</value>
   </data>
 </root>

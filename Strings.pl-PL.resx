@@ -471,8 +471,8 @@
   <data name="Options_DeckWindows_CheckBox_HsForeground" xml:space="preserve">
     <value>Tylko gdy Hearthstone jest aktywny</value>
   </data>
-  <data name="Options_DeckWindows_CheckBox_BattlegroundsMechanic" xml:space="preserve">
-    <value>Mechanika Ustawek (Anomalia/Bóstwo)</value>
+  <data name="Options_DeckWindows_CheckBox_BattlegroundsSessionRecap" xml:space="preserve">
+    <value>Podsumowanie sesji Ustawki</value>
   </data>
   <data name="Options_DeckWindows_CheckBox_CardTooltips" xml:space="preserve">
     <value>Opis kart</value>
@@ -2984,6 +2984,15 @@
   <data name="Banner_PluginsDeprecation" xml:space="preserve">
     <value>Wtyczki przestaną działać w Hearthstone Deck Tracker 30 listopada 2026 r. &lt;0&gt;Dowiedz się więcej&lt;/0&gt;</value>
   </data>
+  <data name="Banner_PluginsRemoved" xml:space="preserve">
+    <value>Aby zapewnić bezpieczeństwo Hearthstone Deck Tracker, pluginy nie są już obsługiwane. &lt;0&gt;Dowiedz się więcej&lt;/0&gt;</value>
+  </data>
+  <data name="Banner_PluginsRemoved_SomeMigrated" xml:space="preserve">
+    <value>Niektóre z twoich istniejących pluginów zostały przeniesione do odpowiadających im funkcji w Hearthstone Deck Tracker. &lt;0&gt;Dowiedz się więcej&lt;/0&gt;</value>
+  </data>
+  <data name="Banner_PluginsRemoved_AllMigrated" xml:space="preserve">
+    <value>Twoje istniejące pluginy zostały przeniesione do odpowiadających im funkcji w Hearthstone Deck Tracker. &lt;0&gt;Dowiedz się więcej&lt;/0&gt;</value>
+  </data>
   <data name="Options_HSReplay_Account_LoginPrompt1" xml:space="preserve">
     <value>Zaloguj się aby mieć dostęp do swoich powtórek oraz wszystkich usług HSReplay.net</value>
   </data>
@@ -3316,6 +3325,9 @@
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowTurnCounter" xml:space="preserve">
     <value>Show turn counter</value>
   </data>
+  <data name="Options_Overlay_Battlegrounds_CheckBox_ShowApmCounter" xml:space="preserve">
+    <value>Pokaż akcje na minutę (APM)</value>
+  </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_LeaderboardTierAndTribe" xml:space="preserve">
     <value>Pokazuj poziom Karczmy i główny rodzaj stronnika obok tabeli wyników</value>
   </data>
@@ -3330,6 +3342,9 @@
   </data>
   <data name="Overlay_Battlegrounds_Turn_Counter" xml:space="preserve">
     <value>Tura {0}</value>
+  </data>
+  <data name="Overlay_Battlegrounds_Apm_Counter" xml:space="preserve">
+    <value>{0} APM</value>
   </data>
   <data name="Toast_Battlegrounds_Compare_Heroes" xml:space="preserve">
     <value>Porównaj Bohaterów</value>
@@ -3431,7 +3446,7 @@
     <value>Nie można uzyskać dokładnych wyników</value>
   </data>
   <data name="BobsBuddyStatusMessage_WaitingForTeammates" xml:space="preserve">
-    <value>Waiting For Teammates...</value>
+    <value>Oczekiwanie na członków drużyny...</value>
   </data>
   <data name="BobsBuddyStatusMessage_WaitingForCombat" xml:space="preserve">
     <value>Oczekiwanie Na Walkę...</value>
@@ -3446,19 +3461,19 @@
     <value>Poprzednia Walka</value>
   </data>
   <data name="BobsBuddyStatusMessage_ShowPreviousCombat" xml:space="preserve">
-    <value>Show Previous Combat</value>
+    <value>Pokaż poprzednią walkę</value>
   </data>
   <data name="BobsBuddyStatusMessage_CurrentCombatPartial" xml:space="preserve">
-    <value>Current Combat (1 Player Not Seen)</value>
+    <value>Obecna walka (1 gracz niewidoczny)</value>
   </data>
   <data name="BobsBuddyStatusMessage_ShowCurrentCombatPartial" xml:space="preserve">
-    <value>Show Current Combat (1 Player Not Seen)</value>
+    <value>Pokaż obecną walkę (1 gracz niewidoczny)</value>
   </data>
   <data name="BobsBuddyStatusMessage_PreviousCombatPartial" xml:space="preserve">
-    <value>Previous Combat (1 Player Not Seen)</value>
+    <value>Poprzednia walka (1 gracz niewidoczny)</value>
   </data>
   <data name="BobsBuddyStatusMessage_ShowPreviousCombatPartial" xml:space="preserve">
-    <value>Show Previous Combat (1 Player Not Seen)</value>
+    <value>Pokaż poprzednią walkę (1 gracz niewidoczny)</value>
   </data>
   <data name="BobsBuddyPanel_Label_Lethal" xml:space="preserve">
     <value>ŚMIERĆ</value>
@@ -3745,6 +3760,9 @@
   <data name="Battlegrounds_Session_Header_Label_Latest_Games" xml:space="preserve">
     <value>Ostatnie gry</value>
   </data>
+  <data name="Battlegrounds_Session_Header_Label_LeaderboardRatings" xml:space="preserve">
+    <value>Oceny rankingowe</value>
+  </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowSessionRecap" xml:space="preserve">
     <value>Enable session recap overlay</value>
   </data>
@@ -3752,10 +3770,13 @@
     <value>Show banned minion types</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowMMR" xml:space="preserve">
-    <value>Show start and current MMR</value>
+    <value>Pokaż początkowy i bieżący ranking (MMR)</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowLatestGames" xml:space="preserve">
     <value>Show latest games played this session</value>
+  </data>
+  <data name="Options_Overlay_Battlegrounds_CheckBox_ShowLeaderboardRatings" xml:space="preserve">
+    <value>Pokaż listę ocen rankingowych</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowExternalWindow" xml:space="preserve">
     <value>Show session recap window</value>
@@ -3843,6 +3864,9 @@
   </data>
   <data name="Battlegrounds_Session_Text_WaitingNextGame" xml:space="preserve">
     <value>Oczekiwanie na następną grę</value>
+  </data>
+  <data name="Battlegrounds_Session_Text_WaitingHeroPicks" xml:space="preserve">
+    <value>Oczekiwanie na wybór bohaterów</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowSessionRecapBetweenGames" xml:space="preserve">
     <value>Show session recap between games</value>
@@ -4109,7 +4133,7 @@
     <value>UKRYJ STATYSTYKI BOHATERÓW</value>
   </data>
   <data name="BobsBuddyStatusMessage_UnsupportedCards" xml:space="preserve">
-    <value>Found unsupported cards</value>
+    <value>Znaleziono nieobsługiwane karty</value>
   </data>
   <data name="Enum_DeckPanel_ETCBand" xml:space="preserve">
     <value>Liga Z.Ł.A.</value>
@@ -4301,16 +4325,16 @@
     <value>Zaklęcia</value>
   </data>
   <data name="BobsBuddyStatusMessage_ShowFinalCombat" xml:space="preserve">
-    <value>Show Final Combat</value>
+    <value>Pokaż ostatnią walkę</value>
   </data>
   <data name="BobsBuddyStatusMessage_FinalCombat" xml:space="preserve">
-    <value>Final Combat</value>
+    <value>Ostatnia walka</value>
   </data>
   <data name="BobsBuddyStatusMessage_ShowFinalCombatPartial" xml:space="preserve">
-    <value>Show Final Combat (1 Player Not Seen)</value>
+    <value>Pokaż ostatnią walkę (1 gracz niewidoczny)</value>
   </data>
   <data name="BobsBuddyStatusMessage_FinalCombatPartial" xml:space="preserve">
-    <value>Final Combat (1 Player Not Seen)</value>
+    <value>Ostatnia walka (1 gracz niewidoczny)</value>
   </data>
   <data name="BattlegroundsPreLobby_TrialsRemaining_Tooltip" xml:space="preserve">
     <value>Wypróbuj nakładkę POZIOM7 za darmo przez ograniczoną liczbę gier, a co pewien czas damy Ci więcej prób.</value>
@@ -5572,5 +5596,593 @@
   </data>
   <data name="MessageDialogs_AutosquelchMigrated_Text" xml:space="preserve">
     <value>Autosquelch jest teraz wbudowany w HDT, a wtyczka została wyłączona. Możesz go wyłączyć w Opcje &gt; Nakładka &gt; Ogólne (włącz opcje zaawansowane, aby go zobaczyć).</value>
+  </data>
+  <data name="PackTracker_Booster_Unknown" xml:space="preserve">
+    <value>Nieznany zestaw ({0})</value>
+  </data>
+  <data name="PackTracker_Booster_Golden" xml:space="preserve">
+    <value>Złota karta: {0}</value>
+  </data>
+  <data name="PackTracker_Booster_SignatureGolden" xml:space="preserve">
+    <value>Specjalna Złota {0}</value>
+  </data>
+  <data name="PackTracker_Booster_CatchUp" xml:space="preserve">
+    <value>{0} – wyrównawczy</value>
+  </data>
+  <data name="PackTracker_Booster_ClassPack" xml:space="preserve">
+    <value>Pakiet {0}</value>
+  </data>
+  <data name="PackTracker_Booster_YearOfTheDragon" xml:space="preserve">
+    <value>Rok Smoka</value>
+  </data>
+  <data name="PackTracker_Booster_YearOfThePhoenix" xml:space="preserve">
+    <value>Rok Feniksa</value>
+  </data>
+  <data name="PackTracker_Booster_YearOfThePegasus" xml:space="preserve">
+    <value>Rok Pegaza</value>
+  </data>
+  <data name="PackTracker_Booster_YearOfTheRaptor" xml:space="preserve">
+    <value>Rok Raptora</value>
+  </data>
+  <data name="PackTracker_Booster_FirstPurchaseLegacy" xml:space="preserve">
+    <value>Pakiet za pierwszy zakup (Historyczne)</value>
+  </data>
+  <data name="PackTracker_Booster_SignUpReward" xml:space="preserve">
+    <value>Klasyczny (nagroda za rejestrację)</value>
+  </data>
+  <data name="PackTracker_Booster_MammothBundle" xml:space="preserve">
+    <value>Pakiet z mamuciego zestawu</value>
+  </data>
+  <data name="PackTracker_Booster_FirstPurchase" xml:space="preserve">
+    <value>Pakiet za pierwszy zakup</value>
+  </data>
+  <data name="PackTracker_Window_Title" xml:space="preserve">
+    <value>Śledzenie pakietów</value>
+  </data>
+  <data name="PackTracker_Tab_PityTimers" xml:space="preserve">
+    <value>Gwarantowane karty</value>
+  </data>
+  <data name="PackTracker_Boosters_OnlyBuyable" xml:space="preserve">
+    <value>Pokaż tylko pakiety do kupienia</value>
+  </data>
+  <data name="PackTracker_Boosters_Search" xml:space="preserve">
+    <value>Szukaj pakietów</value>
+  </data>
+  <data name="PackTracker_Group_Expansions" xml:space="preserve">
+    <value>Dodatki</value>
+  </data>
+  <data name="PackTracker_Group_GoldenAndSpecial" xml:space="preserve">
+    <value>Złote i specjalne</value>
+  </data>
+  <data name="PackTracker_Group_Other" xml:space="preserve">
+    <value>Inne źródło</value>
+  </data>
+  <data name="PackTracker_PityTimer_ValueCaption" xml:space="preserve">
+    <value>pakietów od ostatniej</value>
+  </data>
+  <data name="PackTracker_PityTimer_NextPackChance" xml:space="preserve">
+    <value>{0}% szans w następnym pakiecie</value>
+  </data>
+  <data name="PackTracker_PityTimer_GuaranteedNextPack" xml:space="preserve">
+    <value>Gwarantowana w następnym pakiecie</value>
+  </data>
+  <data name="PackTracker_PityTimer_PacksUntilGuaranteed" xml:space="preserve">
+    <value>Gwarantowana w ciągu {0} pakietów</value>
+  </data>
+  <data name="PackTracker_PityTimer_Synced" xml:space="preserve">
+    <value>Zsynchronizowano</value>
+  </data>
+  <data name="PackTracker_PityTimer_Syncing" xml:space="preserve">
+    <value>Synchronizowanie</value>
+  </data>
+  <data name="PackTracker_PityTimer_SyncingExplanation" xml:space="preserve">
+    <value>Synchronizowanie: HDT nie wie, ile takich pakietów otworzyłeś, zanim zaczął je zapisywać, więc licznik może być za niski. Stanie się dokładny, gdy następnym razem otworzysz kartę tego rodzaju.</value>
+  </data>
+  <data name="PackTracker_NoPityTimers" xml:space="preserve">
+    <value>Te pakiety nie mają gwarantowanych kart Epickich ani Legendarnych.</value>
+  </data>
+  <data name="PackTracker_NoAccount" xml:space="preserve">
+    <value>Uruchom Hearthstone, aby HDT wiedział, dla którego konta pokazać gwarantowane karty.</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_Label_Recording" xml:space="preserve">
+    <value>Zapisywanie</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_CheckBox_Tracking" xml:space="preserve">
+    <value>Zapisuj pakiety, które otwieram</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_Tracking_Description" xml:space="preserve">
+    <value>Gdy włączone, każdy pakiet otwarty w Hearthstone podczas działania HDT jest zapisywany w historii pakietów na tym komputerze.</value>
+  </data>
+  <data name="PackTracker_Overlay_NextPack" xml:space="preserve">
+    <value>Następny pakiet: {0}%</value>
+  </data>
+  <data name="PackTracker_Overlay_NextPackGuaranteed" xml:space="preserve">
+    <value>Następny pakiet: gwarantowany</value>
+  </data>
+  <data name="PackTracker_Overlay_PacksThisVisit" xml:space="preserve">
+    <value>Pakiety w tej sesji: {0}</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_CheckBox_Overlay" xml:space="preserve">
+    <value>Pokazuj gwarantowane karty na ekranie otwierania pakietów</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_Label_OverlaySide" xml:space="preserve">
+    <value>Strona okna Hearthstone</value>
+  </data>
+  <data name="Enum_PackTrackerOverlaySide_Right" xml:space="preserve">
+    <value>Prawo</value>
+  </data>
+  <data name="Enum_PackTrackerOverlaySide_Left" xml:space="preserve">
+    <value>Lewo</value>
+  </data>
+  <data name="PackTracker_PityTimer_Overdue" xml:space="preserve">
+    <value>Zaległa</value>
+  </data>
+  <data name="PackTracker_PityTimer_Uncertain" xml:space="preserve">
+    <value>Niepewna</value>
+  </data>
+  <data name="PackTracker_PityTimer_OverdueExplanation" xml:space="preserve">
+    <value>Zaległa: pakiet, w którym ta karta była gwarantowana, minął bez niej. To normalne: karta o większej wartości może zająć jej miejsce i przesunąć ją do jednego z kolejnych pakietów.</value>
+  </data>
+  <data name="PackTracker_PityTimer_UncertainExplanation" xml:space="preserve">
+    <value>Niepewna: ten licznik przekroczył swoją gwarancję bardziej, niż pozwalają zasady Blizzarda, więc część tych pakietów najpewniej otwarto bez zapisu przez HDT. Licznik jest prawdopodobnie błędny. Stanie się ponownie dokładny, gdy następnym razem otworzysz kartę tego rodzaju.</value>
+  </data>
+  <data name="PackTracker_PityTimer_FirstTenPacks" xml:space="preserve">
+    <value>Jedna karta Legendarna jest gwarantowana w ciągu pierwszych 10 takich pakietów, więc jej gwarancja wynosi 10, dopóki jej nie otworzysz.</value>
+  </data>
+  <data name="PackTracker_PityTimer_StreakStats" xml:space="preserve">
+    <value>Średnio {0} · najdłużej {1} · {2} serii</value>
+  </data>
+  <data name="PackTracker_PityTimer_NoStreaks" xml:space="preserve">
+    <value>Brak ukończonych serii</value>
+  </data>
+  <data name="PackTracker_PityTimer_StreaksChartTooltip" xml:space="preserve">
+    <value>Każdy słupek to jedna z twoich poprzednich serii: pakiety otwarte, zanim wypadła karta. Czerwona linia: najdłuższa seria dozwolona przez gwarancję. Linia przerywana: twoja średnia.</value>
+  </data>
+  <data name="PackTracker_Extended_Header" xml:space="preserve">
+    <value>Gwarantowane złote i specjalne karty</value>
+  </data>
+  <data name="PackTracker_Extended_Column_DropType" xml:space="preserve">
+    <value>Typ karty</value>
+  </data>
+  <data name="PackTracker_Extended_Column_NextPack" xml:space="preserve">
+    <value>Następny pakiet</value>
+  </data>
+  <data name="PackTracker_Extended_Column_Longest" xml:space="preserve">
+    <value>Najdłużej</value>
+  </data>
+  <data name="PackTracker_Extended_Column_Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="PackTracker_Extended_Guaranteed" xml:space="preserve">
+    <value>Gwarantowana</value>
+  </data>
+  <data name="PackTracker_Extended_NextPackChance" xml:space="preserve">
+    <value>{0}%</value>
+  </data>
+  <data name="PackTracker_HowItWorks_Header" xml:space="preserve">
+    <value>Jak działają gwarantowane karty</value>
+  </data>
+  <data name="PackTracker_HowItWorks_Guarantee" xml:space="preserve">
+    <value>Blizzard gwarantuje każdy rodzaj karty w ustalonej liczbie pakietów tego samego rodzaju, zwanej gwarancją. Każdy otwarty pakiet bez tej karty zmniejsza to okno, więc twoje szanse w każdym kolejnym pakiecie rosną: szansa w następnym pakiecie = 100 ÷ (gwarancja − pakiety od ostatniej). Przy 100% lub więcej karta jest gwarantowana w następnym pakiecie.</value>
+  </data>
+  <data name="PackTracker_HowItWorks_DropTypes" xml:space="preserve">
+    <value>Każdy rodzaj karty ma własną gwarantowaną kartę: Epicka, Legendarna, każda rzadkość złota oraz Specjalna Legendarna. Złota Epicka nie resetuje licznika Epickich. Gwarantowane karty są liczone osobno dla każdego rodzaju pakietu i każdego konta.</value>
+  </data>
+  <data name="PackTracker_HowItWorks_Collisions" xml:space="preserve">
+    <value>Wzór Blizzarda ignoruje kolizje: karta o większej wartości może wypaść w tym samym pakiecie i przesunąć kartę do następnego, bo pakiet mieści tylko 5 kart. Dlatego licznik może przekroczyć gwarancję o pakiet lub dwa. HDT pokazuje to jako zaległe. Dalej za gwarancją HDT pokazuje licznik jako niepewny, bo pakiety najpewniej otwarto bez HDT.</value>
+  </data>
+  <data name="PackTracker_HowItWorks_FirstTenPacks" xml:space="preserve">
+    <value>W nowym dodatku jedna karta Legendarna jest gwarantowana w ciągu pierwszych 10 pakietów. Dopóki jej nie otworzysz, gwarancja Legendarnej dla tych pakietów wynosi 10 zamiast 40. Pakiety klasowe, roczne i wyrównawcze nie podlegają tej zasadzie.</value>
+  </data>
+  <data name="PackTracker_Overlay_NextPackOverdue" xml:space="preserve">
+    <value>Następny pakiet: zaległy</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_CheckBox_ExtendedOverlay" xml:space="preserve">
+    <value>Pokaż też gwarantowane złote i specjalne karty</value>
+  </data>
+  <data name="PackTracker_PityReset_CountFromNow" xml:space="preserve">
+    <value>Licz od teraz</value>
+  </data>
+  <data name="PackTracker_PityReset_CountFromNow_Tooltip" xml:space="preserve">
+    <value>Zacznij liczyć gwarantowane karty dla tych pakietów od nowa, od następnego pakietu – na przykład po otwarciu pakietów na telefonie lub przy zamkniętym HDT. Twoja historia nie jest zmieniana i możesz to cofnąć.</value>
+  </data>
+  <data name="PackTracker_PityReset_Active" xml:space="preserve">
+    <value>Liczenie od {0}. Pakiety otwarte wcześniej nie liczą się do tych gwarantowanych kart.</value>
+  </data>
+  <data name="PackTracker_Undo" xml:space="preserve">
+    <value>Cofnij</value>
+  </data>
+  <data name="PackTracker_Tab_History" xml:space="preserve">
+    <value>Historia</value>
+  </data>
+  <data name="PackTracker_History_NoPacks" xml:space="preserve">
+    <value>Brak zapisanych pakietów na tym koncie.</value>
+  </data>
+  <data name="PackTracker_History_OlderDay" xml:space="preserve">
+    <value>Poprzedni dzień z pakietami</value>
+  </data>
+  <data name="PackTracker_History_NewerDay" xml:space="preserve">
+    <value>Następny dzień z pakietami</value>
+  </data>
+  <data name="PackTracker_History_DeleteConfirm_Title" xml:space="preserve">
+    <value>Usunąć ten pakiet?</value>
+  </data>
+  <data name="PackTracker_History_DeleteConfirm_Message" xml:space="preserve">
+    <value>Pakiet zostanie usunięty z historii, a gwarantowane karty przeliczone bez niego. Tego nie można cofnąć.</value>
+  </data>
+  <data name="PackTracker_History_UnknownCard" xml:space="preserve">
+    <value>Nieznana {0}</value>
+  </data>
+  <data name="PackTracker_History_UnknownCardOfUnknownRarity" xml:space="preserve">
+    <value>Nieznana karta</value>
+  </data>
+  <data name="PackTracker_History_BatchOpen" xml:space="preserve">
+    <value>{0} pakietów otwartych naraz</value>
+  </data>
+  <data name="PackTracker_History_CardCount" xml:space="preserve">
+    <value>×{0}</value>
+  </data>
+  <data name="PackTracker_History_DeleteBatchConfirm_Title" xml:space="preserve">
+    <value>Usunąć te {0} pakietów?</value>
+  </data>
+  <data name="PackTracker_History_DeleteBatchConfirm_Message" xml:space="preserve">
+    <value>Te pakiety otwarto naraz, więc są usuwane z historii razem, a gwarantowane karty przeliczane bez nich. Tego nie można cofnąć.</value>
+  </data>
+  <data name="PackTracker_Source_Captured" xml:space="preserve">
+    <value>Przechwycone</value>
+  </data>
+  <data name="PackTracker_Source_Imported" xml:space="preserve">
+    <value>Zaimportowane</value>
+  </data>
+  <data name="PackTracker_Source_Manual" xml:space="preserve">
+    <value>Ręcznie</value>
+  </data>
+  <data name="PackTracker_Source_Bulk" xml:space="preserve">
+    <value>Krzepnięcie</value>
+  </data>
+  <data name="PackTracker_Rarity_COMMON" xml:space="preserve">
+    <value>Zwykły</value>
+  </data>
+  <data name="PackTracker_Rarity_RARE" xml:space="preserve">
+    <value>Rzadki</value>
+  </data>
+  <data name="PackTracker_Rarity_EPIC" xml:space="preserve">
+    <value>Epicki</value>
+  </data>
+  <data name="PackTracker_Rarity_LEGENDARY" xml:space="preserve">
+    <value>Legendarny</value>
+  </data>
+  <data name="PackTracker_Premium_Golden" xml:space="preserve">
+    <value>Złota</value>
+  </data>
+  <data name="PackTracker_Premium_Diamond" xml:space="preserve">
+    <value>Diament</value>
+  </data>
+  <data name="PackTracker_Premium_Signature" xml:space="preserve">
+    <value>Specjalna</value>
+  </data>
+  <data name="PackTracker_Tab_AddPacks" xml:space="preserve">
+    <value>Dodaj pakiety</value>
+  </data>
+  <data name="PackTracker_Account" xml:space="preserve">
+    <value>{0} · konto {1}</value>
+  </data>
+  <data name="PackTracker_Account_Current" xml:space="preserve">
+    <value>{0} (bieżące konto)</value>
+  </data>
+  <data name="PackTracker_Import_Title" xml:space="preserve">
+    <value>Importuj historię wtyczki PackTracker</value>
+  </data>
+  <data name="PackTracker_Import_Description" xml:space="preserve">
+    <value>Dodaje pakiety z pliku historii wtyczki PackTracker (History.xml), na przykład skopiowanego z innego komputera. Pakiety już obecne w historii są pomijane, a plik nie jest zmieniany.</value>
+  </data>
+  <data name="PackTracker_Import_File" xml:space="preserve">
+    <value>Plik</value>
+  </data>
+  <data name="PackTracker_Import_Browse" xml:space="preserve">
+    <value>Przeglądaj…</value>
+  </data>
+  <data name="PackTracker_Import_FileFilter" xml:space="preserve">
+    <value>Historia PackTracker (*.xml)|*.xml|Wszystkie pliki (*.*)|*.*</value>
+  </data>
+  <data name="PackTracker_Import_ImportsTo" xml:space="preserve">
+    <value>Importuje do {0}, bieżącego konta.</value>
+  </data>
+  <data name="PackTracker_Import_NoAccount" xml:space="preserve">
+    <value>Uruchom Hearthstone, aby HDT wiedział, do którego konta importować.</value>
+  </data>
+  <data name="PackTracker_Import_Imported" xml:space="preserve">
+    <value>Zaimportowano {0} pakietów</value>
+  </data>
+  <data name="PackTracker_Import_Duplicates" xml:space="preserve">
+    <value>{0} już w twojej historii</value>
+  </data>
+  <data name="PackTracker_Import_Malformed" xml:space="preserve">
+    <value>Pominięto {0} nieczytelnych wpisów</value>
+  </data>
+  <data name="PackTracker_Import_FileUnreadable" xml:space="preserve">
+    <value>Nie udało się odczytać pliku. Nic nie zaimportowano.</value>
+  </data>
+  <data name="PackTracker_Import_Undone" xml:space="preserve">
+    <value>Import cofnięty.</value>
+  </data>
+  <data name="PackTracker_ImportNotice_Message" xml:space="preserve">
+    <value>{0} pakietów zaimportowano z wtyczki PackTracker do {1}.</value>
+  </data>
+  <data name="PackTracker_ImportNotice_OneAccount" xml:space="preserve">
+    <value>Cały import trafił na to jedno konto. Jeśli wtyczka śledziła pakiety z kilku kont, niektóre gwarantowane karty mogą wyglądać na niepewne; pojedyncze pakiety możesz usunąć w Historii.</value>
+  </data>
+  <data name="PackTracker_ImportNotice_Malformed" xml:space="preserve">
+    <value>Pominięto {0} nieczytelnych wpisów w pliku wtyczki.</value>
+  </data>
+  <data name="PackTracker_ImportNotice_WaitingForNextAccount" xml:space="preserve">
+    <value>Import przejdzie na następne konto, na które zalogujesz się w Hearthstone.</value>
+  </data>
+  <data name="PackTracker_ImportNotice_Undone" xml:space="preserve">
+    <value>Import został cofnięty. Plik wtyczki jest niezmieniony i możesz go zaimportować ponownie w Dodaj pakiety.</value>
+  </data>
+  <data name="PackTracker_ImportNotice_ChangeAccount" xml:space="preserve">
+    <value>Zmień konto</value>
+  </data>
+  <data name="PackTracker_ImportNotice_MoveTo" xml:space="preserve">
+    <value>Przenieś cały import do</value>
+  </data>
+  <data name="PackTracker_ImportNotice_NextAccount" xml:space="preserve">
+    <value>Następne konto, na które się zaloguję</value>
+  </data>
+  <data name="PackTracker_ImportNotice_Undo" xml:space="preserve">
+    <value>Cofnij import</value>
+  </data>
+  <data name="PackTracker_Coverage" xml:space="preserve">
+    <value>{0} zapisanych · {1} otwartych · {2} nieotwartych</value>
+  </data>
+  <data name="PackTracker_Coverage_Tooltip" xml:space="preserve">
+    <value>Zapisane: pakiety tego rodzaju w twojej historii. Otwarte: pakiety tego rodzaju, które według Hearthstone to konto otworzyło. Nieotwarte: pakiety tego rodzaju wciąż czekające na otwarcie.</value>
+  </data>
+  <data name="PackTracker_Coverage_GapExplanation" xml:space="preserve">
+    <value>Niepewne: {0} z tych pakietów otwarto bez zapisu przez HDT, na przykład pakiety otwarte kilka naraz, na telefonie lub przy zamkniętym HDT. Za te gwarantowane karty nie można ręczyć. Wybierz „Licz od teraz”, aby zacząć je od nowa, lub „Ignoruj” na górze okna, aby zostawić je bez zmian.</value>
+  </data>
+  <data name="PackTracker_CoverageGap_Message" xml:space="preserve">
+    <value>{0} pakietów z {1} otwarto bez zapisu przez HDT.</value>
+  </data>
+  <data name="PackTracker_CoverageGap_Detail" xml:space="preserve">
+    <value>HDT nie może zapisać pakietów otwartych kilka naraz, pakietów wyrównawczych ani pakietów otwartych na telefonie lub przy zamkniętym HDT. Dopóki nie dokonasz wyboru, gwarantowane karty tych pakietów są niepewne.</value>
+  </data>
+  <data name="PackTracker_CoverageGap_Ignore" xml:space="preserve">
+    <value>Ignoruj</value>
+  </data>
+  <data name="PackTracker_CoverageGap_Ignore_Tooltip" xml:space="preserve">
+    <value>Zostaw gwarantowane karty bez zmian. Zapytamy ponownie tylko wtedy, gdy więcej pakietów pozostanie niezapisanych.</value>
+  </data>
+  <data name="PackTracker_Manual_Title" xml:space="preserve">
+    <value>Dodaj pakiet</value>
+  </data>
+  <data name="PackTracker_Manual_Description" xml:space="preserve">
+    <value>Wprowadź pakiet otwarty tam, gdzie HDT nie mógł go zobaczyć, na przykład na telefonie. Wystarczy rzadkość i wersja premium każdej karty; nazwanie karty jest opcjonalne.</value>
+  </data>
+  <data name="PackTracker_Manual_Booster" xml:space="preserve">
+    <value>Pakiet</value>
+  </data>
+  <data name="PackTracker_Manual_Opened" xml:space="preserve">
+    <value>Otwarto</value>
+  </data>
+  <data name="PackTracker_Manual_Account" xml:space="preserve">
+    <value>Konto</value>
+  </data>
+  <data name="PackTracker_Rarity" xml:space="preserve">
+    <value>Rzadkość</value>
+  </data>
+  <data name="PackTracker_Manual_Premium" xml:space="preserve">
+    <value>Premium</value>
+  </data>
+  <data name="PackTracker_Manual_Card" xml:space="preserve">
+    <value>Karta (opcjonalnie)</value>
+  </data>
+  <data name="PackTracker_Manual_Save" xml:space="preserve">
+    <value>Zapisz pakiet</value>
+  </data>
+  <data name="PackTracker_Manual_SaveChanges" xml:space="preserve">
+    <value>Zapisz zmiany</value>
+  </data>
+  <data name="PackTracker_Manual_Save_Tooltip" xml:space="preserve">
+    <value>Ctrl+Enter</value>
+  </data>
+  <data name="PackTracker_Manual_Saved" xml:space="preserve">
+    <value>Zapisano {0} o {1}. Gotowe na następny pakiet.</value>
+  </data>
+  <data name="PackTracker_Manual_SavedChanges" xml:space="preserve">
+    <value>Zmiany zapisane.</value>
+  </data>
+  <data name="PackTracker_Manual_EditedPackGone" xml:space="preserve">
+    <value>Pakiet został w międzyczasie usunięty, więc zmiany nie zostały zapisane.</value>
+  </data>
+  <data name="PackTracker_Manual_Editing" xml:space="preserve">
+    <value>Edytowanie pakietu {0} otwartego {1}.</value>
+  </data>
+  <data name="PackTracker_Manual_NoAccount" xml:space="preserve">
+    <value>HDT nie zna jeszcze twojego konta. Uruchom raz Hearthstone, a potem dodaj pakiet.</value>
+  </data>
+  <data name="PackTracker_Manual_InvalidTime" xml:space="preserve">
+    <value>Wprowadź czas jako godziny:minuty:sekundy, na przykład 14:32:05.</value>
+  </data>
+  <data name="PackTracker_Manual_Warning_NoRareOrBetter" xml:space="preserve">
+    <value>Brak karty Rzadkiej lub lepszej: każdy pakiet mieści co najmniej jedną.</value>
+  </data>
+  <data name="PackTracker_Manual_Warning_PremiumDoesNotFitBooster" xml:space="preserve">
+    <value>Wersja premium karty nie może pochodzić z tego rodzaju pakietu.</value>
+  </data>
+  <data name="PackTracker_Manual_Warning_TimerPastLimit" xml:space="preserve">
+    <value>{0}: ten pakiet daje {1} pakietów z rzędu bez takiej karty, ale jedna jest gwarantowana w ciągu {2}.</value>
+  </data>
+  <data name="PackTracker_AddPacks_OnePack" xml:space="preserve">
+    <value>Jeden pakiet</value>
+  </data>
+  <data name="PackTracker_AddPacks_SeveralPacks" xml:space="preserve">
+    <value>Kilka pakietów</value>
+  </data>
+  <data name="PackTracker_Bulk_Title" xml:space="preserve">
+    <value>Dodaj kilka pakietów</value>
+  </data>
+  <data name="PackTracker_Bulk_Description" xml:space="preserve">
+    <value>Wprowadź pakiety otwarte tam, gdzie HDT nie mógł ich zobaczyć, na przykład na telefonie, gdy pamiętasz tylko, które pakiety zawierały kartę Epicką lub Legendarną. Jeden wiersz na pakiet, w kolejności otwierania: zaznacz pakiety, które zawierały każdą z nich.</value>
+  </data>
+  <data name="PackTracker_Bulk_InvalidPackCount" xml:space="preserve">
+    <value>Wprowadź liczbę pakietów od 1 do 500.</value>
+  </data>
+  <data name="PackTracker_Bulk_Until" xml:space="preserve">
+    <value>do</value>
+  </data>
+  <data name="PackTracker_Bulk_Until_Tooltip" xml:space="preserve">
+    <value>Rozłóż pakiety równomiernie od pierwszego czasu do tego. Bez tego pakiety są co sekundę.</value>
+  </data>
+  <data name="PackTracker_Bulk_RangeBackwards" xml:space="preserve">
+    <value>Koniec wypada przed początkiem.</value>
+  </data>
+  <data name="PackTracker_Bulk_Mandatory_Tooltip" xml:space="preserve">
+    <value>Zaznacz pakiety, które ją zawierały. Pakiety niezaznaczone jej nie zawierały.</value>
+  </data>
+  <data name="PackTracker_Bulk_Known_Tooltip" xml:space="preserve">
+    <value>Zaznacz, jeśli pamiętasz, który z tych pakietów ją zawierał, a potem zaznacz te pakiety. Bez zaznaczenia te pakiety nie liczą się do tej gwarantowanej karty, która pokazuje się jako synchronizowana aż do następnego wypadnięcia.</value>
+  </data>
+  <data name="PackTracker_Bulk_Save" xml:space="preserve">
+    <value>Zapisz {0} pakietów</value>
+  </data>
+  <data name="PackTracker_Bulk_Saved" xml:space="preserve">
+    <value>Zapisano {0} pakietów z {1}. Gotowe na kolejne.</value>
+  </data>
+  <data name="PackTracker_History_Drops_Held" xml:space="preserve">
+    <value>Zawierał: {0}</value>
+  </data>
+  <data name="PackTracker_History_Drops_NotHeld" xml:space="preserve">
+    <value>Nie zawierał: {0}</value>
+  </data>
+  <data name="PackTracker_CoverageGap_AddMissing" xml:space="preserve">
+    <value>Dodaj brakujące pakiety</value>
+  </data>
+  <data name="PackTracker_CoverageGap_AddMissing_Tooltip" xml:space="preserve">
+    <value>Wprowadź te pakiety zbiorczo, zaznaczając, które z nich zawierały kartę Epicką lub Legendarną.</value>
+  </data>
+  <data name="PackTracker_Premium_Normal" xml:space="preserve">
+    <value>Mocne</value>
+  </data>
+  <data name="PackTracker_Tab_Statistics" xml:space="preserve">
+    <value>Statystyki</value>
+  </data>
+  <data name="PackTracker_Statistics_AllBoosters" xml:space="preserve">
+    <value>Wszystkie pakiety</value>
+  </data>
+  <data name="PackTracker_Statistics_Packs" xml:space="preserve">
+    <value>{0} pakietów</value>
+  </data>
+  <data name="PackTracker_Statistics_NoPacks" xml:space="preserve">
+    <value>Brak zapisanych pakietów dla tego wyboru.</value>
+  </data>
+  <data name="PackTracker_Statistics_CardShare" xml:space="preserve">
+    <value>% kart</value>
+  </data>
+  <data name="PackTracker_Statistics_PackShare" xml:space="preserve">
+    <value>% pakietów</value>
+  </data>
+  <data name="PackTracker_Statistics_PackShare_Tooltip" xml:space="preserve">
+    <value>Pakiety zawierające co najmniej jedną taką kartę.</value>
+  </data>
+  <data name="PackTracker_Statistics_Timer" xml:space="preserve">
+    <value>Gwarantowana karta</value>
+  </data>
+  <data name="PackTracker_Average" xml:space="preserve">
+    <value>Średnio</value>
+  </data>
+  <data name="PackTracker_Statistics_Average_Tooltip" xml:space="preserve">
+    <value>Twoja osobista średnia: pakiety na jedno wypadnięcie z twoich ukończonych serii.</value>
+  </data>
+  <data name="PackTracker_Statistics_LongestDrought" xml:space="preserve">
+    <value>Najdłuższa posucha</value>
+  </data>
+  <data name="PackTracker_Statistics_LongestDrought_Tooltip" xml:space="preserve">
+    <value>Największa liczba pakietów z rzędu bez tego wypadnięcia, włącznie z trwającą serią.</value>
+  </data>
+  <data name="PackTracker_Statistics_Pulled" xml:space="preserve">
+    <value>Wyciągnięto</value>
+  </data>
+  <data name="PackTracker_Statistics_Pulled_Tooltip" xml:space="preserve">
+    <value>Pakiety resetujące tę gwarantowaną kartę: te zawierające to wypadnięcie oraz, przy włączonym ustawieniu resetu złotych, złotą kartę tej rzadkości.</value>
+  </data>
+  <data name="PackTracker_Tab_Log" xml:space="preserve">
+    <value>Dziennik</value>
+  </data>
+  <data name="PackTracker_Log_Count" xml:space="preserve">
+    <value>{1} ({0})</value>
+  </data>
+  <data name="PackTracker_PremiumRarity" xml:space="preserve">
+    <value>{1} ({0})</value>
+  </data>
+  <data name="PackTracker_Log_UnknownRarity" xml:space="preserve">
+    <value>Nieznany</value>
+  </data>
+  <data name="PackTracker_Log_NoPacks" xml:space="preserve">
+    <value>Brak zapisanych pakietów.</value>
+  </data>
+  <data name="PackTracker_Log_ExportCsv" xml:space="preserve">
+    <value>Eksportuj CSV…</value>
+  </data>
+  <data name="PackTracker_Log_ExportCsv_Tooltip" xml:space="preserve">
+    <value>Zapisuje pakiety wszystkich kont jako plik CSV, jeden wiersz na pakiet.</value>
+  </data>
+  <data name="PackTracker_Log_SelectAll" xml:space="preserve">
+    <value>Zaznacz wszystko</value>
+  </data>
+  <data name="PackTracker_Log_CopyHint" xml:space="preserve">
+    <value>Zaznacz wiersze i naciśnij Ctrl+C, aby je skopiować.</value>
+  </data>
+  <data name="PackTracker_Log_Exported" xml:space="preserve">
+    <value>Wyeksportowano {0} pakietów do {1}.</value>
+  </data>
+  <data name="PackTracker_Log_ExportFailed" xml:space="preserve">
+    <value>Nie udało się zapisać pliku CSV: {0}</value>
+  </data>
+  <data name="PackTracker_Log_CsvFilter" xml:space="preserve">
+    <value>Pliki CSV (*.csv)|*.csv</value>
+  </data>
+  <data name="PackTracker_Log_CsvFileName" xml:space="preserve">
+    <value>Historia pakietów</value>
+  </data>
+  <data name="PackTracker_Tab_Sets" xml:space="preserve">
+    <value>Zestawy</value>
+  </data>
+  <data name="PackTracker_Sets_Playable" xml:space="preserve">
+    <value>Do grania</value>
+  </data>
+  <data name="PackTracker_Sets_Playable_Tooltip" xml:space="preserve">
+    <value>Jak dużą część zestawu możesz grać: liczy się kopia w dowolnej wersji premium, do 2 na kartę i 1 na kartę Legendarną.</value>
+  </data>
+  <data name="PackTracker_Sets_PlayableDust_Tooltip" xml:space="preserve">
+    <value>Pył potrzebny do stworzenia brakujących kopii do grania.</value>
+  </data>
+  <data name="PackTracker_Sets_Golden_Tooltip" xml:space="preserve">
+    <value>Jak dużą część zestawu masz w złocie: liczą się tylko złote kopie, do 2 na kartę i 1 na kartę Legendarną.</value>
+  </data>
+  <data name="PackTracker_Sets_GoldenDust_Tooltip" xml:space="preserve">
+    <value>Pył potrzebny do stworzenia brakujących złotych kopii.</value>
+  </data>
+  <data name="PackTracker_Sets_DustToComplete" xml:space="preserve">
+    <value>Pył do ukończenia</value>
+  </data>
+  <data name="PackTracker_Sets_Signature_Tooltip" xml:space="preserve">
+    <value>Karty Legendarne, które masz w wersji specjalnej.</value>
+  </data>
+  <data name="PackTracker_Sets_Diamond_Tooltip" xml:space="preserve">
+    <value>Karty Legendarne, które masz w wersji diamentowej.</value>
+  </data>
+  <data name="PackTracker_Sets_DuplicateDust" xml:space="preserve">
+    <value>Pył z duplikatów</value>
+  </data>
+  <data name="PackTracker_Sets_DuplicateDust_Tooltip" xml:space="preserve">
+    <value>Pył z rozkładania kopii powyżej 2 na kartę i 1 na kartę Legendarną, zachowując najlepsze kopie (diamentowe, specjalne, złote, potem normalne). Nadliczbowe kopie specjalne i diamentowe nie są liczone.</value>
+  </data>
+  <data name="PackTracker_Sets_NoCollection" xml:space="preserve">
+    <value>HDT nie odczytał jeszcze twojej kolekcji. Uruchom Hearthstone, a pojawi się tutaj.</value>
+  </data>
+  <data name="PackTracker_Sets_Wild_Tooltip" xml:space="preserve">
+    <value>Wszystkie zestawy, bo format Dziczy zawiera je wszystkie.</value>
   </data>
 </root>

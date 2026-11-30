@@ -471,8 +471,8 @@
   <data name="Options_DeckWindows_CheckBox_HsForeground" xml:space="preserve">
     <value>當爐石在當前畫面時</value>
   </data>
-  <data name="Options_DeckWindows_CheckBox_BattlegroundsMechanic" xml:space="preserve">
-    <value>英雄戰場機制（異常／神祇）</value>
+  <data name="Options_DeckWindows_CheckBox_BattlegroundsSessionRecap" xml:space="preserve">
+    <value>英雄戰場對戰回顧</value>
   </data>
   <data name="Options_DeckWindows_CheckBox_CardTooltips" xml:space="preserve">
     <value>卡片提示</value>
@@ -2984,6 +2984,15 @@
   <data name="Banner_PluginsDeprecation" xml:space="preserve">
     <value>外掛程式將於2026年11月30日起無法在Hearthstone Deck Tracker中使用。&lt;0&gt;進一步了解&lt;/0&gt;</value>
   </data>
+  <data name="Banner_PluginsRemoved" xml:space="preserve">
+    <value>為了確保 Hearthstone Deck Tracker 的安全，已不再支援外掛程式。&lt;0&gt;瞭解詳情&lt;/0&gt;</value>
+  </data>
+  <data name="Banner_PluginsRemoved_SomeMigrated" xml:space="preserve">
+    <value>你現有的部分外掛程式已轉移至 Hearthstone Deck Tracker 中對應的功能。&lt;0&gt;瞭解詳情&lt;/0&gt;</value>
+  </data>
+  <data name="Banner_PluginsRemoved_AllMigrated" xml:space="preserve">
+    <value>你現有的外掛程式已轉移至 Hearthstone Deck Tracker 中對應的功能。&lt;0&gt;瞭解詳情&lt;/0&gt;</value>
+  </data>
   <data name="Options_HSReplay_Account_LoginPrompt1" xml:space="preserve">
     <value>登入並啟用重播與HSReplay.net的所有功能</value>
   </data>
@@ -3316,6 +3325,9 @@
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowTurnCounter" xml:space="preserve">
     <value>顯示回合計數器</value>
   </data>
+  <data name="Options_Overlay_Battlegrounds_CheckBox_ShowApmCounter" xml:space="preserve">
+    <value>顯示每分鐘操作數（APM）</value>
+  </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_LeaderboardTierAndTribe" xml:space="preserve">
     <value>在排行榜旁顯示旅店等級與主要手下類型</value>
   </data>
@@ -3330,6 +3342,9 @@
   </data>
   <data name="Overlay_Battlegrounds_Turn_Counter" xml:space="preserve">
     <value>回合{0}</value>
+  </data>
+  <data name="Overlay_Battlegrounds_Apm_Counter" xml:space="preserve">
+    <value>每分鐘{0}次操作</value>
   </data>
   <data name="Toast_Battlegrounds_Compare_Heroes" xml:space="preserve">
     <value>英雄比較</value>
@@ -3431,7 +3446,7 @@
     <value>無法取得準確結果</value>
   </data>
   <data name="BobsBuddyStatusMessage_WaitingForTeammates" xml:space="preserve">
-    <value>Waiting For Teammates...</value>
+    <value>等待隊友中……</value>
   </data>
   <data name="BobsBuddyStatusMessage_WaitingForCombat" xml:space="preserve">
     <value>等待戰鬥階段...</value>
@@ -3446,19 +3461,19 @@
     <value>上一次的戰鬥</value>
   </data>
   <data name="BobsBuddyStatusMessage_ShowPreviousCombat" xml:space="preserve">
-    <value>Show Previous Combat</value>
+    <value>顯示上一次的戰鬥</value>
   </data>
   <data name="BobsBuddyStatusMessage_CurrentCombatPartial" xml:space="preserve">
-    <value>Current Combat (1 Player Not Seen)</value>
+    <value>目前戰鬥（未看到1名玩家）</value>
   </data>
   <data name="BobsBuddyStatusMessage_ShowCurrentCombatPartial" xml:space="preserve">
-    <value>Show Current Combat (1 Player Not Seen)</value>
+    <value>顯示目前戰鬥（未看到1名玩家）</value>
   </data>
   <data name="BobsBuddyStatusMessage_PreviousCombatPartial" xml:space="preserve">
-    <value>Previous Combat (1 Player Not Seen)</value>
+    <value>上一次戰鬥（未看到1名玩家）</value>
   </data>
   <data name="BobsBuddyStatusMessage_ShowPreviousCombatPartial" xml:space="preserve">
-    <value>Show Previous Combat (1 Player Not Seen)</value>
+    <value>顯示上一次戰鬥（未看到1名玩家）</value>
   </data>
   <data name="BobsBuddyPanel_Label_Lethal" xml:space="preserve">
     <value>致命</value>
@@ -3745,6 +3760,9 @@
   <data name="Battlegrounds_Session_Header_Label_Latest_Games" xml:space="preserve">
     <value>最近的對戰</value>
   </data>
+  <data name="Battlegrounds_Session_Header_Label_LeaderboardRatings" xml:space="preserve">
+    <value>排行榜評分</value>
+  </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowSessionRecap" xml:space="preserve">
     <value>Enable session recap overlay</value>
   </data>
@@ -3752,10 +3770,13 @@
     <value>Show banned minion types</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowMMR" xml:space="preserve">
-    <value>Show start and current MMR</value>
+    <value>顯示開始及目前的天梯分數（MMR）</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowLatestGames" xml:space="preserve">
     <value>Show latest games played this session</value>
+  </data>
+  <data name="Options_Overlay_Battlegrounds_CheckBox_ShowLeaderboardRatings" xml:space="preserve">
+    <value>顯示排行榜評分列表</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowExternalWindow" xml:space="preserve">
     <value>Show session recap window</value>
@@ -3809,7 +3830,7 @@
     <value>Resetting the session will clear the Latest Games list and set the Start MMR to match your current MMR.</value>
   </data>
   <data name="Battlegrounds_Session_Games_Text_EmptyState2" xml:space="preserve">
-    <value>最近{0}場對戰會在這裡顯示。</value>
+    <value>最近 {0} 場對戰會在這裡顯示。</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_Confirmation_Reset" xml:space="preserve">
     <value>復原</value>
@@ -3843,6 +3864,9 @@
   </data>
   <data name="Battlegrounds_Session_Text_WaitingNextGame" xml:space="preserve">
     <value>等待下一場對戰</value>
+  </data>
+  <data name="Battlegrounds_Session_Text_WaitingHeroPicks" xml:space="preserve">
+    <value>等待選擇英雄</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowSessionRecapBetweenGames" xml:space="preserve">
     <value>Show session recap between games</value>
@@ -4109,7 +4133,7 @@
     <value>隱藏英雄統計</value>
   </data>
   <data name="BobsBuddyStatusMessage_UnsupportedCards" xml:space="preserve">
-    <value>Found unsupported cards</value>
+    <value>發現不支援的卡牌</value>
   </data>
   <data name="Enum_DeckPanel_ETCBand" xml:space="preserve">
     <value>E.T.C.'s Band</value>
@@ -4130,7 +4154,7 @@
     <value>Festival of Legends</value>
   </data>
   <data name="BobsBuddyStatusMessage_UnsupportedInteraction" xml:space="preserve">
-    <value>Unsupported Interaction</value>
+    <value>不支援的互動</value>
   </data>
   <data name="Enum_DeckType_Twist" xml:space="preserve">
     <value>Twist</value>
@@ -4301,16 +4325,16 @@
     <value>法術</value>
   </data>
   <data name="BobsBuddyStatusMessage_ShowFinalCombat" xml:space="preserve">
-    <value>Show Final Combat</value>
+    <value>顯示最終戰鬥</value>
   </data>
   <data name="BobsBuddyStatusMessage_FinalCombat" xml:space="preserve">
-    <value>Final Combat</value>
+    <value>最終戰鬥</value>
   </data>
   <data name="BobsBuddyStatusMessage_ShowFinalCombatPartial" xml:space="preserve">
-    <value>Show Final Combat (1 Player Not Seen)</value>
+    <value>顯示最終戰鬥（未看到1名玩家）</value>
   </data>
   <data name="BobsBuddyStatusMessage_FinalCombatPartial" xml:space="preserve">
-    <value>Final Combat (1 Player Not Seen)</value>
+    <value>最終戰鬥（未看到1名玩家）</value>
   </data>
   <data name="BattlegroundsPreLobby_TrialsRemaining_Tooltip" xml:space="preserve">
     <value>在次數有限的賽局中免費體驗 Tier7 疊層，我們還會定期為你送上更多驚喜。</value>
@@ -5572,5 +5596,593 @@
   </data>
   <data name="MessageDialogs_AutosquelchMigrated_Text" xml:space="preserve">
     <value>自動消音現已內建於HDT，此外掛程式已被停用。你可以在「選項」&gt;「覆蓋介面」&gt;「一般」中關閉此功能（需啟用進階選項才能看到）。</value>
+  </data>
+  <data name="PackTracker_Booster_Unknown" xml:space="preserve">
+    <value>未知卡包（{0}）</value>
+  </data>
+  <data name="PackTracker_Booster_Golden" xml:space="preserve">
+    <value>{0}金卡</value>
+  </data>
+  <data name="PackTracker_Booster_SignatureGolden" xml:space="preserve">
+    <value>珍藏金卡{0}</value>
+  </data>
+  <data name="PackTracker_Booster_CatchUp" xml:space="preserve">
+    <value>{0}追趕包</value>
+  </data>
+  <data name="PackTracker_Booster_ClassPack" xml:space="preserve">
+    <value>{0}卡牌包</value>
+  </data>
+  <data name="PackTracker_Booster_YearOfTheDragon" xml:space="preserve">
+    <value>巨龍之年</value>
+  </data>
+  <data name="PackTracker_Booster_YearOfThePhoenix" xml:space="preserve">
+    <value>鳳凰年</value>
+  </data>
+  <data name="PackTracker_Booster_YearOfThePegasus" xml:space="preserve">
+    <value>飛馬年</value>
+  </data>
+  <data name="PackTracker_Booster_YearOfTheRaptor" xml:space="preserve">
+    <value>迅猛龍年</value>
+  </data>
+  <data name="PackTracker_Booster_FirstPurchaseLegacy" xml:space="preserve">
+    <value>首購卡牌包（傳承）</value>
+  </data>
+  <data name="PackTracker_Booster_SignUpReward" xml:space="preserve">
+    <value>經典（註冊獎勵）</value>
+  </data>
+  <data name="PackTracker_Booster_MammothBundle" xml:space="preserve">
+    <value>猛瑪超值禮盒卡牌包</value>
+  </data>
+  <data name="PackTracker_Booster_FirstPurchase" xml:space="preserve">
+    <value>首購卡牌包</value>
+  </data>
+  <data name="PackTracker_Window_Title" xml:space="preserve">
+    <value>卡牌包追蹤</value>
+  </data>
+  <data name="PackTracker_Tab_PityTimers" xml:space="preserve">
+    <value>保底掉落</value>
+  </data>
+  <data name="PackTracker_Boosters_OnlyBuyable" xml:space="preserve">
+    <value>只顯示可購買的卡牌包</value>
+  </data>
+  <data name="PackTracker_Boosters_Search" xml:space="preserve">
+    <value>搜尋卡牌包</value>
+  </data>
+  <data name="PackTracker_Group_Expansions" xml:space="preserve">
+    <value>資料片</value>
+  </data>
+  <data name="PackTracker_Group_GoldenAndSpecial" xml:space="preserve">
+    <value>金卡與特殊</value>
+  </data>
+  <data name="PackTracker_Group_Other" xml:space="preserve">
+    <value>其他</value>
+  </data>
+  <data name="PackTracker_PityTimer_ValueCaption" xml:space="preserve">
+    <value>包自上次以來</value>
+  </data>
+  <data name="PackTracker_PityTimer_NextPackChance" xml:space="preserve">
+    <value>下一包有 {0}% 機率</value>
+  </data>
+  <data name="PackTracker_PityTimer_GuaranteedNextPack" xml:space="preserve">
+    <value>下一包保底</value>
+  </data>
+  <data name="PackTracker_PityTimer_PacksUntilGuaranteed" xml:space="preserve">
+    <value>{0} 包內保底</value>
+  </data>
+  <data name="PackTracker_PityTimer_Synced" xml:space="preserve">
+    <value>已同步</value>
+  </data>
+  <data name="PackTracker_PityTimer_Syncing" xml:space="preserve">
+    <value>同步中</value>
+  </data>
+  <data name="PackTracker_PityTimer_SyncingExplanation" xml:space="preserve">
+    <value>同步中：HDT 不知道在開始記錄前你已經開了多少這類卡牌包，所以計數可能偏低。當你下次開出該類卡牌時，計數就會變得精確。</value>
+  </data>
+  <data name="PackTracker_NoPityTimers" xml:space="preserve">
+    <value>這些卡牌包沒有史詩或傳說保底掉落。</value>
+  </data>
+  <data name="PackTracker_NoAccount" xml:space="preserve">
+    <value>請啟動《爐石戰記》，讓 HDT 知道要顯示哪個帳號的保底掉落。</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_Label_Recording" xml:space="preserve">
+    <value>記錄中</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_CheckBox_Tracking" xml:space="preserve">
+    <value>記錄我開啟的卡牌包</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_Tracking_Description" xml:space="preserve">
+    <value>開啟時，你在 HDT 運作期間於《爐石戰記》中開的每一包卡牌，都會儲存到這台電腦上的卡牌包紀錄中。</value>
+  </data>
+  <data name="PackTracker_Overlay_NextPack" xml:space="preserve">
+    <value>下一包：{0}%</value>
+  </data>
+  <data name="PackTracker_Overlay_NextPackGuaranteed" xml:space="preserve">
+    <value>下一包：保底</value>
+  </data>
+  <data name="PackTracker_Overlay_PacksThisVisit" xml:space="preserve">
+    <value>本次開包數：{0}</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_CheckBox_Overlay" xml:space="preserve">
+    <value>在開卡包畫面上顯示保底掉落</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_Label_OverlaySide" xml:space="preserve">
+    <value>《爐石戰記》視窗的側邊</value>
+  </data>
+  <data name="Enum_PackTrackerOverlaySide_Right" xml:space="preserve">
+    <value>右</value>
+  </data>
+  <data name="Enum_PackTrackerOverlaySide_Left" xml:space="preserve">
+    <value>左</value>
+  </data>
+  <data name="PackTracker_PityTimer_Overdue" xml:space="preserve">
+    <value>逾期</value>
+  </data>
+  <data name="PackTracker_PityTimer_Uncertain" xml:space="preserve">
+    <value>不確定</value>
+  </data>
+  <data name="PackTracker_PityTimer_OverdueExplanation" xml:space="preserve">
+    <value>逾期：原本保底開出這張卡的那一包已經過去卻沒有出現。這很正常：更高價值的卡可能佔掉名額，把它推到接下來幾包之一。</value>
+  </data>
+  <data name="PackTracker_PityTimer_UncertainExplanation" xml:space="preserve">
+    <value>不確定：這個計數超出保底的程度已超過暴雪規則所允許，所以其中有些卡牌包很可能是在 HDT 沒有記錄的情況下開啟的。計數很可能有誤。當你下次開出該類卡牌時，它會再次變得精確。</value>
+  </data>
+  <data name="PackTracker_PityTimer_FirstTenPacks" xml:space="preserve">
+    <value>在你開的前 10 包這類卡牌包內保底一張傳說，所以在你開出之前，它的保底值為 10。</value>
+  </data>
+  <data name="PackTracker_PityTimer_StreakStats" xml:space="preserve">
+    <value>平均 {0}·最長 {1}·{2} 個連續段</value>
+  </data>
+  <data name="PackTracker_PityTimer_NoStreaks" xml:space="preserve">
+    <value>尚無完成的連續段</value>
+  </data>
+  <data name="PackTracker_PityTimer_StreaksChartTooltip" xml:space="preserve">
+    <value>每根長條代表你過去的一個連續段：在該卡掉落前你所開的卡牌包數。紅線：保底允許的最長連續段。虛線：你的平均值。</value>
+  </data>
+  <data name="PackTracker_Extended_Header" xml:space="preserve">
+    <value>金卡與珍藏的保底掉落</value>
+  </data>
+  <data name="PackTracker_Extended_Column_DropType" xml:space="preserve">
+    <value>掉落類型</value>
+  </data>
+  <data name="PackTracker_Extended_Column_NextPack" xml:space="preserve">
+    <value>下一包</value>
+  </data>
+  <data name="PackTracker_Extended_Column_Longest" xml:space="preserve">
+    <value>最長</value>
+  </data>
+  <data name="PackTracker_Extended_Column_Status" xml:space="preserve">
+    <value>狀態</value>
+  </data>
+  <data name="PackTracker_Extended_Guaranteed" xml:space="preserve">
+    <value>保底</value>
+  </data>
+  <data name="PackTracker_Extended_NextPackChance" xml:space="preserve">
+    <value>{0}%</value>
+  </data>
+  <data name="PackTracker_HowItWorks_Header" xml:space="preserve">
+    <value>保底掉落的運作方式</value>
+  </data>
+  <data name="PackTracker_HowItWorks_Guarantee" xml:space="preserve">
+    <value>暴雪保證每種卡牌都會在固定數量的同類卡牌包內出現，這稱為保底。你每開一包沒有該卡的卡牌包，就會縮小這個區間，所以你在剩下每一包中的機率會提高：下一包的機率 = 100 ÷（保底 − 自上次以來的包數）。達到 100% 以上時，該卡就會在你的下一包中保底出現。</value>
+  </data>
+  <data name="PackTracker_HowItWorks_DropTypes" xml:space="preserve">
+    <value>每種卡牌都有自己的保底掉落：史詩、傳說、各金卡稀有度以及珍藏傳說。金卡史詩不會重置你的史詩計數。保底掉落會依卡牌包種類與帳號分別保存。</value>
+  </data>
+  <data name="PackTracker_HowItWorks_Collisions" xml:space="preserve">
+    <value>暴雪的公式不考慮撞包：更高價值的卡可能在同一包掉落，把該卡推到下一包，因為一包只裝得下 5 張卡。因此計數可能超出保底一兩包。HDT 將此顯示為逾期。若超出保底更多，HDT 會將計數顯示為不確定，因為很可能有卡牌包是在沒有 HDT 的情況下開啟的。</value>
+  </data>
+  <data name="PackTracker_HowItWorks_FirstTenPacks" xml:space="preserve">
+    <value>在新資料片中，你的前 10 包內保底一張傳說。在你開出之前，那些卡牌包的傳說保底值為 10 而非 40。職業、年度與追趕包沒有這條規則。</value>
+  </data>
+  <data name="PackTracker_Overlay_NextPackOverdue" xml:space="preserve">
+    <value>下一包：逾期</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_CheckBox_ExtendedOverlay" xml:space="preserve">
+    <value>同時顯示金卡與珍藏的保底掉落</value>
+  </data>
+  <data name="PackTracker_PityReset_CountFromNow" xml:space="preserve">
+    <value>從現在開始計數</value>
+  </data>
+  <data name="PackTracker_PityReset_CountFromNow_Tooltip" xml:space="preserve">
+    <value>從你的下一包起，重新開始計算這些卡牌包的保底掉落，例如在手機上開包或在 HDT 關閉時開包之後。你的紀錄不會改變，並且可以復原此操作。</value>
+  </data>
+  <data name="PackTracker_PityReset_Active" xml:space="preserve">
+    <value>自 {0} 起計算。在那之前開的卡牌包不計入這些保底掉落。</value>
+  </data>
+  <data name="PackTracker_Undo" xml:space="preserve">
+    <value>復原</value>
+  </data>
+  <data name="PackTracker_Tab_History" xml:space="preserve">
+    <value>紀錄</value>
+  </data>
+  <data name="PackTracker_History_NoPacks" xml:space="preserve">
+    <value>此帳號尚未記錄任何卡牌包。</value>
+  </data>
+  <data name="PackTracker_History_OlderDay" xml:space="preserve">
+    <value>前一個有卡牌包的日子</value>
+  </data>
+  <data name="PackTracker_History_NewerDay" xml:space="preserve">
+    <value>下一個有卡牌包的日子</value>
+  </data>
+  <data name="PackTracker_History_DeleteConfirm_Title" xml:space="preserve">
+    <value>刪除此卡牌包？</value>
+  </data>
+  <data name="PackTracker_History_DeleteConfirm_Message" xml:space="preserve">
+    <value>該卡牌包會從你的紀錄中移除，並在不計入它的情況下重新計算你的保底掉落。此操作無法復原。</value>
+  </data>
+  <data name="PackTracker_History_UnknownCard" xml:space="preserve">
+    <value>未知的{0}</value>
+  </data>
+  <data name="PackTracker_History_UnknownCardOfUnknownRarity" xml:space="preserve">
+    <value>未知的卡牌</value>
+  </data>
+  <data name="PackTracker_History_BatchOpen" xml:space="preserve">
+    <value>一次開啟的 {0} 包卡牌包</value>
+  </data>
+  <data name="PackTracker_History_CardCount" xml:space="preserve">
+    <value>×{0}</value>
+  </data>
+  <data name="PackTracker_History_DeleteBatchConfirm_Title" xml:space="preserve">
+    <value>刪除這 {0} 包卡牌包？</value>
+  </data>
+  <data name="PackTracker_History_DeleteBatchConfirm_Message" xml:space="preserve">
+    <value>這些卡牌包是一次開啟的，所以會一起從你的紀錄中移除，並在不計入它們的情況下重新計算你的保底掉落。此操作無法復原。</value>
+  </data>
+  <data name="PackTracker_Source_Captured" xml:space="preserve">
+    <value>已擷取</value>
+  </data>
+  <data name="PackTracker_Source_Imported" xml:space="preserve">
+    <value>已匯入</value>
+  </data>
+  <data name="PackTracker_Source_Manual" xml:space="preserve">
+    <value>手冊</value>
+  </data>
+  <data name="PackTracker_Source_Bulk" xml:space="preserve">
+    <value>批量</value>
+  </data>
+  <data name="PackTracker_Rarity_COMMON" xml:space="preserve">
+    <value>普通</value>
+  </data>
+  <data name="PackTracker_Rarity_RARE" xml:space="preserve">
+    <value>精良</value>
+  </data>
+  <data name="PackTracker_Rarity_EPIC" xml:space="preserve">
+    <value>史詩</value>
+  </data>
+  <data name="PackTracker_Rarity_LEGENDARY" xml:space="preserve">
+    <value>傳說</value>
+  </data>
+  <data name="PackTracker_Premium_Golden" xml:space="preserve">
+    <value>金卡</value>
+  </data>
+  <data name="PackTracker_Premium_Diamond" xml:space="preserve">
+    <value>鑽石</value>
+  </data>
+  <data name="PackTracker_Premium_Signature" xml:space="preserve">
+    <value>核心</value>
+  </data>
+  <data name="PackTracker_Tab_AddPacks" xml:space="preserve">
+    <value>新增卡牌包</value>
+  </data>
+  <data name="PackTracker_Account" xml:space="preserve">
+    <value>{0}·帳號 {1}</value>
+  </data>
+  <data name="PackTracker_Account_Current" xml:space="preserve">
+    <value>{0}（目前帳號）</value>
+  </data>
+  <data name="PackTracker_Import_Title" xml:space="preserve">
+    <value>匯入 PackTracker 外掛程式紀錄</value>
+  </data>
+  <data name="PackTracker_Import_Description" xml:space="preserve">
+    <value>從 PackTracker 外掛程式的紀錄檔（History.xml）加入卡牌包，例如從另一台電腦複製來的檔案。已在你紀錄中的卡牌包會略過，檔案本身不會更動。</value>
+  </data>
+  <data name="PackTracker_Import_File" xml:space="preserve">
+    <value>檔案</value>
+  </data>
+  <data name="PackTracker_Import_Browse" xml:space="preserve">
+    <value>瀏覽……</value>
+  </data>
+  <data name="PackTracker_Import_FileFilter" xml:space="preserve">
+    <value>PackTracker 紀錄 (*.xml)|*.xml|所有檔案 (*.*)|*.*</value>
+  </data>
+  <data name="PackTracker_Import_ImportsTo" xml:space="preserve">
+    <value>匯入至 {0}，即目前帳號。</value>
+  </data>
+  <data name="PackTracker_Import_NoAccount" xml:space="preserve">
+    <value>請啟動《爐石戰記》，讓 HDT 知道要匯入到哪個帳號。</value>
+  </data>
+  <data name="PackTracker_Import_Imported" xml:space="preserve">
+    <value>已匯入 {0} 包卡牌包</value>
+  </data>
+  <data name="PackTracker_Import_Duplicates" xml:space="preserve">
+    <value>{0} 已在你的紀錄中</value>
+  </data>
+  <data name="PackTracker_Import_Malformed" xml:space="preserve">
+    <value>略過 {0} 筆無法讀取的項目</value>
+  </data>
+  <data name="PackTracker_Import_FileUnreadable" xml:space="preserve">
+    <value>無法讀取檔案。未匯入任何內容。</value>
+  </data>
+  <data name="PackTracker_Import_Undone" xml:space="preserve">
+    <value>已復原匯入。</value>
+  </data>
+  <data name="PackTracker_ImportNotice_Message" xml:space="preserve">
+    <value>已從 PackTracker 外掛程式匯入 {0} 包卡牌包至 {1}。</value>
+  </data>
+  <data name="PackTracker_ImportNotice_OneAccount" xml:space="preserve">
+    <value>整批匯入都歸到這一個帳號。如果外掛程式記錄了多個帳號的卡牌包，有些保底掉落可能顯示為不確定，你可以在紀錄中刪除個別卡牌包。</value>
+  </data>
+  <data name="PackTracker_ImportNotice_Malformed" xml:space="preserve">
+    <value>已略過外掛程式檔案中 {0} 筆無法讀取的項目。</value>
+  </data>
+  <data name="PackTracker_ImportNotice_WaitingForNextAccount" xml:space="preserve">
+    <value>匯入會移至你在《爐石戰記》中下次登入的帳號。</value>
+  </data>
+  <data name="PackTracker_ImportNotice_Undone" xml:space="preserve">
+    <value>匯入已復原。外掛程式的檔案未更動，你可以從新增卡牌包再次匯入。</value>
+  </data>
+  <data name="PackTracker_ImportNotice_ChangeAccount" xml:space="preserve">
+    <value>變更帳號</value>
+  </data>
+  <data name="PackTracker_ImportNotice_MoveTo" xml:space="preserve">
+    <value>將整批匯入移至</value>
+  </data>
+  <data name="PackTracker_ImportNotice_NextAccount" xml:space="preserve">
+    <value>我下次登入的帳號</value>
+  </data>
+  <data name="PackTracker_ImportNotice_Undo" xml:space="preserve">
+    <value>復原匯入</value>
+  </data>
+  <data name="PackTracker_Coverage" xml:space="preserve">
+    <value>{0} 已記錄·{1} 已開啟·{2} 未開啟</value>
+  </data>
+  <data name="PackTracker_Coverage_Tooltip" xml:space="preserve">
+    <value>已記錄：你紀錄中這類卡牌包的數量。已開啟：《爐石戰記》顯示此帳號已開啟的這類卡牌包數量。未開啟：仍待開啟的這類卡牌包數量。</value>
+  </data>
+  <data name="PackTracker_Coverage_GapExplanation" xml:space="preserve">
+    <value>不確定：這些卡牌包中有 {0} 包是在 HDT 沒有記錄的情況下開啟的，例如一次開多包、在手機上開包，或在 HDT 關閉時開包。這些保底掉落無法保證。選擇「從現在開始計數」以重新開始，或選擇視窗頂部的「忽略」以維持現狀。</value>
+  </data>
+  <data name="PackTracker_CoverageGap_Message" xml:space="preserve">
+    <value>有 {0} 包 {1} 卡牌包是在 HDT 沒有記錄的情況下開啟的。</value>
+  </data>
+  <data name="PackTracker_CoverageGap_Detail" xml:space="preserve">
+    <value>HDT 無法記錄一次開多包、追趕包，或在手機上或 HDT 關閉時開啟的卡牌包。在你做出選擇之前，這些卡牌包的保底掉落為不確定。</value>
+  </data>
+  <data name="PackTracker_CoverageGap_Ignore" xml:space="preserve">
+    <value>忽略</value>
+  </data>
+  <data name="PackTracker_CoverageGap_Ignore_Tooltip" xml:space="preserve">
+    <value>維持保底掉落現狀。只有在更多卡牌包未被記錄時才會再次詢問你。</value>
+  </data>
+  <data name="PackTracker_Manual_Title" xml:space="preserve">
+    <value>新增一包卡牌包</value>
+  </data>
+  <data name="PackTracker_Manual_Description" xml:space="preserve">
+    <value>輸入在 HDT 無法看見的情況下開啟的卡牌包，例如在手機上。只需填入每張卡的稀有度與特殊版本即可；卡牌命名為選填。</value>
+  </data>
+  <data name="PackTracker_Manual_Booster" xml:space="preserve">
+    <value>卡牌包</value>
+  </data>
+  <data name="PackTracker_Manual_Opened" xml:space="preserve">
+    <value>開啟於</value>
+  </data>
+  <data name="PackTracker_Manual_Account" xml:space="preserve">
+    <value>帳號</value>
+  </data>
+  <data name="PackTracker_Rarity" xml:space="preserve">
+    <value>稀有度</value>
+  </data>
+  <data name="PackTracker_Manual_Premium" xml:space="preserve">
+    <value>尊榮會員</value>
+  </data>
+  <data name="PackTracker_Manual_Card" xml:space="preserve">
+    <value>卡牌（選填）</value>
+  </data>
+  <data name="PackTracker_Manual_Save" xml:space="preserve">
+    <value>儲存卡牌包</value>
+  </data>
+  <data name="PackTracker_Manual_SaveChanges" xml:space="preserve">
+    <value>儲存變更</value>
+  </data>
+  <data name="PackTracker_Manual_Save_Tooltip" xml:space="preserve">
+    <value>Ctrl+Enter 鍵</value>
+  </data>
+  <data name="PackTracker_Manual_Saved" xml:space="preserve">
+    <value>已於 {1} 儲存 {0}。可開始下一包。</value>
+  </data>
+  <data name="PackTracker_Manual_SavedChanges" xml:space="preserve">
+    <value>變更已儲存。</value>
+  </data>
+  <data name="PackTracker_Manual_EditedPackGone" xml:space="preserve">
+    <value>該卡牌包在這段期間已被刪除，所以變更未儲存。</value>
+  </data>
+  <data name="PackTracker_Manual_Editing" xml:space="preserve">
+    <value>正在編輯於 {1} 開啟的 {0} 卡牌包。</value>
+  </data>
+  <data name="PackTracker_Manual_NoAccount" xml:space="preserve">
+    <value>HDT 尚不知道你的帳號。請先啟動《爐石戰記》一次，再新增卡牌包。</value>
+  </data>
+  <data name="PackTracker_Manual_InvalidTime" xml:space="preserve">
+    <value>請以時:分:秒輸入時間，例如 14:32:05。</value>
+  </data>
+  <data name="PackTracker_Manual_Warning_NoRareOrBetter" xml:space="preserve">
+    <value>沒有精良或更高稀有度的卡：每一包至少有一張。</value>
+  </data>
+  <data name="PackTracker_Manual_Warning_PremiumDoesNotFitBooster" xml:space="preserve">
+    <value>卡牌的特殊版本不可能來自這類卡牌包。</value>
+  </data>
+  <data name="PackTracker_Manual_Warning_TimerPastLimit" xml:space="preserve">
+    <value>{0}：這一包使連續 {1} 包都沒有出現，但在 {2} 包內保底。</value>
+  </data>
+  <data name="PackTracker_AddPacks_OnePack" xml:space="preserve">
+    <value>一包</value>
+  </data>
+  <data name="PackTracker_AddPacks_SeveralPacks" xml:space="preserve">
+    <value>多包</value>
+  </data>
+  <data name="PackTracker_Bulk_Title" xml:space="preserve">
+    <value>新增多包卡牌包</value>
+  </data>
+  <data name="PackTracker_Bulk_Description" xml:space="preserve">
+    <value>輸入在 HDT 無法看見的情況下開啟的卡牌包，例如在手機上，當你只記得哪些卡牌包出了史詩或傳說。每包一列，依照你開啟的順序：勾選出了該卡的卡牌包。</value>
+  </data>
+  <data name="PackTracker_Bulk_InvalidPackCount" xml:space="preserve">
+    <value>請輸入 1 到 500 之間的卡牌包數量。</value>
+  </data>
+  <data name="PackTracker_Bulk_Until" xml:space="preserve">
+    <value>直到</value>
+  </data>
+  <data name="PackTracker_Bulk_Until_Tooltip" xml:space="preserve">
+    <value>將卡牌包從第一次到這一次平均分佈。不勾選的話，卡牌包彼此相隔一秒。</value>
+  </data>
+  <data name="PackTracker_Bulk_RangeBackwards" xml:space="preserve">
+    <value>結束時間早於開始時間。</value>
+  </data>
+  <data name="PackTracker_Bulk_Mandatory_Tooltip" xml:space="preserve">
+    <value>勾選出了該卡的卡牌包。未勾選的卡牌包則沒有。</value>
+  </data>
+  <data name="PackTracker_Bulk_Known_Tooltip" xml:space="preserve">
+    <value>如果你記得這些卡牌包中哪些出了該卡，請勾選，然後勾選那些卡牌包。若不勾選，這些卡牌包就不計入此保底掉落，它會顯示為同步中直到下次掉落。</value>
+  </data>
+  <data name="PackTracker_Bulk_Save" xml:space="preserve">
+    <value>儲存 {0} 包卡牌包</value>
+  </data>
+  <data name="PackTracker_Bulk_Saved" xml:space="preserve">
+    <value>已儲存 {0} 包 {1} 卡牌包。可繼續新增。</value>
+  </data>
+  <data name="PackTracker_History_Drops_Held" xml:space="preserve">
+    <value>出了：{0}</value>
+  </data>
+  <data name="PackTracker_History_Drops_NotHeld" xml:space="preserve">
+    <value>沒出：{0}</value>
+  </data>
+  <data name="PackTracker_CoverageGap_AddMissing" xml:space="preserve">
+    <value>新增缺少的卡牌包</value>
+  </data>
+  <data name="PackTracker_CoverageGap_AddMissing_Tooltip" xml:space="preserve">
+    <value>批次輸入這些卡牌包，勾選其中哪些出了史詩或傳說。</value>
+  </data>
+  <data name="PackTracker_Premium_Normal" xml:space="preserve">
+    <value>普通</value>
+  </data>
+  <data name="PackTracker_Tab_Statistics" xml:space="preserve">
+    <value>統計</value>
+  </data>
+  <data name="PackTracker_Statistics_AllBoosters" xml:space="preserve">
+    <value>所有卡牌包</value>
+  </data>
+  <data name="PackTracker_Statistics_Packs" xml:space="preserve">
+    <value>{0} 包卡牌包</value>
+  </data>
+  <data name="PackTracker_Statistics_NoPacks" xml:space="preserve">
+    <value>此選項尚無記錄的卡牌包。</value>
+  </data>
+  <data name="PackTracker_Statistics_CardShare" xml:space="preserve">
+    <value>卡牌占比</value>
+  </data>
+  <data name="PackTracker_Statistics_PackShare" xml:space="preserve">
+    <value>卡牌包占比</value>
+  </data>
+  <data name="PackTracker_Statistics_PackShare_Tooltip" xml:space="preserve">
+    <value>至少包含一張此類卡牌的卡牌包。</value>
+  </data>
+  <data name="PackTracker_Statistics_Timer" xml:space="preserve">
+    <value>保底掉落</value>
+  </data>
+  <data name="PackTracker_Average" xml:space="preserve">
+    <value>平均</value>
+  </data>
+  <data name="PackTracker_Statistics_Average_Tooltip" xml:space="preserve">
+    <value>你的個人平均值：你完成的連續段中每次掉落的平均包數。</value>
+  </data>
+  <data name="PackTracker_Statistics_LongestDrought" xml:space="preserve">
+    <value>最長空窗期</value>
+  </data>
+  <data name="PackTracker_Statistics_LongestDrought_Tooltip" xml:space="preserve">
+    <value>連續沒有此掉落的最多包數，包含仍在進行中的連續段。</value>
+  </data>
+  <data name="PackTracker_Statistics_Pulled" xml:space="preserve">
+    <value>已抽出</value>
+  </data>
+  <data name="PackTracker_Statistics_Pulled_Tooltip" xml:space="preserve">
+    <value>重置此保底掉落的卡牌包：出了此掉落的卡牌包，以及在開啟金卡重置設定時，該稀有度的金卡。</value>
+  </data>
+  <data name="PackTracker_Tab_Log" xml:space="preserve">
+    <value>記錄</value>
+  </data>
+  <data name="PackTracker_Log_Count" xml:space="preserve">
+    <value>{1}{0}</value>
+  </data>
+  <data name="PackTracker_PremiumRarity" xml:space="preserve">
+    <value>{1}{0}</value>
+  </data>
+  <data name="PackTracker_Log_UnknownRarity" xml:space="preserve">
+    <value>未知</value>
+  </data>
+  <data name="PackTracker_Log_NoPacks" xml:space="preserve">
+    <value>尚未記錄任何卡牌包。</value>
+  </data>
+  <data name="PackTracker_Log_ExportCsv" xml:space="preserve">
+    <value>匯出 CSV……</value>
+  </data>
+  <data name="PackTracker_Log_ExportCsv_Tooltip" xml:space="preserve">
+    <value>將每個帳號的卡牌包儲存為 CSV 檔案，每包一列。</value>
+  </data>
+  <data name="PackTracker_Log_SelectAll" xml:space="preserve">
+    <value>選擇全部</value>
+  </data>
+  <data name="PackTracker_Log_CopyHint" xml:space="preserve">
+    <value>選取行後按 Ctrl+C 即可複製。</value>
+  </data>
+  <data name="PackTracker_Log_Exported" xml:space="preserve">
+    <value>已將 {0} 包卡牌包匯出至 {1}。</value>
+  </data>
+  <data name="PackTracker_Log_ExportFailed" xml:space="preserve">
+    <value>無法儲存 CSV：{0}</value>
+  </data>
+  <data name="PackTracker_Log_CsvFilter" xml:space="preserve">
+    <value>CSV 檔案 (*.csv)|*.csv</value>
+  </data>
+  <data name="PackTracker_Log_CsvFileName" xml:space="preserve">
+    <value>卡牌包紀錄</value>
+  </data>
+  <data name="PackTracker_Tab_Sets" xml:space="preserve">
+    <value>資料片</value>
+  </data>
+  <data name="PackTracker_Sets_Playable" xml:space="preserve">
+    <value>可使用</value>
+  </data>
+  <data name="PackTracker_Sets_Playable_Tooltip" xml:space="preserve">
+    <value>你能用於遊戲的資料片比例：任何特殊版本的一張都算，每張卡最多 2 張、每張傳說 1 張。</value>
+  </data>
+  <data name="PackTracker_Sets_PlayableDust_Tooltip" xml:space="preserve">
+    <value>合成你缺少的可使用張數所需的塵。</value>
+  </data>
+  <data name="PackTracker_Sets_Golden_Tooltip" xml:space="preserve">
+    <value>你以金卡持有的資料片比例：只計算金卡張數，每張卡最多 2 張、每張傳說 1 張。</value>
+  </data>
+  <data name="PackTracker_Sets_GoldenDust_Tooltip" xml:space="preserve">
+    <value>合成你缺少的金卡張數所需的塵。</value>
+  </data>
+  <data name="PackTracker_Sets_DustToComplete" xml:space="preserve">
+    <value>補齊所需的塵</value>
+  </data>
+  <data name="PackTracker_Sets_Signature_Tooltip" xml:space="preserve">
+    <value>你以珍藏持有的傳說。</value>
+  </data>
+  <data name="PackTracker_Sets_Diamond_Tooltip" xml:space="preserve">
+    <value>你以鑽石持有的傳說。</value>
+  </data>
+  <data name="PackTracker_Sets_DuplicateDust" xml:space="preserve">
+    <value>重複卡牌的塵</value>
+  </data>
+  <data name="PackTracker_Sets_DuplicateDust_Tooltip" xml:space="preserve">
+    <value>將每張卡超過 2 張、每張傳說超過 1 張的張數分解所得的塵，保留你最好的版本（鑽石、珍藏、金卡，再來是普通）。多餘的珍藏與鑽石張數不計入。</value>
+  </data>
+  <data name="PackTracker_Sets_NoCollection" xml:space="preserve">
+    <value>HDT 尚未讀取你的收藏。請啟動《爐石戰記》，它就會顯示在這裡。</value>
+  </data>
+  <data name="PackTracker_Sets_Wild_Tooltip" xml:space="preserve">
+    <value>所有資料片，因為開放模式全部包含。</value>
   </data>
 </root>

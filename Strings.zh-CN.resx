@@ -471,8 +471,8 @@
   <data name="Options_DeckWindows_CheckBox_HsForeground" xml:space="preserve">
     <value>只在炉石传说窗口活跃时</value>
   </data>
-  <data name="Options_DeckWindows_CheckBox_BattlegroundsMechanic" xml:space="preserve">
-    <value>酒馆战棋机制（畸变/神明）</value>
+  <data name="Options_DeckWindows_CheckBox_BattlegroundsSessionRecap" xml:space="preserve">
+    <value>酒馆战棋对战回顾</value>
   </data>
   <data name="Options_DeckWindows_CheckBox_CardTooltips" xml:space="preserve">
     <value>显示卡牌信息</value>
@@ -2984,6 +2984,15 @@
   <data name="Banner_PluginsDeprecation" xml:space="preserve">
     <value>插件将于2026年11月30日起在Hearthstone Deck Tracker中停止工作。&lt;0&gt;了解更多&lt;/0&gt;</value>
   </data>
+  <data name="Banner_PluginsRemoved" xml:space="preserve">
+    <value>为保障Hearthstone Deck Tracker的安全，插件已不再受支持。&lt;0&gt;了解更多&lt;/0&gt;</value>
+  </data>
+  <data name="Banner_PluginsRemoved_SomeMigrated" xml:space="preserve">
+    <value>你现有的部分插件已迁移为Hearthstone Deck Tracker中的对应功能。&lt;0&gt;了解更多&lt;/0&gt;</value>
+  </data>
+  <data name="Banner_PluginsRemoved_AllMigrated" xml:space="preserve">
+    <value>你现有的插件已迁移为Hearthstone Deck Tracker中的对应功能。&lt;0&gt;了解更多&lt;/0&gt;</value>
+  </data>
   <data name="Options_HSReplay_Account_LoginPrompt1" xml:space="preserve">
     <value>登录以关联回放数据并启用HSReplay.net的全部功能。</value>
   </data>
@@ -3316,6 +3325,9 @@
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowTurnCounter" xml:space="preserve">
     <value>显示回合计数器</value>
   </data>
+  <data name="Options_Overlay_Battlegrounds_CheckBox_ShowApmCounter" xml:space="preserve">
+    <value>显示每分钟操作数（手速）</value>
+  </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_LeaderboardTierAndTribe" xml:space="preserve">
     <value>在排行榜旁显示酒馆等级和主要随从类型</value>
   </data>
@@ -3330,6 +3342,9 @@
   </data>
   <data name="Overlay_Battlegrounds_Turn_Counter" xml:space="preserve">
     <value>第{0}回合</value>
+  </data>
+  <data name="Overlay_Battlegrounds_Apm_Counter" xml:space="preserve">
+    <value>{0} 手速</value>
   </data>
   <data name="Toast_Battlegrounds_Compare_Heroes" xml:space="preserve">
     <value>对比英雄</value>
@@ -3745,6 +3760,9 @@
   <data name="Battlegrounds_Session_Header_Label_Latest_Games" xml:space="preserve">
     <value>最近的对局</value>
   </data>
+  <data name="Battlegrounds_Session_Header_Label_LeaderboardRatings" xml:space="preserve">
+    <value>排行榜评分</value>
+  </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowSessionRecap" xml:space="preserve">
     <value>启用时段回顾内嵌</value>
   </data>
@@ -3752,10 +3770,13 @@
     <value>显示禁用的随从类型</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowMMR" xml:space="preserve">
-    <value>显示开始时和当前的等级积分</value>
+    <value>显示开始时和当前的等级积分（MMR）</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowLatestGames" xml:space="preserve">
     <value>显示本次会话中玩过的最新对局</value>
+  </data>
+  <data name="Options_Overlay_Battlegrounds_CheckBox_ShowLeaderboardRatings" xml:space="preserve">
+    <value>显示排行榜评分列表</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowExternalWindow" xml:space="preserve">
     <value>显示对局回顾窗口</value>
@@ -3809,7 +3830,7 @@
     <value>重置时段将清除最近的的对局列表，并将起始的等级积分设置为当前的分数。</value>
   </data>
   <data name="Battlegrounds_Session_Games_Text_EmptyState2" xml:space="preserve">
-    <value>最近的{0}场对局将会显示在这。</value>
+    <value>最近{0}次对局将会显示在这里。</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_Confirmation_Reset" xml:space="preserve">
     <value>重置</value>
@@ -3843,6 +3864,9 @@
   </data>
   <data name="Battlegrounds_Session_Text_WaitingNextGame" xml:space="preserve">
     <value>等待下次对局</value>
+  </data>
+  <data name="Battlegrounds_Session_Text_WaitingHeroPicks" xml:space="preserve">
+    <value>等待英雄选择</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowSessionRecapBetweenGames" xml:space="preserve">
     <value>在对局之间显示时段回顾的内嵌窗口</value>
@@ -5572,5 +5596,593 @@
   </data>
   <data name="MessageDialogs_AutosquelchMigrated_Text" xml:space="preserve">
     <value>自动无视现已内置于HDT中，相关插件已被禁用。你可以在选项 &gt; 内嵌浮窗 &gt; 常规中将其关闭（需启用高级选项才能看到）。</value>
+  </data>
+  <data name="PackTracker_Booster_Unknown" xml:space="preserve">
+    <value>未知卡牌包（{0}）</value>
+  </data>
+  <data name="PackTracker_Booster_Golden" xml:space="preserve">
+    <value>金色{0}</value>
+  </data>
+  <data name="PackTracker_Booster_SignatureGolden" xml:space="preserve">
+    <value>异画金色{0}</value>
+  </data>
+  <data name="PackTracker_Booster_CatchUp" xml:space="preserve">
+    <value>{0}补充包</value>
+  </data>
+  <data name="PackTracker_Booster_ClassPack" xml:space="preserve">
+    <value>{0}卡牌包</value>
+  </data>
+  <data name="PackTracker_Booster_YearOfTheDragon" xml:space="preserve">
+    <value>巨龙年</value>
+  </data>
+  <data name="PackTracker_Booster_YearOfThePhoenix" xml:space="preserve">
+    <value>凤凰年</value>
+  </data>
+  <data name="PackTracker_Booster_YearOfThePegasus" xml:space="preserve">
+    <value>飞马年</value>
+  </data>
+  <data name="PackTracker_Booster_YearOfTheRaptor" xml:space="preserve">
+    <value>迅猛龙年</value>
+  </data>
+  <data name="PackTracker_Booster_FirstPurchaseLegacy" xml:space="preserve">
+    <value>首次购买卡牌包（怀旧）</value>
+  </data>
+  <data name="PackTracker_Booster_SignUpReward" xml:space="preserve">
+    <value>经典（注册奖励）</value>
+  </data>
+  <data name="PackTracker_Booster_MammothBundle" xml:space="preserve">
+    <value>猛犸年组合套餐卡牌包</value>
+  </data>
+  <data name="PackTracker_Booster_FirstPurchase" xml:space="preserve">
+    <value>首次购买卡牌包</value>
+  </data>
+  <data name="PackTracker_Window_Title" xml:space="preserve">
+    <value>卡包追踪</value>
+  </data>
+  <data name="PackTracker_Tab_PityTimers" xml:space="preserve">
+    <value>保底掉落</value>
+  </data>
+  <data name="PackTracker_Boosters_OnlyBuyable" xml:space="preserve">
+    <value>仅显示可购买的卡牌包</value>
+  </data>
+  <data name="PackTracker_Boosters_Search" xml:space="preserve">
+    <value>搜索卡牌包</value>
+  </data>
+  <data name="PackTracker_Group_Expansions" xml:space="preserve">
+    <value>扩展包</value>
+  </data>
+  <data name="PackTracker_Group_GoldenAndSpecial" xml:space="preserve">
+    <value>金色及特殊</value>
+  </data>
+  <data name="PackTracker_Group_Other" xml:space="preserve">
+    <value>其他</value>
+  </data>
+  <data name="PackTracker_PityTimer_ValueCaption" xml:space="preserve">
+    <value>自上次掉落以来开启的卡包数</value>
+  </data>
+  <data name="PackTracker_PityTimer_NextPackChance" xml:space="preserve">
+    <value>下一个卡包有{0}%的几率</value>
+  </data>
+  <data name="PackTracker_PityTimer_GuaranteedNextPack" xml:space="preserve">
+    <value>下一个卡包保底</value>
+  </data>
+  <data name="PackTracker_PityTimer_PacksUntilGuaranteed" xml:space="preserve">
+    <value>{0}个卡包内保底</value>
+  </data>
+  <data name="PackTracker_PityTimer_Synced" xml:space="preserve">
+    <value>已同步</value>
+  </data>
+  <data name="PackTracker_PityTimer_Syncing" xml:space="preserve">
+    <value>同步中</value>
+  </data>
+  <data name="PackTracker_PityTimer_SyncingExplanation" xml:space="preserve">
+    <value>同步中：HDT 不知道在开始记录之前你已经开启了多少此类卡包，因此计数可能偏低。当你下次开出同类卡牌时，计数会变得准确。</value>
+  </data>
+  <data name="PackTracker_NoPityTimers" xml:space="preserve">
+    <value>这些卡牌包没有史诗或传说的保底掉落。</value>
+  </data>
+  <data name="PackTracker_NoAccount" xml:space="preserve">
+    <value>启动炉石传说，以便 HDT 知道要显示哪个账号的保底掉落。</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_Label_Recording" xml:space="preserve">
+    <value>记录</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_CheckBox_Tracking" xml:space="preserve">
+    <value>记录我开启的卡牌包</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_Tracking_Description" xml:space="preserve">
+    <value>开启后，在 HDT 运行期间你在炉石传说中开启的每个卡牌包都会保存到本机的卡包历史中。</value>
+  </data>
+  <data name="PackTracker_Overlay_NextPack" xml:space="preserve">
+    <value>下一个卡包：{0}%</value>
+  </data>
+  <data name="PackTracker_Overlay_NextPackGuaranteed" xml:space="preserve">
+    <value>下一个卡包：保底</value>
+  </data>
+  <data name="PackTracker_Overlay_PacksThisVisit" xml:space="preserve">
+    <value>本次开启的卡包数：{0}</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_CheckBox_Overlay" xml:space="preserve">
+    <value>在开启卡牌包界面显示保底掉落</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_Label_OverlaySide" xml:space="preserve">
+    <value>炉石传说窗口的一侧</value>
+  </data>
+  <data name="Enum_PackTrackerOverlaySide_Right" xml:space="preserve">
+    <value>右</value>
+  </data>
+  <data name="Enum_PackTrackerOverlaySide_Left" xml:space="preserve">
+    <value>左</value>
+  </data>
+  <data name="PackTracker_PityTimer_Overdue" xml:space="preserve">
+    <value>超时</value>
+  </data>
+  <data name="PackTracker_PityTimer_Uncertain" xml:space="preserve">
+    <value>不确定</value>
+  </data>
+  <data name="PackTracker_PityTimer_OverdueExplanation" xml:space="preserve">
+    <value>超时：保底该卡牌的那个卡包已经过去但未出现。这是正常的：更高价值的卡牌可能占据了该位置，将其推迟到了随后的某个卡包中。</value>
+  </data>
+  <data name="PackTracker_PityTimer_UncertainExplanation" xml:space="preserve">
+    <value>不确定：此计数超过保底的程度已超出暴雪规则所允许的范围，因此其中一些卡包很可能是在 HDT 未记录的情况下开启的。计数很可能有误。当你下次开出同类卡牌时，计数会再次变得准确。</value>
+  </data>
+  <data name="PackTracker_PityTimer_FirstTenPacks" xml:space="preserve">
+    <value>在你开启的前 10 个此类卡包内保底一张传说，因此在你开出一张之前，其保底值为 10。</value>
+  </data>
+  <data name="PackTracker_PityTimer_StreakStats" xml:space="preserve">
+    <value>平均 {0} · 最长 {1} · {2} 次连续</value>
+  </data>
+  <data name="PackTracker_PityTimer_NoStreaks" xml:space="preserve">
+    <value>尚无已完成的连续记录</value>
+  </data>
+  <data name="PackTracker_PityTimer_StreaksChartTooltip" xml:space="preserve">
+    <value>每个条形代表你过去的一次连续记录：在该卡牌掉落前开启的卡包数。红线：保底允许的最长连续数。虚线：你的平均值。</value>
+  </data>
+  <data name="PackTracker_Extended_Header" xml:space="preserve">
+    <value>金色和异画保底掉落</value>
+  </data>
+  <data name="PackTracker_Extended_Column_DropType" xml:space="preserve">
+    <value>掉落类型</value>
+  </data>
+  <data name="PackTracker_Extended_Column_NextPack" xml:space="preserve">
+    <value>下一个卡包</value>
+  </data>
+  <data name="PackTracker_Extended_Column_Longest" xml:space="preserve">
+    <value>最长</value>
+  </data>
+  <data name="PackTracker_Extended_Column_Status" xml:space="preserve">
+    <value>状态</value>
+  </data>
+  <data name="PackTracker_Extended_Guaranteed" xml:space="preserve">
+    <value>保底</value>
+  </data>
+  <data name="PackTracker_Extended_NextPackChance" xml:space="preserve">
+    <value>{0}%</value>
+  </data>
+  <data name="PackTracker_HowItWorks_Header" xml:space="preserve">
+    <value>保底掉落的运作方式</value>
+  </data>
+  <data name="PackTracker_HowItWorks_Guarantee" xml:space="preserve">
+    <value>暴雪保证每类卡牌都会在固定数量的同类卡包内掉落，这个数量称为保底。你每开启一个未出现该卡牌的卡包，这个窗口就会缩小，因此你在每个剩余卡包中的几率会上升：下一个卡包的几率 = 100 ÷（保底 − 自上次掉落以来开启的卡包数）。达到 100% 或以上时，该卡牌将在你的下一个卡包中保底。</value>
+  </data>
+  <data name="PackTracker_HowItWorks_DropTypes" xml:space="preserve">
+    <value>每类卡牌都有自己的保底掉落：史诗、传说、各个金色稀有度和异画传说。金色史诗不会重置你的史诗计数。保底掉落按每类卡包和每个账号分别记录。</value>
+  </data>
+  <data name="PackTracker_HowItWorks_Collisions" xml:space="preserve">
+    <value>暴雪的公式忽略了冲突：更高价值的卡牌可能掉落在同一个卡包中并将该卡牌推迟到下一个卡包，因为一个卡包只容纳 5 张卡牌。因此计数可能会超过保底一两个卡包。HDT 会将此显示为超时。再往后超过保底，HDT 会将计数显示为不确定，因为这些卡包很可能是在 HDT 未记录的情况下开启的。</value>
+  </data>
+  <data name="PackTracker_HowItWorks_FirstTenPacks" xml:space="preserve">
+    <value>在一个新扩展包中，前 10 个卡包内保底一张传说。在你开出一张之前，这些卡包的传说保底为 10 而非 40。职业、年度和补充卡牌包没有此规则。</value>
+  </data>
+  <data name="PackTracker_Overlay_NextPackOverdue" xml:space="preserve">
+    <value>下一个卡包：超时</value>
+  </data>
+  <data name="Options_Tracker_PackTracker_CheckBox_ExtendedOverlay" xml:space="preserve">
+    <value>同时显示金色和异画保底掉落</value>
+  </data>
+  <data name="PackTracker_PityReset_CountFromNow" xml:space="preserve">
+    <value>从现在开始计数</value>
+  </data>
+  <data name="PackTracker_PityReset_CountFromNow_Tooltip" xml:space="preserve">
+    <value>从你的下一个卡包开始重新计算这些卡包的保底掉落，例如在手机上或 HDT 关闭期间开启卡包后使用。你的历史记录不会改变，且此操作可撤销。</value>
+  </data>
+  <data name="PackTracker_PityReset_Active" xml:space="preserve">
+    <value>从 {0} 开始计数。在此之前开启的卡包不计入这些保底掉落。</value>
+  </data>
+  <data name="PackTracker_Undo" xml:space="preserve">
+    <value>撤销</value>
+  </data>
+  <data name="PackTracker_Tab_History" xml:space="preserve">
+    <value>历史记录</value>
+  </data>
+  <data name="PackTracker_History_NoPacks" xml:space="preserve">
+    <value>此账号尚未记录任何卡包。</value>
+  </data>
+  <data name="PackTracker_History_OlderDay" xml:space="preserve">
+    <value>上一个有卡包的日期</value>
+  </data>
+  <data name="PackTracker_History_NewerDay" xml:space="preserve">
+    <value>下一个有卡包的日期</value>
+  </data>
+  <data name="PackTracker_History_DeleteConfirm_Title" xml:space="preserve">
+    <value>删除此卡包？</value>
+  </data>
+  <data name="PackTracker_History_DeleteConfirm_Message" xml:space="preserve">
+    <value>该卡包将从你的历史记录中移除，你的保底掉落将在不计入它的情况下重新计算。此操作无法撤销。</value>
+  </data>
+  <data name="PackTracker_History_UnknownCard" xml:space="preserve">
+    <value>未知{0}</value>
+  </data>
+  <data name="PackTracker_History_UnknownCardOfUnknownRarity" xml:space="preserve">
+    <value>未知卡牌</value>
+  </data>
+  <data name="PackTracker_History_BatchOpen" xml:space="preserve">
+    <value>一次开启的 {0} 个卡包</value>
+  </data>
+  <data name="PackTracker_History_CardCount" xml:space="preserve">
+    <value>×{0}</value>
+  </data>
+  <data name="PackTracker_History_DeleteBatchConfirm_Title" xml:space="preserve">
+    <value>删除这 {0} 个卡包？</value>
+  </data>
+  <data name="PackTracker_History_DeleteBatchConfirm_Message" xml:space="preserve">
+    <value>这些卡包是一次开启的，因此会被一并从你的历史记录中移除，你的保底掉落将在不计入它们的情况下重新计算。此操作无法撤销。</value>
+  </data>
+  <data name="PackTracker_Source_Captured" xml:space="preserve">
+    <value>已捕获</value>
+  </data>
+  <data name="PackTracker_Source_Imported" xml:space="preserve">
+    <value>已导入</value>
+  </data>
+  <data name="PackTracker_Source_Manual" xml:space="preserve">
+    <value>手动选择</value>
+  </data>
+  <data name="PackTracker_Source_Bulk" xml:space="preserve">
+    <value>胀大</value>
+  </data>
+  <data name="PackTracker_Rarity_COMMON" xml:space="preserve">
+    <value>普通</value>
+  </data>
+  <data name="PackTracker_Rarity_RARE" xml:space="preserve">
+    <value>稀有</value>
+  </data>
+  <data name="PackTracker_Rarity_EPIC" xml:space="preserve">
+    <value>史诗</value>
+  </data>
+  <data name="PackTracker_Rarity_LEGENDARY" xml:space="preserve">
+    <value>传说</value>
+  </data>
+  <data name="PackTracker_Premium_Golden" xml:space="preserve">
+    <value>金卡</value>
+  </data>
+  <data name="PackTracker_Premium_Diamond" xml:space="preserve">
+    <value>钻石</value>
+  </data>
+  <data name="PackTracker_Premium_Signature" xml:space="preserve">
+    <value>卡组</value>
+  </data>
+  <data name="PackTracker_Tab_AddPacks" xml:space="preserve">
+    <value>添加卡包</value>
+  </data>
+  <data name="PackTracker_Account" xml:space="preserve">
+    <value>{0} · 账号 {1}</value>
+  </data>
+  <data name="PackTracker_Account_Current" xml:space="preserve">
+    <value>{0}（当前账号）</value>
+  </data>
+  <data name="PackTracker_Import_Title" xml:space="preserve">
+    <value>导入 PackTracker 插件历史</value>
+  </data>
+  <data name="PackTracker_Import_Description" xml:space="preserve">
+    <value>添加来自 PackTracker 插件历史文件（History.xml）的卡包，例如从另一台电脑复制的文件。已在你历史记录中的卡包会被跳过，文件不会被更改。</value>
+  </data>
+  <data name="PackTracker_Import_File" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="PackTracker_Import_Browse" xml:space="preserve">
+    <value>浏览……</value>
+  </data>
+  <data name="PackTracker_Import_FileFilter" xml:space="preserve">
+    <value>PackTracker 历史 (*.xml)|*.xml|所有文件 (*.*)|*.*</value>
+  </data>
+  <data name="PackTracker_Import_ImportsTo" xml:space="preserve">
+    <value>导入到当前账号 {0}。</value>
+  </data>
+  <data name="PackTracker_Import_NoAccount" xml:space="preserve">
+    <value>启动炉石传说，以便 HDT 知道要导入到哪个账号。</value>
+  </data>
+  <data name="PackTracker_Import_Imported" xml:space="preserve">
+    <value>已导入 {0} 个卡包</value>
+  </data>
+  <data name="PackTracker_Import_Duplicates" xml:space="preserve">
+    <value>{0} 个已在你的历史记录中</value>
+  </data>
+  <data name="PackTracker_Import_Malformed" xml:space="preserve">
+    <value>跳过了 {0} 个无法读取的条目</value>
+  </data>
+  <data name="PackTracker_Import_FileUnreadable" xml:space="preserve">
+    <value>文件无法读取。未导入任何内容。</value>
+  </data>
+  <data name="PackTracker_Import_Undone" xml:space="preserve">
+    <value>导入已撤销。</value>
+  </data>
+  <data name="PackTracker_ImportNotice_Message" xml:space="preserve">
+    <value>已将 {0} 个卡包从 PackTracker 插件导入到 {1}。</value>
+  </data>
+  <data name="PackTracker_ImportNotice_OneAccount" xml:space="preserve">
+    <value>整个导入都归到了这一个账号。如果插件追踪了来自多个账号的卡包，某些保底掉落可能会显示为不确定，你可以在历史记录中删除单个卡包。</value>
+  </data>
+  <data name="PackTracker_ImportNotice_Malformed" xml:space="preserve">
+    <value>跳过了插件文件中 {0} 个无法读取的条目。</value>
+  </data>
+  <data name="PackTracker_ImportNotice_WaitingForNextAccount" xml:space="preserve">
+    <value>此次导入将转移到你在炉石传说中下一个登录的账号。</value>
+  </data>
+  <data name="PackTracker_ImportNotice_Undone" xml:space="preserve">
+    <value>导入已撤销。插件文件未被更改，你可以从“添加卡包”再次导入。</value>
+  </data>
+  <data name="PackTracker_ImportNotice_ChangeAccount" xml:space="preserve">
+    <value>更改账号</value>
+  </data>
+  <data name="PackTracker_ImportNotice_MoveTo" xml:space="preserve">
+    <value>将整个导入转移到</value>
+  </data>
+  <data name="PackTracker_ImportNotice_NextAccount" xml:space="preserve">
+    <value>我下一个登录的账号</value>
+  </data>
+  <data name="PackTracker_ImportNotice_Undo" xml:space="preserve">
+    <value>撤销导入</value>
+  </data>
+  <data name="PackTracker_Coverage" xml:space="preserve">
+    <value>{0} 已记录 · {1} 已开启 · {2} 未开启</value>
+  </data>
+  <data name="PackTracker_Coverage_Tooltip" xml:space="preserve">
+    <value>已记录：你历史记录中此类卡包的数量。已开启：炉石传说显示此账号已开启的此类卡包数量。未开启：仍待开启的此类卡包数量。</value>
+  </data>
+  <data name="PackTracker_Coverage_GapExplanation" xml:space="preserve">
+    <value>不确定：这些卡包中有 {0} 个是在 HDT 未记录的情况下开启的，例如一次开启多个、在手机上或 HDT 关闭期间开启的卡包。这些保底掉落无法保证准确。选择“从现在开始计数”重新开始，或选择窗口顶部的“忽略”以保持现状。</value>
+  </data>
+  <data name="PackTracker_CoverageGap_Message" xml:space="preserve">
+    <value>有 {0} 个 {1} 卡包是在 HDT 未记录的情况下开启的。</value>
+  </data>
+  <data name="PackTracker_CoverageGap_Detail" xml:space="preserve">
+    <value>HDT 无法记录一次开启的多个卡包、补充卡牌包，以及在手机上或 HDT 关闭期间开启的卡包。在你做出选择之前，这些卡包的保底掉落为不确定。</value>
+  </data>
+  <data name="PackTracker_CoverageGap_Ignore" xml:space="preserve">
+    <value>无视并继续</value>
+  </data>
+  <data name="PackTracker_CoverageGap_Ignore_Tooltip" xml:space="preserve">
+    <value>保持保底掉落现状。只有当更多卡包未被记录时，才会再次询问你。</value>
+  </data>
+  <data name="PackTracker_Manual_Title" xml:space="preserve">
+    <value>添加一个卡包</value>
+  </data>
+  <data name="PackTracker_Manual_Description" xml:space="preserve">
+    <value>输入一个在 HDT 无法看到的情况下开启的卡包，例如在手机上。只需填写每张卡牌的稀有度和特效即可；卡牌名称可选填。</value>
+  </data>
+  <data name="PackTracker_Manual_Booster" xml:space="preserve">
+    <value>卡包</value>
+  </data>
+  <data name="PackTracker_Manual_Opened" xml:space="preserve">
+    <value>已开启</value>
+  </data>
+  <data name="PackTracker_Manual_Account" xml:space="preserve">
+    <value>账号</value>
+  </data>
+  <data name="PackTracker_Rarity" xml:space="preserve">
+    <value>稀有度</value>
+  </data>
+  <data name="PackTracker_Manual_Premium" xml:space="preserve">
+    <value>高级版</value>
+  </data>
+  <data name="PackTracker_Manual_Card" xml:space="preserve">
+    <value>卡牌（可选）</value>
+  </data>
+  <data name="PackTracker_Manual_Save" xml:space="preserve">
+    <value>保存卡包</value>
+  </data>
+  <data name="PackTracker_Manual_SaveChanges" xml:space="preserve">
+    <value>保存更改</value>
+  </data>
+  <data name="PackTracker_Manual_Save_Tooltip" xml:space="preserve">
+    <value>Ctrl+Enter</value>
+  </data>
+  <data name="PackTracker_Manual_Saved" xml:space="preserve">
+    <value>已于 {1} 保存 {0}。可添加下一个卡包。</value>
+  </data>
+  <data name="PackTracker_Manual_SavedChanges" xml:space="preserve">
+    <value>更改已保存。</value>
+  </data>
+  <data name="PackTracker_Manual_EditedPackGone" xml:space="preserve">
+    <value>该卡包在此期间已被删除，因此更改未被保存。</value>
+  </data>
+  <data name="PackTracker_Manual_Editing" xml:space="preserve">
+    <value>正在编辑于 {1} 开启的 {0} 卡包。</value>
+  </data>
+  <data name="PackTracker_Manual_NoAccount" xml:space="preserve">
+    <value>HDT 尚不知道你的账号。请先启动一次炉石传说，然后再添加卡包。</value>
+  </data>
+  <data name="PackTracker_Manual_InvalidTime" xml:space="preserve">
+    <value>请以时:分:秒的格式输入时间，例如 14:32:05。</value>
+  </data>
+  <data name="PackTracker_Manual_Warning_NoRareOrBetter" xml:space="preserve">
+    <value>没有稀有或更高品质的卡牌：每个卡包都至少包含一张。</value>
+  </data>
+  <data name="PackTracker_Manual_Warning_PremiumDoesNotFitBooster" xml:space="preserve">
+    <value>此类卡包不会出现带该特效的卡牌。</value>
+  </data>
+  <data name="PackTracker_Manual_Warning_TimerPastLimit" xml:space="preserve">
+    <value>{0}：此卡包使得连续 {1} 个卡包中都没有出现，但 {2} 个内保底会出现一张。</value>
+  </data>
+  <data name="PackTracker_AddPacks_OnePack" xml:space="preserve">
+    <value>一个卡包</value>
+  </data>
+  <data name="PackTracker_AddPacks_SeveralPacks" xml:space="preserve">
+    <value>多个卡包</value>
+  </data>
+  <data name="PackTracker_Bulk_Title" xml:space="preserve">
+    <value>添加多个卡包</value>
+  </data>
+  <data name="PackTracker_Bulk_Description" xml:space="preserve">
+    <value>输入在 HDT 无法看到的情况下开启的卡包，例如在手机上，当你只记得哪些卡包包含史诗或传说时使用。每个卡包一行，按你开启的顺序排列：勾选包含对应卡牌的卡包。</value>
+  </data>
+  <data name="PackTracker_Bulk_InvalidPackCount" xml:space="preserve">
+    <value>请输入 1 到 500 之间的卡包数量。</value>
+  </data>
+  <data name="PackTracker_Bulk_Until" xml:space="preserve">
+    <value>至</value>
+  </data>
+  <data name="PackTracker_Bulk_Until_Tooltip" xml:space="preserve">
+    <value>从首次时间到此时间平均分布这些卡包。不勾选时，卡包之间相隔一秒。</value>
+  </data>
+  <data name="PackTracker_Bulk_RangeBackwards" xml:space="preserve">
+    <value>结束时间早于开始时间。</value>
+  </data>
+  <data name="PackTracker_Bulk_Mandatory_Tooltip" xml:space="preserve">
+    <value>勾选包含对应卡牌的卡包。未勾选的卡包则不包含。</value>
+  </data>
+  <data name="PackTracker_Bulk_Known_Tooltip" xml:space="preserve">
+    <value>如果你记得这些卡包中哪些包含对应卡牌，请勾选此项，然后勾选那些卡包。若不勾选，这些卡包不计入此保底掉落，该掉落会显示为同步中，直到其下一次掉落。</value>
+  </data>
+  <data name="PackTracker_Bulk_Save" xml:space="preserve">
+    <value>保存 {0} 个卡包</value>
+  </data>
+  <data name="PackTracker_Bulk_Saved" xml:space="preserve">
+    <value>已保存 {1} 的 {0} 个卡包。可继续添加。</value>
+  </data>
+  <data name="PackTracker_History_Drops_Held" xml:space="preserve">
+    <value>包含：{0}</value>
+  </data>
+  <data name="PackTracker_History_Drops_NotHeld" xml:space="preserve">
+    <value>未包含：{0}</value>
+  </data>
+  <data name="PackTracker_CoverageGap_AddMissing" xml:space="preserve">
+    <value>添加缺失的卡包</value>
+  </data>
+  <data name="PackTracker_CoverageGap_AddMissing_Tooltip" xml:space="preserve">
+    <value>批量输入这些卡包，勾选其中哪些包含史诗或传说。</value>
+  </data>
+  <data name="PackTracker_Premium_Normal" xml:space="preserve">
+    <value>普通</value>
+  </data>
+  <data name="PackTracker_Tab_Statistics" xml:space="preserve">
+    <value>统计</value>
+  </data>
+  <data name="PackTracker_Statistics_AllBoosters" xml:space="preserve">
+    <value>所有卡包</value>
+  </data>
+  <data name="PackTracker_Statistics_Packs" xml:space="preserve">
+    <value>{0} 个卡包</value>
+  </data>
+  <data name="PackTracker_Statistics_NoPacks" xml:space="preserve">
+    <value>此选项尚未记录任何卡包。</value>
+  </data>
+  <data name="PackTracker_Statistics_CardShare" xml:space="preserve">
+    <value>卡牌占比</value>
+  </data>
+  <data name="PackTracker_Statistics_PackShare" xml:space="preserve">
+    <value>卡包占比</value>
+  </data>
+  <data name="PackTracker_Statistics_PackShare_Tooltip" xml:space="preserve">
+    <value>至少包含一张此类卡牌的卡包。</value>
+  </data>
+  <data name="PackTracker_Statistics_Timer" xml:space="preserve">
+    <value>保底掉落</value>
+  </data>
+  <data name="PackTracker_Average" xml:space="preserve">
+    <value>平均</value>
+  </data>
+  <data name="PackTracker_Statistics_Average_Tooltip" xml:space="preserve">
+    <value>你的个人平均值：你已完成的连续记录中每次掉落所需的卡包数。</value>
+  </data>
+  <data name="PackTracker_Statistics_LongestDrought" xml:space="preserve">
+    <value>最长缺卡期</value>
+  </data>
+  <data name="PackTracker_Statistics_LongestDrought_Tooltip" xml:space="preserve">
+    <value>连续最多的无此掉落卡包数，包括仍在进行中的连续。</value>
+  </data>
+  <data name="PackTracker_Statistics_Pulled" xml:space="preserve">
+    <value>已开出</value>
+  </data>
+  <data name="PackTracker_Statistics_Pulled_Tooltip" xml:space="preserve">
+    <value>重置此保底掉落的卡包：包含此掉落的卡包，以及在开启金色重置设置时，包含该稀有度金色卡牌的卡包。</value>
+  </data>
+  <data name="PackTracker_Tab_Log" xml:space="preserve">
+    <value>日志</value>
+  </data>
+  <data name="PackTracker_Log_Count" xml:space="preserve">
+    <value>{0}{1}</value>
+  </data>
+  <data name="PackTracker_PremiumRarity" xml:space="preserve">
+    <value>{0}{1}</value>
+  </data>
+  <data name="PackTracker_Log_UnknownRarity" xml:space="preserve">
+    <value>未知</value>
+  </data>
+  <data name="PackTracker_Log_NoPacks" xml:space="preserve">
+    <value>尚未记录任何卡包。</value>
+  </data>
+  <data name="PackTracker_Log_ExportCsv" xml:space="preserve">
+    <value>导出 CSV……</value>
+  </data>
+  <data name="PackTracker_Log_ExportCsv_Tooltip" xml:space="preserve">
+    <value>将每个账号的卡包保存为 CSV 文件，每个卡包一行。</value>
+  </data>
+  <data name="PackTracker_Log_SelectAll" xml:space="preserve">
+    <value>全选</value>
+  </data>
+  <data name="PackTracker_Log_CopyHint" xml:space="preserve">
+    <value>选中行并按 Ctrl+C 复制。</value>
+  </data>
+  <data name="PackTracker_Log_Exported" xml:space="preserve">
+    <value>已将 {0} 个卡包导出到 {1}。</value>
+  </data>
+  <data name="PackTracker_Log_ExportFailed" xml:space="preserve">
+    <value>无法保存 CSV：{0}</value>
+  </data>
+  <data name="PackTracker_Log_CsvFilter" xml:space="preserve">
+    <value>CSV 文件 (*.csv)|*.csv</value>
+  </data>
+  <data name="PackTracker_Log_CsvFileName" xml:space="preserve">
+    <value>卡包历史</value>
+  </data>
+  <data name="PackTracker_Tab_Sets" xml:space="preserve">
+    <value>系列</value>
+  </data>
+  <data name="PackTracker_Sets_Playable" xml:space="preserve">
+    <value>可使用</value>
+  </data>
+  <data name="PackTracker_Sets_Playable_Tooltip" xml:space="preserve">
+    <value>你能用于游戏的该系列卡牌比例：任何特效的副本都计入，每张卡牌最多 2 张、每张传说最多 1 张。</value>
+  </data>
+  <data name="PackTracker_Sets_PlayableDust_Tooltip" xml:space="preserve">
+    <value>合成你缺失的可用副本所需的奥术之尘。</value>
+  </data>
+  <data name="PackTracker_Sets_Golden_Tooltip" xml:space="preserve">
+    <value>你以金色拥有的该系列卡牌比例：只计入金色副本，每张卡牌最多 2 张、每张传说最多 1 张。</value>
+  </data>
+  <data name="PackTracker_Sets_GoldenDust_Tooltip" xml:space="preserve">
+    <value>合成你缺失的金色副本所需的奥术之尘。</value>
+  </data>
+  <data name="PackTracker_Sets_DustToComplete" xml:space="preserve">
+    <value>完成所需奥术之尘</value>
+  </data>
+  <data name="PackTracker_Sets_Signature_Tooltip" xml:space="preserve">
+    <value>你以异画拥有的传说。</value>
+  </data>
+  <data name="PackTracker_Sets_Diamond_Tooltip" xml:space="preserve">
+    <value>你以钻石拥有的传说。</value>
+  </data>
+  <data name="PackTracker_Sets_DuplicateDust" xml:space="preserve">
+    <value>重复卡牌奥术之尘</value>
+  </data>
+  <data name="PackTracker_Sets_DuplicateDust_Tooltip" xml:space="preserve">
+    <value>分解每张卡牌超过 2 张、每张传说超过 1 张的副本可获得的奥术之尘，并保留你最好的副本（钻石、异画、金色，然后普通）。多余的异画和钻石副本不计入。</value>
+  </data>
+  <data name="PackTracker_Sets_NoCollection" xml:space="preserve">
+    <value>HDT 尚未读取你的收藏。启动炉石传说后它将显示在此处。</value>
+  </data>
+  <data name="PackTracker_Sets_Wild_Tooltip" xml:space="preserve">
+    <value>所有系列，因为狂野模式包含全部系列。</value>
   </data>
 </root>
