@@ -471,8 +471,8 @@
   <data name="Options_DeckWindows_CheckBox_HsForeground" xml:space="preserve">
     <value>Apenas se o HS estiver em primeiro plano</value>
   </data>
-  <data name="Options_DeckWindows_CheckBox_BattlegroundsMechanic" xml:space="preserve">
-    <value>Mecânica dos Campos de Batalha (Anomalia/Divindade)</value>
+  <data name="Options_DeckWindows_CheckBox_BattlegroundsSessionRecap" xml:space="preserve">
+    <value>Battlegrounds Session Recap</value>
   </data>
   <data name="Options_DeckWindows_CheckBox_CardTooltips" xml:space="preserve">
     <value>Dicas de contexto nas cartas</value>
@@ -3326,7 +3326,7 @@
     <value>Mostrar contador de turnos</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowApmCounter" xml:space="preserve">
-    <value>Show actions per minute (APM)</value>
+    <value>Mostrar ações por minuto (APM)</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_LeaderboardTierAndTribe" xml:space="preserve">
     <value>Mostrar o grau da taverna e o tipo de lacaio principal ao lado do placar</value>
@@ -3760,6 +3760,9 @@
   <data name="Battlegrounds_Session_Header_Label_Latest_Games" xml:space="preserve">
     <value>Últimas Partidas</value>
   </data>
+  <data name="Battlegrounds_Session_Header_Label_LeaderboardRatings" xml:space="preserve">
+    <value>Leaderboard Ratings</value>
+  </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowSessionRecap" xml:space="preserve">
     <value>Habilitar sobreposição de resumo da sessão</value>
   </data>
@@ -3767,10 +3770,13 @@
     <value>Mostrar tipos de lacaios banidos</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowMMR" xml:space="preserve">
-    <value>Show starting and current rating (MMR)</value>
+    <value>Mostrar rating inicial e atual (MMR)</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowLatestGames" xml:space="preserve">
     <value>Mostrar últimas partidas jogadas nesta sessão</value>
+  </data>
+  <data name="Options_Overlay_Battlegrounds_CheckBox_ShowLeaderboardRatings" xml:space="preserve">
+    <value>Show list of leaderboard ratings</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowExternalWindow" xml:space="preserve">
     <value>Mostrar janela de resumo da sessão</value>
@@ -3858,6 +3864,9 @@
   </data>
   <data name="Battlegrounds_Session_Text_WaitingNextGame" xml:space="preserve">
     <value>Esperando o próximo jogo</value>
+  </data>
+  <data name="Battlegrounds_Session_Text_WaitingHeroPicks" xml:space="preserve">
+    <value>Waiting for hero picks</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowSessionRecapBetweenGames" xml:space="preserve">
     <value>Mostrar resumo da sessão entre os jogos</value>
