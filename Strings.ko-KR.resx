@@ -2984,6 +2984,15 @@
   <data name="Banner_PluginsDeprecation" xml:space="preserve">
     <value>2026년 11월 30일부터 Hearthstone Deck Tracker에서 플러그인이 더 이상 작동하지 않습니다. &lt;0&gt;자세히 알아보기&lt;/0&gt;</value>
   </data>
+  <data name="Banner_PluginsRemoved" xml:space="preserve">
+    <value>To keep Hearthstone Deck Tracker safe, plugins are no longer supported. &lt;0&gt;Learn More&lt;/0&gt;</value>
+  </data>
+  <data name="Banner_PluginsRemoved_SomeMigrated" xml:space="preserve">
+    <value>Some of your existing plugins have been migrated to corresponding features in Hearthstone Deck Tracker. &lt;0&gt;Learn More&lt;/0&gt;</value>
+  </data>
+  <data name="Banner_PluginsRemoved_AllMigrated" xml:space="preserve">
+    <value>Your existing plugins have been migrated to corresponding features in Hearthstone Deck Tracker. &lt;0&gt;Learn More&lt;/0&gt;</value>
+  </data>
   <data name="Options_HSReplay_Account_LoginPrompt1" xml:space="preserve">
     <value>로그인 하여 내 리플레이 보기와 HSReplay.net 기능 활성화.</value>
   </data>
