@@ -5574,247 +5574,247 @@
     <value>自動消音現已內建於HDT，此外掛程式已被停用。你可以在「選項」&gt;「覆蓋介面」&gt;「一般」中關閉此功能（需啟用進階選項才能看到）。</value>
   </data>
   <data name="PackTracker_Booster_Unknown" xml:space="preserve">
-    <value>Unknown Pack ({0})</value>
+    <value>未知卡包（{0}）</value>
   </data>
   <data name="PackTracker_Booster_Golden" xml:space="preserve">
     <value>{0}金卡</value>
   </data>
   <data name="PackTracker_Booster_SignatureGolden" xml:space="preserve">
-    <value>Signature Golden {0}</value>
+    <value>珍藏金卡{0}</value>
   </data>
   <data name="PackTracker_Booster_CatchUp" xml:space="preserve">
-    <value>{0} Catch-up</value>
+    <value>{0}追趕包</value>
   </data>
   <data name="PackTracker_Booster_ClassPack" xml:space="preserve">
-    <value>{0} Pack</value>
+    <value>{0}卡牌包</value>
   </data>
   <data name="PackTracker_Booster_YearOfTheDragon" xml:space="preserve">
-    <value>Year of the Dragon</value>
+    <value>巨龍之年</value>
   </data>
   <data name="PackTracker_Booster_YearOfThePhoenix" xml:space="preserve">
-    <value>Year of the Phoenix</value>
+    <value>鳳凰年</value>
   </data>
   <data name="PackTracker_Booster_YearOfThePegasus" xml:space="preserve">
-    <value>Year of the Pegasus</value>
+    <value>飛馬年</value>
   </data>
   <data name="PackTracker_Booster_YearOfTheRaptor" xml:space="preserve">
-    <value>Year of the Raptor</value>
+    <value>迅猛龍年</value>
   </data>
   <data name="PackTracker_Booster_FirstPurchaseLegacy" xml:space="preserve">
-    <value>First Purchase Pack (Legacy)</value>
+    <value>首購卡牌包（傳承）</value>
   </data>
   <data name="PackTracker_Booster_SignUpReward" xml:space="preserve">
-    <value>Classic (Sign-up Reward)</value>
+    <value>經典（註冊獎勵）</value>
   </data>
   <data name="PackTracker_Booster_MammothBundle" xml:space="preserve">
-    <value>Mammoth Bundle Pack</value>
+    <value>猛瑪超值禮盒卡牌包</value>
   </data>
   <data name="PackTracker_Booster_FirstPurchase" xml:space="preserve">
-    <value>First Purchase Pack</value>
+    <value>首購卡牌包</value>
   </data>
   <data name="PackTracker_Window_Title" xml:space="preserve">
-    <value>Pack Tracking</value>
+    <value>卡牌包追蹤</value>
   </data>
   <data name="PackTracker_Tab_PityTimers" xml:space="preserve">
-    <value>Guaranteed Drops</value>
+    <value>保底掉落</value>
   </data>
   <data name="PackTracker_Boosters_OnlyBuyable" xml:space="preserve">
-    <value>Show only buyable packs</value>
+    <value>只顯示可購買的卡牌包</value>
   </data>
   <data name="PackTracker_Boosters_Search" xml:space="preserve">
-    <value>Search packs</value>
+    <value>搜尋卡牌包</value>
   </data>
   <data name="PackTracker_Group_Expansions" xml:space="preserve">
-    <value>Expansions</value>
+    <value>資料片</value>
   </data>
   <data name="PackTracker_Group_GoldenAndSpecial" xml:space="preserve">
-    <value>Golden &amp; special</value>
+    <value>金卡與特殊</value>
   </data>
   <data name="PackTracker_Group_Other" xml:space="preserve">
     <value>其他</value>
   </data>
   <data name="PackTracker_PityTimer_ValueCaption" xml:space="preserve">
-    <value>packs since the last one</value>
+    <value>包自上次以來</value>
   </data>
   <data name="PackTracker_PityTimer_NextPackChance" xml:space="preserve">
-    <value>{0}% chance in the next pack</value>
+    <value>下一包有 {0}% 機率</value>
   </data>
   <data name="PackTracker_PityTimer_GuaranteedNextPack" xml:space="preserve">
-    <value>Guaranteed next pack</value>
+    <value>下一包保底</value>
   </data>
   <data name="PackTracker_PityTimer_PacksUntilGuaranteed" xml:space="preserve">
-    <value>Guaranteed within {0} packs</value>
+    <value>{0} 包內保底</value>
   </data>
   <data name="PackTracker_PityTimer_Synced" xml:space="preserve">
-    <value>Synced</value>
+    <value>已同步</value>
   </data>
   <data name="PackTracker_PityTimer_Syncing" xml:space="preserve">
-    <value>Syncing</value>
+    <value>同步中</value>
   </data>
   <data name="PackTracker_PityTimer_SyncingExplanation" xml:space="preserve">
-    <value>Syncing: HDT doesn't know how many of these packs you opened before it started recording them, so the count may be too low. It becomes exact the next time you open a card of that kind.</value>
+    <value>同步中：HDT 不知道在開始記錄前你已經開了多少這類卡牌包，所以計數可能偏低。當你下次開出該類卡牌時，計數就會變得精確。</value>
   </data>
   <data name="PackTracker_NoPityTimers" xml:space="preserve">
-    <value>These packs have no Epic or Legendary Guaranteed Drops.</value>
+    <value>這些卡牌包沒有史詩或傳說保底掉落。</value>
   </data>
   <data name="PackTracker_NoAccount" xml:space="preserve">
-    <value>Start Hearthstone so HDT knows which account's Guaranteed Drops to show.</value>
+    <value>請啟動《爐石戰記》，讓 HDT 知道要顯示哪個帳號的保底掉落。</value>
   </data>
   <data name="Options_Tracker_PackTracker_Label_Recording" xml:space="preserve">
-    <value>Recording</value>
+    <value>記錄中</value>
   </data>
   <data name="Options_Tracker_PackTracker_CheckBox_Tracking" xml:space="preserve">
-    <value>Record the packs I open</value>
+    <value>記錄我開啟的卡牌包</value>
   </data>
   <data name="Options_Tracker_PackTracker_Tracking_Description" xml:space="preserve">
-    <value>When on, every pack you open in Hearthstone while HDT is running is saved to your pack history on this computer.</value>
+    <value>開啟時，你在 HDT 運作期間於《爐石戰記》中開的每一包卡牌，都會儲存到這台電腦上的卡牌包紀錄中。</value>
   </data>
   <data name="PackTracker_Overlay_NextPack" xml:space="preserve">
-    <value>Next pack: {0}%</value>
+    <value>下一包：{0}%</value>
   </data>
   <data name="PackTracker_Overlay_NextPackGuaranteed" xml:space="preserve">
-    <value>Next pack: guaranteed</value>
+    <value>下一包：保底</value>
   </data>
   <data name="PackTracker_Overlay_PacksThisVisit" xml:space="preserve">
-    <value>Packs this visit: {0}</value>
+    <value>本次開包數：{0}</value>
   </data>
   <data name="Options_Tracker_PackTracker_CheckBox_Overlay" xml:space="preserve">
-    <value>Show Guaranteed Drops on the Open Packs screen</value>
+    <value>在開卡包畫面上顯示保底掉落</value>
   </data>
   <data name="Options_Tracker_PackTracker_Label_OverlaySide" xml:space="preserve">
-    <value>Side of the Hearthstone window</value>
+    <value>《爐石戰記》視窗的側邊</value>
   </data>
   <data name="Enum_PackTrackerOverlaySide_Right" xml:space="preserve">
-    <value>Right</value>
+    <value>右</value>
   </data>
   <data name="Enum_PackTrackerOverlaySide_Left" xml:space="preserve">
-    <value>Left</value>
+    <value>左</value>
   </data>
   <data name="PackTracker_PityTimer_Overdue" xml:space="preserve">
-    <value>Overdue</value>
+    <value>逾期</value>
   </data>
   <data name="PackTracker_PityTimer_Uncertain" xml:space="preserve">
-    <value>Uncertain</value>
+    <value>不確定</value>
   </data>
   <data name="PackTracker_PityTimer_OverdueExplanation" xml:space="preserve">
-    <value>Overdue: the pack where this card was guaranteed has passed without it. That's normal: a higher-value card can take the spot and push it into one of the next packs.</value>
+    <value>逾期：原本保底開出這張卡的那一包已經過去卻沒有出現。這很正常：更高價值的卡可能佔掉名額，把它推到接下來幾包之一。</value>
   </data>
   <data name="PackTracker_PityTimer_UncertainExplanation" xml:space="preserve">
-    <value>Uncertain: this count is further past its guarantee than Blizzard's rules allow, so some of these packs were most likely opened without HDT recording them. The count is probably wrong. It becomes exact again the next time you open a card of that kind.</value>
+    <value>不確定：這個計數超出保底的程度已超過暴雪規則所允許，所以其中有些卡牌包很可能是在 HDT 沒有記錄的情況下開啟的。計數很可能有誤。當你下次開出該類卡牌時，它會再次變得精確。</value>
   </data>
   <data name="PackTracker_PityTimer_FirstTenPacks" xml:space="preserve">
-    <value>A Legendary is guaranteed within your first 10 of these packs, so its guarantee is 10 until you open one.</value>
+    <value>在你開的前 10 包這類卡牌包內保底一張傳說，所以在你開出之前，它的保底值為 10。</value>
   </data>
   <data name="PackTracker_PityTimer_StreakStats" xml:space="preserve">
-    <value>Average {0} · longest {1} · {2} streaks</value>
+    <value>平均 {0}·最長 {1}·{2} 個連續段</value>
   </data>
   <data name="PackTracker_PityTimer_NoStreaks" xml:space="preserve">
-    <value>No completed streaks yet</value>
+    <value>尚無完成的連續段</value>
   </data>
   <data name="PackTracker_PityTimer_StreaksChartTooltip" xml:space="preserve">
-    <value>Each bar is one of your past streaks: the packs you opened before the card dropped. Red line: the longest streak the guarantee allows. Dashed line: your average.</value>
+    <value>每根長條代表你過去的一個連續段：在該卡掉落前你所開的卡牌包數。紅線：保底允許的最長連續段。虛線：你的平均值。</value>
   </data>
   <data name="PackTracker_Extended_Header" xml:space="preserve">
-    <value>Golden and signature Guaranteed Drops</value>
+    <value>金卡與珍藏的保底掉落</value>
   </data>
   <data name="PackTracker_Extended_Column_DropType" xml:space="preserve">
-    <value>Drop type</value>
+    <value>掉落類型</value>
   </data>
   <data name="PackTracker_Extended_Column_NextPack" xml:space="preserve">
-    <value>Next pack</value>
+    <value>下一包</value>
   </data>
   <data name="PackTracker_Extended_Column_Longest" xml:space="preserve">
-    <value>Longest</value>
+    <value>最長</value>
   </data>
   <data name="PackTracker_Extended_Column_Status" xml:space="preserve">
     <value>狀態</value>
   </data>
   <data name="PackTracker_Extended_Guaranteed" xml:space="preserve">
-    <value>Guaranteed</value>
+    <value>保底</value>
   </data>
   <data name="PackTracker_Extended_NextPackChance" xml:space="preserve">
     <value>{0}%</value>
   </data>
   <data name="PackTracker_HowItWorks_Header" xml:space="preserve">
-    <value>How Guaranteed Drops work</value>
+    <value>保底掉落的運作方式</value>
   </data>
   <data name="PackTracker_HowItWorks_Guarantee" xml:space="preserve">
-    <value>Blizzard guarantees each kind of card within a fixed number of packs of the same kind, called the guarantee. Every pack you open without the card shrinks that window, so your chance in each remaining pack goes up: chance in the next pack = 100 ÷ (guarantee − packs since the last one). At 100% or more, the card is guaranteed in your next pack.</value>
+    <value>暴雪保證每種卡牌都會在固定數量的同類卡牌包內出現，這稱為保底。你每開一包沒有該卡的卡牌包，就會縮小這個區間，所以你在剩下每一包中的機率會提高：下一包的機率 = 100 ÷（保底 − 自上次以來的包數）。達到 100% 以上時，該卡就會在你的下一包中保底出現。</value>
   </data>
   <data name="PackTracker_HowItWorks_DropTypes" xml:space="preserve">
-    <value>Each kind of card has its own Guaranteed Drop: Epic, Legendary, each golden rarity and Signature Legendary. A Golden Epic doesn't reset your Epic count. Guaranteed Drops are kept per kind of pack and per account.</value>
+    <value>每種卡牌都有自己的保底掉落：史詩、傳說、各金卡稀有度以及珍藏傳說。金卡史詩不會重置你的史詩計數。保底掉落會依卡牌包種類與帳號分別保存。</value>
   </data>
   <data name="PackTracker_HowItWorks_Collisions" xml:space="preserve">
-    <value>Blizzard's formula ignores collisions: a higher-value card can drop in the same pack and push the card into the next one, because a pack only holds 5 cards. So a count can go a pack or two past its guarantee. HDT shows that as overdue. Further past the guarantee, HDT shows the count as uncertain, because packs were most likely opened without HDT.</value>
+    <value>暴雪的公式不考慮撞包：更高價值的卡可能在同一包掉落，把該卡推到下一包，因為一包只裝得下 5 張卡。因此計數可能超出保底一兩包。HDT 將此顯示為逾期。若超出保底更多，HDT 會將計數顯示為不確定，因為很可能有卡牌包是在沒有 HDT 的情況下開啟的。</value>
   </data>
   <data name="PackTracker_HowItWorks_FirstTenPacks" xml:space="preserve">
-    <value>In a new expansion, one Legendary is guaranteed within your first 10 packs. Until you open one, the Legendary guarantee for those packs is 10 instead of 40. Class, year and catch-up packs don't have this rule.</value>
+    <value>在新資料片中，你的前 10 包內保底一張傳說。在你開出之前，那些卡牌包的傳說保底值為 10 而非 40。職業、年度與追趕包沒有這條規則。</value>
   </data>
   <data name="PackTracker_Overlay_NextPackOverdue" xml:space="preserve">
-    <value>Next pack: overdue</value>
+    <value>下一包：逾期</value>
   </data>
   <data name="Options_Tracker_PackTracker_CheckBox_ExtendedOverlay" xml:space="preserve">
-    <value>Also show golden and signature Guaranteed Drops</value>
+    <value>同時顯示金卡與珍藏的保底掉落</value>
   </data>
   <data name="PackTracker_PityReset_CountFromNow" xml:space="preserve">
-    <value>Count from now</value>
+    <value>從現在開始計數</value>
   </data>
   <data name="PackTracker_PityReset_CountFromNow_Tooltip" xml:space="preserve">
-    <value>Start counting the Guaranteed Drops for these packs fresh from your next one, for example after opening packs on mobile or while HDT was closed. Your history isn't changed, and you can undo this.</value>
+    <value>從你的下一包起，重新開始計算這些卡牌包的保底掉落，例如在手機上開包或在 HDT 關閉時開包之後。你的紀錄不會改變，並且可以復原此操作。</value>
   </data>
   <data name="PackTracker_PityReset_Active" xml:space="preserve">
-    <value>Counting from {0}. Packs opened before then don't count toward these Guaranteed Drops.</value>
+    <value>自 {0} 起計算。在那之前開的卡牌包不計入這些保底掉落。</value>
   </data>
   <data name="PackTracker_Undo" xml:space="preserve">
     <value>復原</value>
   </data>
   <data name="PackTracker_Tab_History" xml:space="preserve">
-    <value>History</value>
+    <value>紀錄</value>
   </data>
   <data name="PackTracker_History_NoPacks" xml:space="preserve">
-    <value>No packs recorded on this account yet.</value>
+    <value>此帳號尚未記錄任何卡牌包。</value>
   </data>
   <data name="PackTracker_History_OlderDay" xml:space="preserve">
-    <value>Previous day with packs</value>
+    <value>前一個有卡牌包的日子</value>
   </data>
   <data name="PackTracker_History_NewerDay" xml:space="preserve">
-    <value>Next day with packs</value>
+    <value>下一個有卡牌包的日子</value>
   </data>
   <data name="PackTracker_History_DeleteConfirm_Title" xml:space="preserve">
-    <value>Delete this pack?</value>
+    <value>刪除此卡牌包？</value>
   </data>
   <data name="PackTracker_History_DeleteConfirm_Message" xml:space="preserve">
-    <value>The pack is removed from your history and your Guaranteed Drops are recalculated without it. This can't be undone.</value>
+    <value>該卡牌包會從你的紀錄中移除，並在不計入它的情況下重新計算你的保底掉落。此操作無法復原。</value>
   </data>
   <data name="PackTracker_History_UnknownCard" xml:space="preserve">
-    <value>Unknown {0}</value>
+    <value>未知的{0}</value>
   </data>
   <data name="PackTracker_History_UnknownCardOfUnknownRarity" xml:space="preserve">
-    <value>Unknown card</value>
+    <value>未知的卡牌</value>
   </data>
   <data name="PackTracker_History_BatchOpen" xml:space="preserve">
-    <value>{0} packs opened at once</value>
+    <value>一次開啟的 {0} 包卡牌包</value>
   </data>
   <data name="PackTracker_History_CardCount" xml:space="preserve">
     <value>×{0}</value>
   </data>
   <data name="PackTracker_History_DeleteBatchConfirm_Title" xml:space="preserve">
-    <value>Delete these {0} packs?</value>
+    <value>刪除這 {0} 包卡牌包？</value>
   </data>
   <data name="PackTracker_History_DeleteBatchConfirm_Message" xml:space="preserve">
-    <value>These packs were opened at once, so they are removed from your history together, and your Guaranteed Drops are recalculated without them. This can't be undone.</value>
+    <value>這些卡牌包是一次開啟的，所以會一起從你的紀錄中移除，並在不計入它們的情況下重新計算你的保底掉落。此操作無法復原。</value>
   </data>
   <data name="PackTracker_Source_Captured" xml:space="preserve">
-    <value>Captured</value>
+    <value>已擷取</value>
   </data>
   <data name="PackTracker_Source_Imported" xml:space="preserve">
-    <value>Imported</value>
+    <value>已匯入</value>
   </data>
   <data name="PackTracker_Source_Manual" xml:space="preserve">
     <value>手冊</value>
   </data>
   <data name="PackTracker_Source_Bulk" xml:space="preserve">
-    <value>Bulk</value>
+    <value>批量</value>
   </data>
   <data name="PackTracker_Rarity_COMMON" xml:space="preserve">
     <value>普通</value>
@@ -5838,327 +5838,327 @@
     <value>核心</value>
   </data>
   <data name="PackTracker_Tab_AddPacks" xml:space="preserve">
-    <value>Add Packs</value>
+    <value>新增卡牌包</value>
   </data>
   <data name="PackTracker_Account" xml:space="preserve">
-    <value>{0} · account {1}</value>
+    <value>{0}·帳號 {1}</value>
   </data>
   <data name="PackTracker_Account_Current" xml:space="preserve">
-    <value>{0} (current account)</value>
+    <value>{0}（目前帳號）</value>
   </data>
   <data name="PackTracker_Import_Title" xml:space="preserve">
-    <value>Import PackTracker plugin history</value>
+    <value>匯入 PackTracker 外掛程式紀錄</value>
   </data>
   <data name="PackTracker_Import_Description" xml:space="preserve">
-    <value>Adds the packs from a PackTracker plugin history file (History.xml), for example one copied from another PC. Packs already in your history are skipped, and the file isn't changed.</value>
+    <value>從 PackTracker 外掛程式的紀錄檔（History.xml）加入卡牌包，例如從另一台電腦複製來的檔案。已在你紀錄中的卡牌包會略過，檔案本身不會更動。</value>
   </data>
   <data name="PackTracker_Import_File" xml:space="preserve">
-    <value>File</value>
+    <value>檔案</value>
   </data>
   <data name="PackTracker_Import_Browse" xml:space="preserve">
-    <value>Browse…</value>
+    <value>瀏覽……</value>
   </data>
   <data name="PackTracker_Import_FileFilter" xml:space="preserve">
-    <value>PackTracker history (*.xml)|*.xml|All files (*.*)|*.*</value>
+    <value>PackTracker 紀錄 (*.xml)|*.xml|所有檔案 (*.*)|*.*</value>
   </data>
   <data name="PackTracker_Import_ImportsTo" xml:space="preserve">
-    <value>Imports to {0}, the current account.</value>
+    <value>匯入至 {0}，即目前帳號。</value>
   </data>
   <data name="PackTracker_Import_NoAccount" xml:space="preserve">
-    <value>Start Hearthstone so HDT knows which account to import to.</value>
+    <value>請啟動《爐石戰記》，讓 HDT 知道要匯入到哪個帳號。</value>
   </data>
   <data name="PackTracker_Import_Imported" xml:space="preserve">
-    <value>{0} packs imported</value>
+    <value>已匯入 {0} 包卡牌包</value>
   </data>
   <data name="PackTracker_Import_Duplicates" xml:space="preserve">
-    <value>{0} already in your history</value>
+    <value>{0} 已在你的紀錄中</value>
   </data>
   <data name="PackTracker_Import_Malformed" xml:space="preserve">
-    <value>{0} unreadable entries skipped</value>
+    <value>略過 {0} 筆無法讀取的項目</value>
   </data>
   <data name="PackTracker_Import_FileUnreadable" xml:space="preserve">
-    <value>The file couldn't be read. Nothing was imported.</value>
+    <value>無法讀取檔案。未匯入任何內容。</value>
   </data>
   <data name="PackTracker_Import_Undone" xml:space="preserve">
-    <value>Import undone.</value>
+    <value>已復原匯入。</value>
   </data>
   <data name="PackTracker_ImportNotice_Message" xml:space="preserve">
-    <value>{0} packs were imported from the PackTracker plugin to {1}.</value>
+    <value>已從 PackTracker 外掛程式匯入 {0} 包卡牌包至 {1}。</value>
   </data>
   <data name="PackTracker_ImportNotice_OneAccount" xml:space="preserve">
-    <value>The whole import went to this one account. If the plugin tracked packs from several accounts, some Guaranteed Drops may look uncertain, and you can delete single packs in History.</value>
+    <value>整批匯入都歸到這一個帳號。如果外掛程式記錄了多個帳號的卡牌包，有些保底掉落可能顯示為不確定，你可以在紀錄中刪除個別卡牌包。</value>
   </data>
   <data name="PackTracker_ImportNotice_Malformed" xml:space="preserve">
-    <value>{0} unreadable entries in the plugin's file were skipped.</value>
+    <value>已略過外掛程式檔案中 {0} 筆無法讀取的項目。</value>
   </data>
   <data name="PackTracker_ImportNotice_WaitingForNextAccount" xml:space="preserve">
-    <value>The import will move to the next account you log in to in Hearthstone.</value>
+    <value>匯入會移至你在《爐石戰記》中下次登入的帳號。</value>
   </data>
   <data name="PackTracker_ImportNotice_Undone" xml:space="preserve">
-    <value>The import was undone. The plugin's file is unchanged, and you can import it again from Add Packs.</value>
+    <value>匯入已復原。外掛程式的檔案未更動，你可以從新增卡牌包再次匯入。</value>
   </data>
   <data name="PackTracker_ImportNotice_ChangeAccount" xml:space="preserve">
-    <value>Change account</value>
+    <value>變更帳號</value>
   </data>
   <data name="PackTracker_ImportNotice_MoveTo" xml:space="preserve">
-    <value>Move the whole import to</value>
+    <value>將整批匯入移至</value>
   </data>
   <data name="PackTracker_ImportNotice_NextAccount" xml:space="preserve">
-    <value>The next account I log in to</value>
+    <value>我下次登入的帳號</value>
   </data>
   <data name="PackTracker_ImportNotice_Undo" xml:space="preserve">
-    <value>Undo import</value>
+    <value>復原匯入</value>
   </data>
   <data name="PackTracker_Coverage" xml:space="preserve">
-    <value>{0} recorded · {1} opened · {2} unopened</value>
+    <value>{0} 已記錄·{1} 已開啟·{2} 未開啟</value>
   </data>
   <data name="PackTracker_Coverage_Tooltip" xml:space="preserve">
-    <value>Recorded: packs of this kind in your history. Opened: packs of this kind Hearthstone says this account has opened. Unopened: packs of this kind still waiting to be opened.</value>
+    <value>已記錄：你紀錄中這類卡牌包的數量。已開啟：《爐石戰記》顯示此帳號已開啟的這類卡牌包數量。未開啟：仍待開啟的這類卡牌包數量。</value>
   </data>
   <data name="PackTracker_Coverage_GapExplanation" xml:space="preserve">
-    <value>Uncertain: {0} of these packs were opened without HDT recording them, for example packs opened several at once, on mobile, or while HDT was closed. These Guaranteed Drops can't be vouched for. Choose "Count from now" to start them fresh, or "Ignore" at the top of the window to keep them as they are.</value>
+    <value>不確定：這些卡牌包中有 {0} 包是在 HDT 沒有記錄的情況下開啟的，例如一次開多包、在手機上開包，或在 HDT 關閉時開包。這些保底掉落無法保證。選擇「從現在開始計數」以重新開始，或選擇視窗頂部的「忽略」以維持現狀。</value>
   </data>
   <data name="PackTracker_CoverageGap_Message" xml:space="preserve">
-    <value>{0} packs of {1} were opened without HDT recording them.</value>
+    <value>有 {0} 包 {1} 卡牌包是在 HDT 沒有記錄的情況下開啟的。</value>
   </data>
   <data name="PackTracker_CoverageGap_Detail" xml:space="preserve">
-    <value>HDT can't record packs opened several at once, catch-up packs, or packs opened on mobile or while HDT was closed. Until you choose, the Guaranteed Drops of these packs are uncertain.</value>
+    <value>HDT 無法記錄一次開多包、追趕包，或在手機上或 HDT 關閉時開啟的卡牌包。在你做出選擇之前，這些卡牌包的保底掉落為不確定。</value>
   </data>
   <data name="PackTracker_CoverageGap_Ignore" xml:space="preserve">
-    <value>Ignore</value>
+    <value>忽略</value>
   </data>
   <data name="PackTracker_CoverageGap_Ignore_Tooltip" xml:space="preserve">
-    <value>Keep the Guaranteed Drops as they are. You'll be asked again only if more packs go unrecorded.</value>
+    <value>維持保底掉落現狀。只有在更多卡牌包未被記錄時才會再次詢問你。</value>
   </data>
   <data name="PackTracker_Manual_Title" xml:space="preserve">
-    <value>Add a pack</value>
+    <value>新增一包卡牌包</value>
   </data>
   <data name="PackTracker_Manual_Description" xml:space="preserve">
-    <value>Enter a pack opened where HDT couldn't see it, for example on mobile. Each card's rarity and premium is enough; naming the card is optional.</value>
+    <value>輸入在 HDT 無法看見的情況下開啟的卡牌包，例如在手機上。只需填入每張卡的稀有度與特殊版本即可；卡牌命名為選填。</value>
   </data>
   <data name="PackTracker_Manual_Booster" xml:space="preserve">
-    <value>Pack</value>
+    <value>卡牌包</value>
   </data>
   <data name="PackTracker_Manual_Opened" xml:space="preserve">
-    <value>Opened</value>
+    <value>開啟於</value>
   </data>
   <data name="PackTracker_Manual_Account" xml:space="preserve">
-    <value>Account</value>
+    <value>帳號</value>
   </data>
   <data name="PackTracker_Rarity" xml:space="preserve">
-    <value>Rarity</value>
+    <value>稀有度</value>
   </data>
   <data name="PackTracker_Manual_Premium" xml:space="preserve">
-    <value>Premium</value>
+    <value>尊榮會員</value>
   </data>
   <data name="PackTracker_Manual_Card" xml:space="preserve">
-    <value>Card (optional)</value>
+    <value>卡牌（選填）</value>
   </data>
   <data name="PackTracker_Manual_Save" xml:space="preserve">
-    <value>Save pack</value>
+    <value>儲存卡牌包</value>
   </data>
   <data name="PackTracker_Manual_SaveChanges" xml:space="preserve">
-    <value>Save changes</value>
+    <value>儲存變更</value>
   </data>
   <data name="PackTracker_Manual_Save_Tooltip" xml:space="preserve">
-    <value>Ctrl+Enter</value>
+    <value>Ctrl+Enter 鍵</value>
   </data>
   <data name="PackTracker_Manual_Saved" xml:space="preserve">
-    <value>Saved {0} at {1}. Ready for the next pack.</value>
+    <value>已於 {1} 儲存 {0}。可開始下一包。</value>
   </data>
   <data name="PackTracker_Manual_SavedChanges" xml:space="preserve">
-    <value>Changes saved.</value>
+    <value>變更已儲存。</value>
   </data>
   <data name="PackTracker_Manual_EditedPackGone" xml:space="preserve">
-    <value>The pack was deleted meanwhile, so the changes weren't saved.</value>
+    <value>該卡牌包在這段期間已被刪除，所以變更未儲存。</value>
   </data>
   <data name="PackTracker_Manual_Editing" xml:space="preserve">
-    <value>Editing the {0} pack opened {1}.</value>
+    <value>正在編輯於 {1} 開啟的 {0} 卡牌包。</value>
   </data>
   <data name="PackTracker_Manual_NoAccount" xml:space="preserve">
-    <value>HDT doesn't know your account yet. Start Hearthstone once, then add the pack.</value>
+    <value>HDT 尚不知道你的帳號。請先啟動《爐石戰記》一次，再新增卡牌包。</value>
   </data>
   <data name="PackTracker_Manual_InvalidTime" xml:space="preserve">
-    <value>Enter the time as hours:minutes:seconds, for example 14:32:05.</value>
+    <value>請以時:分:秒輸入時間，例如 14:32:05。</value>
   </data>
   <data name="PackTracker_Manual_Warning_NoRareOrBetter" xml:space="preserve">
-    <value>No Rare or better card: every pack holds at least one.</value>
+    <value>沒有精良或更高稀有度的卡：每一包至少有一張。</value>
   </data>
   <data name="PackTracker_Manual_Warning_PremiumDoesNotFitBooster" xml:space="preserve">
-    <value>A card's premium can't come from this kind of pack.</value>
+    <value>卡牌的特殊版本不可能來自這類卡牌包。</value>
   </data>
   <data name="PackTracker_Manual_Warning_TimerPastLimit" xml:space="preserve">
-    <value>{0}: this pack makes {1} packs in a row without one, but one is guaranteed within {2}.</value>
+    <value>{0}：這一包使連續 {1} 包都沒有出現，但在 {2} 包內保底。</value>
   </data>
   <data name="PackTracker_AddPacks_OnePack" xml:space="preserve">
-    <value>One pack</value>
+    <value>一包</value>
   </data>
   <data name="PackTracker_AddPacks_SeveralPacks" xml:space="preserve">
-    <value>Several packs</value>
+    <value>多包</value>
   </data>
   <data name="PackTracker_Bulk_Title" xml:space="preserve">
-    <value>Add several packs</value>
+    <value>新增多包卡牌包</value>
   </data>
   <data name="PackTracker_Bulk_Description" xml:space="preserve">
-    <value>Enter packs opened where HDT couldn't see them, for example on mobile, when you only remember which packs held an Epic or a Legendary. One row per pack, in the order you opened them: tick the packs that held each one.</value>
+    <value>輸入在 HDT 無法看見的情況下開啟的卡牌包，例如在手機上，當你只記得哪些卡牌包出了史詩或傳說。每包一列，依照你開啟的順序：勾選出了該卡的卡牌包。</value>
   </data>
   <data name="PackTracker_Bulk_InvalidPackCount" xml:space="preserve">
-    <value>Enter a number of packs from 1 to 500.</value>
+    <value>請輸入 1 到 500 之間的卡牌包數量。</value>
   </data>
   <data name="PackTracker_Bulk_Until" xml:space="preserve">
-    <value>until</value>
+    <value>直到</value>
   </data>
   <data name="PackTracker_Bulk_Until_Tooltip" xml:space="preserve">
-    <value>Spread the packs evenly from the first time to this one. Without it, the packs are a second apart.</value>
+    <value>將卡牌包從第一次到這一次平均分佈。不勾選的話，卡牌包彼此相隔一秒。</value>
   </data>
   <data name="PackTracker_Bulk_RangeBackwards" xml:space="preserve">
-    <value>The end comes before the start.</value>
+    <value>結束時間早於開始時間。</value>
   </data>
   <data name="PackTracker_Bulk_Mandatory_Tooltip" xml:space="preserve">
-    <value>Tick the packs that held one. The packs left unticked didn't.</value>
+    <value>勾選出了該卡的卡牌包。未勾選的卡牌包則沒有。</value>
   </data>
   <data name="PackTracker_Bulk_Known_Tooltip" xml:space="preserve">
-    <value>Tick if you remember which of these packs held one, then tick those packs. Left unticked, these packs don't count toward this Guaranteed Drop, which shows as syncing until its next drop.</value>
+    <value>如果你記得這些卡牌包中哪些出了該卡，請勾選，然後勾選那些卡牌包。若不勾選，這些卡牌包就不計入此保底掉落，它會顯示為同步中直到下次掉落。</value>
   </data>
   <data name="PackTracker_Bulk_Save" xml:space="preserve">
-    <value>Save {0} packs</value>
+    <value>儲存 {0} 包卡牌包</value>
   </data>
   <data name="PackTracker_Bulk_Saved" xml:space="preserve">
-    <value>Saved {0} packs of {1}. Ready for more.</value>
+    <value>已儲存 {0} 包 {1} 卡牌包。可繼續新增。</value>
   </data>
   <data name="PackTracker_History_Drops_Held" xml:space="preserve">
-    <value>Held: {0}</value>
+    <value>出了：{0}</value>
   </data>
   <data name="PackTracker_History_Drops_NotHeld" xml:space="preserve">
-    <value>Didn't hold: {0}</value>
+    <value>沒出：{0}</value>
   </data>
   <data name="PackTracker_CoverageGap_AddMissing" xml:space="preserve">
-    <value>Add the missing packs</value>
+    <value>新增缺少的卡牌包</value>
   </data>
   <data name="PackTracker_CoverageGap_AddMissing_Tooltip" xml:space="preserve">
-    <value>Enter these packs in bulk, ticking which of them held an Epic or a Legendary.</value>
+    <value>批次輸入這些卡牌包，勾選其中哪些出了史詩或傳說。</value>
   </data>
   <data name="PackTracker_Premium_Normal" xml:space="preserve">
-    <value>Normal</value>
+    <value>普通</value>
   </data>
   <data name="PackTracker_Tab_Statistics" xml:space="preserve">
-    <value>Statistics</value>
+    <value>統計</value>
   </data>
   <data name="PackTracker_Statistics_AllBoosters" xml:space="preserve">
-    <value>All packs</value>
+    <value>所有卡牌包</value>
   </data>
   <data name="PackTracker_Statistics_Packs" xml:space="preserve">
-    <value>{0} packs</value>
+    <value>{0} 包卡牌包</value>
   </data>
   <data name="PackTracker_Statistics_NoPacks" xml:space="preserve">
-    <value>No packs recorded for this selection yet.</value>
+    <value>此選項尚無記錄的卡牌包。</value>
   </data>
   <data name="PackTracker_Statistics_CardShare" xml:space="preserve">
-    <value>% of cards</value>
+    <value>卡牌占比</value>
   </data>
   <data name="PackTracker_Statistics_PackShare" xml:space="preserve">
-    <value>% of packs</value>
+    <value>卡牌包占比</value>
   </data>
   <data name="PackTracker_Statistics_PackShare_Tooltip" xml:space="preserve">
-    <value>Packs holding at least one such card.</value>
+    <value>至少包含一張此類卡牌的卡牌包。</value>
   </data>
   <data name="PackTracker_Statistics_Timer" xml:space="preserve">
-    <value>Guaranteed Drop</value>
+    <value>保底掉落</value>
   </data>
   <data name="PackTracker_Average" xml:space="preserve">
-    <value>Average</value>
+    <value>平均</value>
   </data>
   <data name="PackTracker_Statistics_Average_Tooltip" xml:space="preserve">
-    <value>Your personal average: packs per drop over your completed streaks.</value>
+    <value>你的個人平均值：你完成的連續段中每次掉落的平均包數。</value>
   </data>
   <data name="PackTracker_Statistics_LongestDrought" xml:space="preserve">
-    <value>Longest drought</value>
+    <value>最長空窗期</value>
   </data>
   <data name="PackTracker_Statistics_LongestDrought_Tooltip" xml:space="preserve">
-    <value>The most packs in a row without this drop, including the run still going.</value>
+    <value>連續沒有此掉落的最多包數，包含仍在進行中的連續段。</value>
   </data>
   <data name="PackTracker_Statistics_Pulled" xml:space="preserve">
-    <value>Pulled</value>
+    <value>已抽出</value>
   </data>
   <data name="PackTracker_Statistics_Pulled_Tooltip" xml:space="preserve">
-    <value>Packs that reset this Guaranteed Drop: those holding this drop, and with the golden-reset setting on, a golden one of the rarity.</value>
+    <value>重置此保底掉落的卡牌包：出了此掉落的卡牌包，以及在開啟金卡重置設定時，該稀有度的金卡。</value>
   </data>
   <data name="PackTracker_Tab_Log" xml:space="preserve">
-    <value>Log</value>
+    <value>記錄</value>
   </data>
   <data name="PackTracker_Log_Count" xml:space="preserve">
-    <value>{0} {1}</value>
+    <value>{1}{0}</value>
   </data>
   <data name="PackTracker_PremiumRarity" xml:space="preserve">
-    <value>{0} {1}</value>
+    <value>{1}{0}</value>
   </data>
   <data name="PackTracker_Log_UnknownRarity" xml:space="preserve">
     <value>未知</value>
   </data>
   <data name="PackTracker_Log_NoPacks" xml:space="preserve">
-    <value>No packs recorded yet.</value>
+    <value>尚未記錄任何卡牌包。</value>
   </data>
   <data name="PackTracker_Log_ExportCsv" xml:space="preserve">
-    <value>Export CSV…</value>
+    <value>匯出 CSV……</value>
   </data>
   <data name="PackTracker_Log_ExportCsv_Tooltip" xml:space="preserve">
-    <value>Saves every account's packs as a CSV file, one row per pack.</value>
+    <value>將每個帳號的卡牌包儲存為 CSV 檔案，每包一列。</value>
   </data>
   <data name="PackTracker_Log_SelectAll" xml:space="preserve">
-    <value>Select all</value>
+    <value>選擇全部</value>
   </data>
   <data name="PackTracker_Log_CopyHint" xml:space="preserve">
-    <value>Select lines and press Ctrl+C to copy them.</value>
+    <value>選取行後按 Ctrl+C 即可複製。</value>
   </data>
   <data name="PackTracker_Log_Exported" xml:space="preserve">
-    <value>Exported {0} packs to {1}.</value>
+    <value>已將 {0} 包卡牌包匯出至 {1}。</value>
   </data>
   <data name="PackTracker_Log_ExportFailed" xml:space="preserve">
-    <value>The CSV couldn't be saved: {0}</value>
+    <value>無法儲存 CSV：{0}</value>
   </data>
   <data name="PackTracker_Log_CsvFilter" xml:space="preserve">
-    <value>CSV files (*.csv)|*.csv</value>
+    <value>CSV 檔案 (*.csv)|*.csv</value>
   </data>
   <data name="PackTracker_Log_CsvFileName" xml:space="preserve">
-    <value>Pack history</value>
+    <value>卡牌包紀錄</value>
   </data>
   <data name="PackTracker_Tab_Sets" xml:space="preserve">
-    <value>Sets</value>
+    <value>資料片</value>
   </data>
   <data name="PackTracker_Sets_Playable" xml:space="preserve">
-    <value>Playable</value>
+    <value>可使用</value>
   </data>
   <data name="PackTracker_Sets_Playable_Tooltip" xml:space="preserve">
-    <value>How much of the set you can play with: a copy in any premium counts, up to 2 per card and 1 per Legendary.</value>
+    <value>你能用於遊戲的資料片比例：任何特殊版本的一張都算，每張卡最多 2 張、每張傳說 1 張。</value>
   </data>
   <data name="PackTracker_Sets_PlayableDust_Tooltip" xml:space="preserve">
-    <value>The dust to craft the playable copies you're missing.</value>
+    <value>合成你缺少的可使用張數所需的塵。</value>
   </data>
   <data name="PackTracker_Sets_Golden_Tooltip" xml:space="preserve">
-    <value>How much of the set you own in golden: only golden copies count, up to 2 per card and 1 per Legendary.</value>
+    <value>你以金卡持有的資料片比例：只計算金卡張數，每張卡最多 2 張、每張傳說 1 張。</value>
   </data>
   <data name="PackTracker_Sets_GoldenDust_Tooltip" xml:space="preserve">
-    <value>The dust to craft the golden copies you're missing.</value>
+    <value>合成你缺少的金卡張數所需的塵。</value>
   </data>
   <data name="PackTracker_Sets_DustToComplete" xml:space="preserve">
-    <value>Dust to complete</value>
+    <value>補齊所需的塵</value>
   </data>
   <data name="PackTracker_Sets_Signature_Tooltip" xml:space="preserve">
-    <value>Legendaries you own as signature.</value>
+    <value>你以珍藏持有的傳說。</value>
   </data>
   <data name="PackTracker_Sets_Diamond_Tooltip" xml:space="preserve">
-    <value>Legendaries you own as diamond.</value>
+    <value>你以鑽石持有的傳說。</value>
   </data>
   <data name="PackTracker_Sets_DuplicateDust" xml:space="preserve">
-    <value>Duplicate dust</value>
+    <value>重複卡牌的塵</value>
   </data>
   <data name="PackTracker_Sets_DuplicateDust_Tooltip" xml:space="preserve">
-    <value>The dust from disenchanting the copies beyond 2 per card and 1 per Legendary, keeping your best copies (diamond, signature, golden, then normal). Spare signature and diamond copies aren't counted.</value>
+    <value>將每張卡超過 2 張、每張傳說超過 1 張的張數分解所得的塵，保留你最好的版本（鑽石、珍藏、金卡，再來是普通）。多餘的珍藏與鑽石張數不計入。</value>
   </data>
   <data name="PackTracker_Sets_NoCollection" xml:space="preserve">
-    <value>HDT hasn't read your collection yet. Start Hearthstone and it appears here.</value>
+    <value>HDT 尚未讀取你的收藏。請啟動《爐石戰記》，它就會顯示在這裡。</value>
   </data>
   <data name="PackTracker_Sets_Wild_Tooltip" xml:space="preserve">
-    <value>Every set, as the Wild format holds them all.</value>
+    <value>所有資料片，因為開放模式全部包含。</value>
   </data>
 </root>
