@@ -3760,6 +3760,9 @@
   <data name="Battlegrounds_Session_Header_Label_Latest_Games" xml:space="preserve">
     <value>Latest Games</value>
   </data>
+  <data name="Battlegrounds_Session_Header_Label_LeaderboardRatings" xml:space="preserve">
+    <value>Leaderboard Ratings</value>
+  </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowSessionRecap" xml:space="preserve">
     <value>Enable session recap overlay</value>
   </data>
@@ -3771,6 +3774,9 @@
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowLatestGames" xml:space="preserve">
     <value>Show latest games played this session</value>
+  </data>
+  <data name="Options_Overlay_Battlegrounds_CheckBox_ShowLeaderboardRatings" xml:space="preserve">
+    <value>Show list of leaderboard ratings</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowExternalWindow" xml:space="preserve">
     <value>Show session recap window</value>
@@ -3858,6 +3864,9 @@
   </data>
   <data name="Battlegrounds_Session_Text_WaitingNextGame" xml:space="preserve">
     <value>Waiting for next game</value>
+  </data>
+  <data name="Battlegrounds_Session_Text_WaitingHeroPicks" xml:space="preserve">
+    <value>Waiting for hero picks</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowSessionRecapBetweenGames" xml:space="preserve">
     <value>Show session recap between games</value>
