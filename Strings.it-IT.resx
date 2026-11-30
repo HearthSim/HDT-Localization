@@ -3325,6 +3325,9 @@
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowTurnCounter" xml:space="preserve">
     <value>Show turn counter</value>
   </data>
+  <data name="Options_Overlay_Battlegrounds_CheckBox_ShowApmCounter" xml:space="preserve">
+    <value>Show actions per minute (APM)</value>
+  </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_LeaderboardTierAndTribe" xml:space="preserve">
     <value>Mostra livello Locanda e tipo di servitore principale accanto alla classifica</value>
   </data>
@@ -3339,6 +3342,9 @@
   </data>
   <data name="Overlay_Battlegrounds_Turn_Counter" xml:space="preserve">
     <value>Turno {0}</value>
+  </data>
+  <data name="Overlay_Battlegrounds_Apm_Counter" xml:space="preserve">
+    <value>{0} APM</value>
   </data>
   <data name="Toast_Battlegrounds_Compare_Heroes" xml:space="preserve">
     <value>Confronta Eroi</value>
@@ -3761,7 +3767,7 @@
     <value>Show banned minion types</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowMMR" xml:space="preserve">
-    <value>Show start and current MMR</value>
+    <value>Show starting and current rating (MMR)</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowLatestGames" xml:space="preserve">
     <value>Show latest games played this session</value>
@@ -3818,7 +3824,7 @@
     <value>Resettare la sessione cancellerà l'elenco delle ultime partite e imposterà l'MMR iniziale in base al tuo MMR attuale.</value>
   </data>
   <data name="Battlegrounds_Session_Games_Text_EmptyState2" xml:space="preserve">
-    <value>Latest {0} games will appear here.</value>
+    <value>Le ultime {0} partite appariranno qui.</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_Confirmation_Reset" xml:space="preserve">
     <value>Reset</value>
