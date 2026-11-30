@@ -2984,6 +2984,15 @@
   <data name="Banner_PluginsDeprecation" xml:space="preserve">
     <value>Los plugins dejarán de funcionar en Hearthstone Deck Tracker el 30 de noviembre de 2026. &lt;0&gt;Más información&lt;/0&gt;</value>
   </data>
+  <data name="Banner_PluginsRemoved" xml:space="preserve">
+    <value>To keep Hearthstone Deck Tracker safe, plugins are no longer supported. &lt;0&gt;Learn More&lt;/0&gt;</value>
+  </data>
+  <data name="Banner_PluginsRemoved_SomeMigrated" xml:space="preserve">
+    <value>Some of your existing plugins have been migrated to corresponding features in Hearthstone Deck Tracker. &lt;0&gt;Learn More&lt;/0&gt;</value>
+  </data>
+  <data name="Banner_PluginsRemoved_AllMigrated" xml:space="preserve">
+    <value>Your existing plugins have been migrated to corresponding features in Hearthstone Deck Tracker. &lt;0&gt;Learn More&lt;/0&gt;</value>
+  </data>
   <data name="Options_HSReplay_Account_LoginPrompt1" xml:space="preserve">
     <value>Iniciar sesión para visualizar tus repeticiones y activar todas las funciones de HSReplay.net.</value>
   </data>
