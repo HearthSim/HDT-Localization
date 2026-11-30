@@ -3325,6 +3325,9 @@
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowTurnCounter" xml:space="preserve">
     <value>Zugzähler anzeigen</value>
   </data>
+  <data name="Options_Overlay_Battlegrounds_CheckBox_ShowApmCounter" xml:space="preserve">
+    <value>Show actions per minute (APM)</value>
+  </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_LeaderboardTierAndTribe" xml:space="preserve">
     <value>Gasthausstufe und Haupt-Dienertyp neben der Bestenliste anzeigen</value>
   </data>
@@ -3339,6 +3342,9 @@
   </data>
   <data name="Overlay_Battlegrounds_Turn_Counter" xml:space="preserve">
     <value>{0}. Zug</value>
+  </data>
+  <data name="Overlay_Battlegrounds_Apm_Counter" xml:space="preserve">
+    <value>{0} APM</value>
   </data>
   <data name="Toast_Battlegrounds_Compare_Heroes" xml:space="preserve">
     <value>Helden vergleichen</value>
@@ -3761,7 +3767,7 @@
     <value>Gebannte Dienertypen anzeigen</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowMMR" xml:space="preserve">
-    <value>Start- und aktuelles MMR anzeigen</value>
+    <value>Show starting and current rating (MMR)</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowLatestGames" xml:space="preserve">
     <value>Letzte Partie der Sitzung anzeigen</value>
@@ -3818,7 +3824,7 @@
     <value>Das Zurücksetzen der Sitzung wird die Liste der letzten Partien leeren und das Start-MMR auf dein aktuelles MMR setzen.</value>
   </data>
   <data name="Battlegrounds_Session_Games_Text_EmptyState2" xml:space="preserve">
-    <value>Latest {0} games will appear here.</value>
+    <value>Die letzten {0} Partien werden hier angezeigt.</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_Confirmation_Reset" xml:space="preserve">
     <value>Zurücksetzen</value>
