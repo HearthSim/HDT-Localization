@@ -3809,7 +3809,7 @@
     <value>세션 초기화를 클릭하면 이전 게임 리스트가 초기화 되며, 시작 평점이 현재 평점으로 변경됩니다.</value>
   </data>
   <data name="Battlegrounds_Session_Games_Text_EmptyState2" xml:space="preserve">
-    <value>최근 8번의 게임이 여기에 표시됩니다.</value>
+    <value>최근 {0}번의 게임이 여기에 표시됩니다.</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_Confirmation_Reset" xml:space="preserve">
     <value>초기화</value>

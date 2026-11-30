@@ -3809,7 +3809,7 @@
     <value>Zresetowanie sesji spowoduje wyczyszczenie listy Ostatnich Gier i ustawi domyślny MMR, aby odpowiadał bieżącemu MMR.</value>
   </data>
   <data name="Battlegrounds_Session_Games_Text_EmptyState2" xml:space="preserve">
-    <value>Ostatnie 8 gier pojawi się tutaj.</value>
+    <value>Ostatnie {0} gier pojawi się tutaj.</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_Confirmation_Reset" xml:space="preserve">
     <value>Zresetuj</value>

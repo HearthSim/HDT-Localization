@@ -3809,7 +3809,7 @@
     <value>Das Zurücksetzen der Sitzung wird die Liste der letzten Partien leeren und das Start-MMR auf dein aktuelles MMR setzen.</value>
   </data>
   <data name="Battlegrounds_Session_Games_Text_EmptyState2" xml:space="preserve">
-    <value>Die letzten 8 Partien werden hier angezeigt.</value>
+    <value>Die letzten {0} Partien werden hier angezeigt.</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_Confirmation_Reset" xml:space="preserve">
     <value>Zurücksetzen</value>
