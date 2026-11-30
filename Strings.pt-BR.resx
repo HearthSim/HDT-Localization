@@ -3325,6 +3325,9 @@
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowTurnCounter" xml:space="preserve">
     <value>Mostrar contador de turnos</value>
   </data>
+  <data name="Options_Overlay_Battlegrounds_CheckBox_ShowApmCounter" xml:space="preserve">
+    <value>Show actions per minute (APM)</value>
+  </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_LeaderboardTierAndTribe" xml:space="preserve">
     <value>Mostrar o grau da taverna e o tipo de lacaio principal ao lado do placar</value>
   </data>
@@ -3339,6 +3342,9 @@
   </data>
   <data name="Overlay_Battlegrounds_Turn_Counter" xml:space="preserve">
     <value>Turno {0}</value>
+  </data>
+  <data name="Overlay_Battlegrounds_Apm_Counter" xml:space="preserve">
+    <value>{0} APM</value>
   </data>
   <data name="Toast_Battlegrounds_Compare_Heroes" xml:space="preserve">
     <value>Comparar Heróis</value>
@@ -3761,7 +3767,7 @@
     <value>Mostrar tipos de lacaios banidos</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowMMR" xml:space="preserve">
-    <value>Mostrar MMR Inicial e Atual</value>
+    <value>Show starting and current rating (MMR)</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowLatestGames" xml:space="preserve">
     <value>Mostrar últimas partidas jogadas nesta sessão</value>
@@ -3818,7 +3824,7 @@
     <value>Redefinir a sessão limpará a lista Últimas Partidas e definirá o MMR inicial para coincidir ao seu MMR atual.</value>
   </data>
   <data name="Battlegrounds_Session_Games_Text_EmptyState2" xml:space="preserve">
-    <value>Latest {0} games will appear here.</value>
+    <value>Os últimos {0} jogos aparecem aqui.</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_Confirmation_Reset" xml:space="preserve">
     <value>Redefinir</value>
