@@ -3325,6 +3325,9 @@
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowTurnCounter" xml:space="preserve">
     <value>턴 카운트 보기</value>
   </data>
+  <data name="Options_Overlay_Battlegrounds_CheckBox_ShowApmCounter" xml:space="preserve">
+    <value>Show actions per minute (APM)</value>
+  </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_LeaderboardTierAndTribe" xml:space="preserve">
     <value>순위표 옆에 선술집 단계와 주요 하수인 종류 표시</value>
   </data>
@@ -3339,6 +3342,9 @@
   </data>
   <data name="Overlay_Battlegrounds_Turn_Counter" xml:space="preserve">
     <value>{0}턴</value>
+  </data>
+  <data name="Overlay_Battlegrounds_Apm_Counter" xml:space="preserve">
+    <value>{0} APM</value>
   </data>
   <data name="Toast_Battlegrounds_Compare_Heroes" xml:space="preserve">
     <value>영웅 비교하기</value>
@@ -3761,7 +3767,7 @@
     <value>제외된 하수인 종족 보기</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowMMR" xml:space="preserve">
-    <value>시작했을 때와 현재의 MMR 보기</value>
+    <value>Show starting and current rating (MMR)</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_CheckBox_ShowLatestGames" xml:space="preserve">
     <value>현재 세션의 진행된 마지막 게임들 보기</value>
@@ -3818,7 +3824,7 @@
     <value>세션 초기화를 클릭하면 이전 게임 리스트가 초기화 되며, 시작 평점이 현재 평점으로 변경됩니다.</value>
   </data>
   <data name="Battlegrounds_Session_Games_Text_EmptyState2" xml:space="preserve">
-    <value>Latest {0} games will appear here.</value>
+    <value>최근 {0}번의 게임이 여기에 표시됩니다.</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_Confirmation_Reset" xml:space="preserve">
     <value>초기화</value>
