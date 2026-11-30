@@ -5574,247 +5574,247 @@
     <value>Il silenziamento automatico è ora integrato in HDT e il plugin è stato disattivato. Puoi disattivarlo in Opzioni &gt; Overlay &gt; Generale (attiva le opzioni avanzate per vederlo).</value>
   </data>
   <data name="PackTracker_Booster_Unknown" xml:space="preserve">
-    <value>Unknown Pack ({0})</value>
+    <value>Bustina sconosciuta ({0})</value>
   </data>
   <data name="PackTracker_Booster_Golden" xml:space="preserve">
     <value>{0} Dorata</value>
   </data>
   <data name="PackTracker_Booster_SignatureGolden" xml:space="preserve">
-    <value>Signature Golden {0}</value>
+    <value>{0} Pregiata Dorata</value>
   </data>
   <data name="PackTracker_Booster_CatchUp" xml:space="preserve">
-    <value>{0} Catch-up</value>
+    <value>{0} di recupero</value>
   </data>
   <data name="PackTracker_Booster_ClassPack" xml:space="preserve">
-    <value>{0} Pack</value>
+    <value>Pacchetto {0}</value>
   </data>
   <data name="PackTracker_Booster_YearOfTheDragon" xml:space="preserve">
-    <value>Year of the Dragon</value>
+    <value>Anno del Drago</value>
   </data>
   <data name="PackTracker_Booster_YearOfThePhoenix" xml:space="preserve">
-    <value>Year of the Phoenix</value>
+    <value>Anno della Fenice</value>
   </data>
   <data name="PackTracker_Booster_YearOfThePegasus" xml:space="preserve">
-    <value>Year of the Pegasus</value>
+    <value>Anno del Pegaso</value>
   </data>
   <data name="PackTracker_Booster_YearOfTheRaptor" xml:space="preserve">
-    <value>Year of the Raptor</value>
+    <value>Anno del Raptor</value>
   </data>
   <data name="PackTracker_Booster_FirstPurchaseLegacy" xml:space="preserve">
-    <value>First Purchase Pack (Legacy)</value>
+    <value>Pacchetto Primo Acquisto (Retaggio)</value>
   </data>
   <data name="PackTracker_Booster_SignUpReward" xml:space="preserve">
-    <value>Classic (Sign-up Reward)</value>
+    <value>Classiche (Ricompensa iscrizione)</value>
   </data>
   <data name="PackTracker_Booster_MammothBundle" xml:space="preserve">
-    <value>Mammoth Bundle Pack</value>
+    <value>Pacchetto del Pacchetto del Mammut</value>
   </data>
   <data name="PackTracker_Booster_FirstPurchase" xml:space="preserve">
-    <value>First Purchase Pack</value>
+    <value>Pacchetto Primo Acquisto</value>
   </data>
   <data name="PackTracker_Window_Title" xml:space="preserve">
-    <value>Pack Tracking</value>
+    <value>Tracciamento pacchetti</value>
   </data>
   <data name="PackTracker_Tab_PityTimers" xml:space="preserve">
-    <value>Guaranteed Drops</value>
+    <value>Drop garantiti</value>
   </data>
   <data name="PackTracker_Boosters_OnlyBuyable" xml:space="preserve">
-    <value>Show only buyable packs</value>
+    <value>Mostra solo i pacchetti acquistabili</value>
   </data>
   <data name="PackTracker_Boosters_Search" xml:space="preserve">
-    <value>Search packs</value>
+    <value>Cerca pacchetti</value>
   </data>
   <data name="PackTracker_Group_Expansions" xml:space="preserve">
-    <value>Expansions</value>
+    <value>Espansioni</value>
   </data>
   <data name="PackTracker_Group_GoldenAndSpecial" xml:space="preserve">
-    <value>Golden &amp; special</value>
+    <value>Dorate e speciali</value>
   </data>
   <data name="PackTracker_Group_Other" xml:space="preserve">
     <value>Altro</value>
   </data>
   <data name="PackTracker_PityTimer_ValueCaption" xml:space="preserve">
-    <value>packs since the last one</value>
+    <value>pacchetti dall'ultimo</value>
   </data>
   <data name="PackTracker_PityTimer_NextPackChance" xml:space="preserve">
-    <value>{0}% chance in the next pack</value>
+    <value>{0}% di probabilità nel prossimo pacchetto</value>
   </data>
   <data name="PackTracker_PityTimer_GuaranteedNextPack" xml:space="preserve">
-    <value>Guaranteed next pack</value>
+    <value>Garantito nel prossimo pacchetto</value>
   </data>
   <data name="PackTracker_PityTimer_PacksUntilGuaranteed" xml:space="preserve">
-    <value>Guaranteed within {0} packs</value>
+    <value>Garantito entro {0} pacchetti</value>
   </data>
   <data name="PackTracker_PityTimer_Synced" xml:space="preserve">
-    <value>Synced</value>
+    <value>Sincronizzato</value>
   </data>
   <data name="PackTracker_PityTimer_Syncing" xml:space="preserve">
-    <value>Syncing</value>
+    <value>Sincronizzazione</value>
   </data>
   <data name="PackTracker_PityTimer_SyncingExplanation" xml:space="preserve">
-    <value>Syncing: HDT doesn't know how many of these packs you opened before it started recording them, so the count may be too low. It becomes exact the next time you open a card of that kind.</value>
+    <value>Sincronizzazione: HDT non sa quanti di questi pacchetti hai aperto prima di iniziare a registrarli, quindi il conteggio potrebbe essere troppo basso. Diventerà esatto la prossima volta che aprirai una carta di quel tipo.</value>
   </data>
   <data name="PackTracker_NoPityTimers" xml:space="preserve">
-    <value>These packs have no Epic or Legendary Guaranteed Drops.</value>
+    <value>Questi pacchetti non hanno Drop garantiti di carte Epiche o Leggendarie.</value>
   </data>
   <data name="PackTracker_NoAccount" xml:space="preserve">
-    <value>Start Hearthstone so HDT knows which account's Guaranteed Drops to show.</value>
+    <value>Avvia Hearthstone così HDT sa di quale account mostrare i Drop garantiti.</value>
   </data>
   <data name="Options_Tracker_PackTracker_Label_Recording" xml:space="preserve">
-    <value>Recording</value>
+    <value>Registrazione</value>
   </data>
   <data name="Options_Tracker_PackTracker_CheckBox_Tracking" xml:space="preserve">
-    <value>Record the packs I open</value>
+    <value>Registra i pacchetti che apro</value>
   </data>
   <data name="Options_Tracker_PackTracker_Tracking_Description" xml:space="preserve">
-    <value>When on, every pack you open in Hearthstone while HDT is running is saved to your pack history on this computer.</value>
+    <value>Se attivo, ogni pacchetto che apri in Hearthstone mentre HDT è in esecuzione viene salvato nella tua cronologia dei pacchetti su questo computer.</value>
   </data>
   <data name="PackTracker_Overlay_NextPack" xml:space="preserve">
-    <value>Next pack: {0}%</value>
+    <value>Prossimo pacchetto: {0}%</value>
   </data>
   <data name="PackTracker_Overlay_NextPackGuaranteed" xml:space="preserve">
-    <value>Next pack: guaranteed</value>
+    <value>Prossimo pacchetto: garantito</value>
   </data>
   <data name="PackTracker_Overlay_PacksThisVisit" xml:space="preserve">
-    <value>Packs this visit: {0}</value>
+    <value>Pacchetti in questa visita: {0}</value>
   </data>
   <data name="Options_Tracker_PackTracker_CheckBox_Overlay" xml:space="preserve">
-    <value>Show Guaranteed Drops on the Open Packs screen</value>
+    <value>Mostra i Drop garantiti nella schermata Apri pacchetti</value>
   </data>
   <data name="Options_Tracker_PackTracker_Label_OverlaySide" xml:space="preserve">
-    <value>Side of the Hearthstone window</value>
+    <value>Lato della finestra di Hearthstone</value>
   </data>
   <data name="Enum_PackTrackerOverlaySide_Right" xml:space="preserve">
-    <value>Right</value>
+    <value>Destra</value>
   </data>
   <data name="Enum_PackTrackerOverlaySide_Left" xml:space="preserve">
-    <value>Left</value>
+    <value>Sinistra</value>
   </data>
   <data name="PackTracker_PityTimer_Overdue" xml:space="preserve">
-    <value>Overdue</value>
+    <value>In ritardo</value>
   </data>
   <data name="PackTracker_PityTimer_Uncertain" xml:space="preserve">
-    <value>Uncertain</value>
+    <value>Incerto</value>
   </data>
   <data name="PackTracker_PityTimer_OverdueExplanation" xml:space="preserve">
-    <value>Overdue: the pack where this card was guaranteed has passed without it. That's normal: a higher-value card can take the spot and push it into one of the next packs.</value>
+    <value>In ritardo: il pacchetto in cui questa carta era garantita è passato senza di essa. È normale: una carta di valore più alto può prendere il posto e spingerla in uno dei pacchetti successivi.</value>
   </data>
   <data name="PackTracker_PityTimer_UncertainExplanation" xml:space="preserve">
-    <value>Uncertain: this count is further past its guarantee than Blizzard's rules allow, so some of these packs were most likely opened without HDT recording them. The count is probably wrong. It becomes exact again the next time you open a card of that kind.</value>
+    <value>Incerto: questo conteggio è oltre la sua garanzia più di quanto le regole di Blizzard consentano, quindi alcuni di questi pacchetti sono stati molto probabilmente aperti senza che HDT li registrasse. Il conteggio è probabilmente errato. Tornerà esatto la prossima volta che aprirai una carta di quel tipo.</value>
   </data>
   <data name="PackTracker_PityTimer_FirstTenPacks" xml:space="preserve">
-    <value>A Legendary is guaranteed within your first 10 of these packs, so its guarantee is 10 until you open one.</value>
+    <value>Una Leggendaria è garantita entro i tuoi primi 10 di questi pacchetti, quindi la sua garanzia è 10 finché non ne apri una.</value>
   </data>
   <data name="PackTracker_PityTimer_StreakStats" xml:space="preserve">
-    <value>Average {0} · longest {1} · {2} streaks</value>
+    <value>Media {0} · più lunga {1} · {2} serie</value>
   </data>
   <data name="PackTracker_PityTimer_NoStreaks" xml:space="preserve">
-    <value>No completed streaks yet</value>
+    <value>Nessuna serie completata ancora</value>
   </data>
   <data name="PackTracker_PityTimer_StreaksChartTooltip" xml:space="preserve">
-    <value>Each bar is one of your past streaks: the packs you opened before the card dropped. Red line: the longest streak the guarantee allows. Dashed line: your average.</value>
+    <value>Ogni barra è una delle tue serie passate: i pacchetti che hai aperto prima che la carta uscisse. Linea rossa: la serie più lunga che la garanzia consente. Linea tratteggiata: la tua media.</value>
   </data>
   <data name="PackTracker_Extended_Header" xml:space="preserve">
-    <value>Golden and signature Guaranteed Drops</value>
+    <value>Drop garantiti dorati e pregiati</value>
   </data>
   <data name="PackTracker_Extended_Column_DropType" xml:space="preserve">
-    <value>Drop type</value>
+    <value>Tipo di drop</value>
   </data>
   <data name="PackTracker_Extended_Column_NextPack" xml:space="preserve">
-    <value>Next pack</value>
+    <value>Prossimo pacchetto</value>
   </data>
   <data name="PackTracker_Extended_Column_Longest" xml:space="preserve">
-    <value>Longest</value>
+    <value>Più lunga</value>
   </data>
   <data name="PackTracker_Extended_Column_Status" xml:space="preserve">
-    <value>Status</value>
+    <value>Stato</value>
   </data>
   <data name="PackTracker_Extended_Guaranteed" xml:space="preserve">
-    <value>Guaranteed</value>
+    <value>Garantito</value>
   </data>
   <data name="PackTracker_Extended_NextPackChance" xml:space="preserve">
     <value>{0}%</value>
   </data>
   <data name="PackTracker_HowItWorks_Header" xml:space="preserve">
-    <value>How Guaranteed Drops work</value>
+    <value>Come funzionano i Drop garantiti</value>
   </data>
   <data name="PackTracker_HowItWorks_Guarantee" xml:space="preserve">
-    <value>Blizzard guarantees each kind of card within a fixed number of packs of the same kind, called the guarantee. Every pack you open without the card shrinks that window, so your chance in each remaining pack goes up: chance in the next pack = 100 ÷ (guarantee − packs since the last one). At 100% or more, the card is guaranteed in your next pack.</value>
+    <value>Blizzard garantisce ogni tipo di carta entro un numero fisso di pacchetti dello stesso tipo, chiamato garanzia. Ogni pacchetto che apri senza la carta riduce quella finestra, quindi la tua probabilità in ogni pacchetto rimanente aumenta: probabilità nel prossimo pacchetto = 100 ÷ (garanzia − pacchetti dall'ultimo). Al 100% o più, la carta è garantita nel tuo prossimo pacchetto.</value>
   </data>
   <data name="PackTracker_HowItWorks_DropTypes" xml:space="preserve">
-    <value>Each kind of card has its own Guaranteed Drop: Epic, Legendary, each golden rarity and Signature Legendary. A Golden Epic doesn't reset your Epic count. Guaranteed Drops are kept per kind of pack and per account.</value>
+    <value>Ogni tipo di carta ha il proprio Drop garantito: Epica, Leggendaria, ogni rarità dorata e Leggendaria Pregiata. Un'Epica Dorata non azzera il tuo conteggio Epica. I Drop garantiti sono tenuti per tipo di pacchetto e per account.</value>
   </data>
   <data name="PackTracker_HowItWorks_Collisions" xml:space="preserve">
-    <value>Blizzard's formula ignores collisions: a higher-value card can drop in the same pack and push the card into the next one, because a pack only holds 5 cards. So a count can go a pack or two past its guarantee. HDT shows that as overdue. Further past the guarantee, HDT shows the count as uncertain, because packs were most likely opened without HDT.</value>
+    <value>La formula di Blizzard ignora le collisioni: una carta di valore più alto può uscire nello stesso pacchetto e spingere la carta nel successivo, perché un pacchetto contiene solo 5 carte. Quindi un conteggio può andare uno o due pacchetti oltre la sua garanzia. HDT lo mostra come in ritardo. Oltre la garanzia, HDT mostra il conteggio come incerto, perché i pacchetti sono stati molto probabilmente aperti senza HDT.</value>
   </data>
   <data name="PackTracker_HowItWorks_FirstTenPacks" xml:space="preserve">
-    <value>In a new expansion, one Legendary is guaranteed within your first 10 packs. Until you open one, the Legendary guarantee for those packs is 10 instead of 40. Class, year and catch-up packs don't have this rule.</value>
+    <value>In una nuova espansione, una Leggendaria è garantita entro i tuoi primi 10 pacchetti. Finché non ne apri una, la garanzia Leggendaria per quei pacchetti è 10 invece di 40. I pacchetti di classe, dell'anno e di recupero non hanno questa regola.</value>
   </data>
   <data name="PackTracker_Overlay_NextPackOverdue" xml:space="preserve">
-    <value>Next pack: overdue</value>
+    <value>Prossimo pacchetto: in ritardo</value>
   </data>
   <data name="Options_Tracker_PackTracker_CheckBox_ExtendedOverlay" xml:space="preserve">
-    <value>Also show golden and signature Guaranteed Drops</value>
+    <value>Mostra anche i Drop garantiti dorati e pregiati</value>
   </data>
   <data name="PackTracker_PityReset_CountFromNow" xml:space="preserve">
-    <value>Count from now</value>
+    <value>Conta da ora</value>
   </data>
   <data name="PackTracker_PityReset_CountFromNow_Tooltip" xml:space="preserve">
-    <value>Start counting the Guaranteed Drops for these packs fresh from your next one, for example after opening packs on mobile or while HDT was closed. Your history isn't changed, and you can undo this.</value>
+    <value>Inizia a contare i Drop garantiti di questi pacchetti da capo a partire dal prossimo, per esempio dopo aver aperto pacchetti su mobile o mentre HDT era chiuso. La tua cronologia non viene modificata e puoi annullare l'operazione.</value>
   </data>
   <data name="PackTracker_PityReset_Active" xml:space="preserve">
-    <value>Counting from {0}. Packs opened before then don't count toward these Guaranteed Drops.</value>
+    <value>Conteggio da {0}. I pacchetti aperti prima di allora non contano per questi Drop garantiti.</value>
   </data>
   <data name="PackTracker_Undo" xml:space="preserve">
-    <value>Undo</value>
+    <value>Annulla</value>
   </data>
   <data name="PackTracker_Tab_History" xml:space="preserve">
-    <value>History</value>
+    <value>Cronologia</value>
   </data>
   <data name="PackTracker_History_NoPacks" xml:space="preserve">
-    <value>No packs recorded on this account yet.</value>
+    <value>Nessun pacchetto registrato su questo account ancora.</value>
   </data>
   <data name="PackTracker_History_OlderDay" xml:space="preserve">
-    <value>Previous day with packs</value>
+    <value>Giorno precedente con pacchetti</value>
   </data>
   <data name="PackTracker_History_NewerDay" xml:space="preserve">
-    <value>Next day with packs</value>
+    <value>Giorno successivo con pacchetti</value>
   </data>
   <data name="PackTracker_History_DeleteConfirm_Title" xml:space="preserve">
-    <value>Delete this pack?</value>
+    <value>Eliminare questo pacchetto?</value>
   </data>
   <data name="PackTracker_History_DeleteConfirm_Message" xml:space="preserve">
-    <value>The pack is removed from your history and your Guaranteed Drops are recalculated without it. This can't be undone.</value>
+    <value>Il pacchetto viene rimosso dalla tua cronologia e i tuoi Drop garantiti vengono ricalcolati senza di esso. Questa operazione non può essere annullata.</value>
   </data>
   <data name="PackTracker_History_UnknownCard" xml:space="preserve">
-    <value>Unknown {0}</value>
+    <value>{0} sconosciuta</value>
   </data>
   <data name="PackTracker_History_UnknownCardOfUnknownRarity" xml:space="preserve">
-    <value>Unknown card</value>
+    <value>Carta sconosciuta</value>
   </data>
   <data name="PackTracker_History_BatchOpen" xml:space="preserve">
-    <value>{0} packs opened at once</value>
+    <value>{0} pacchetti aperti contemporaneamente</value>
   </data>
   <data name="PackTracker_History_CardCount" xml:space="preserve">
     <value>×{0}</value>
   </data>
   <data name="PackTracker_History_DeleteBatchConfirm_Title" xml:space="preserve">
-    <value>Delete these {0} packs?</value>
+    <value>Eliminare questi {0} pacchetti?</value>
   </data>
   <data name="PackTracker_History_DeleteBatchConfirm_Message" xml:space="preserve">
-    <value>These packs were opened at once, so they are removed from your history together, and your Guaranteed Drops are recalculated without them. This can't be undone.</value>
+    <value>Questi pacchetti sono stati aperti contemporaneamente, quindi vengono rimossi insieme dalla tua cronologia e i tuoi Drop garantiti vengono ricalcolati senza di essi. Questa operazione non può essere annullata.</value>
   </data>
   <data name="PackTracker_Source_Captured" xml:space="preserve">
-    <value>Captured</value>
+    <value>Acquisito</value>
   </data>
   <data name="PackTracker_Source_Imported" xml:space="preserve">
-    <value>Imported</value>
+    <value>Importato</value>
   </data>
   <data name="PackTracker_Source_Manual" xml:space="preserve">
     <value>Manuale</value>
   </data>
   <data name="PackTracker_Source_Bulk" xml:space="preserve">
-    <value>Bulk</value>
+    <value>Crescita</value>
   </data>
   <data name="PackTracker_Rarity_COMMON" xml:space="preserve">
     <value>Comune</value>
@@ -5835,330 +5835,330 @@
     <value>Diamante</value>
   </data>
   <data name="PackTracker_Premium_Signature" xml:space="preserve">
-    <value>Signature</value>
+    <value>Firma</value>
   </data>
   <data name="PackTracker_Tab_AddPacks" xml:space="preserve">
-    <value>Add Packs</value>
+    <value>Aggiungi pacchetti</value>
   </data>
   <data name="PackTracker_Account" xml:space="preserve">
     <value>{0} · account {1}</value>
   </data>
   <data name="PackTracker_Account_Current" xml:space="preserve">
-    <value>{0} (current account)</value>
+    <value>{0} (account attuale)</value>
   </data>
   <data name="PackTracker_Import_Title" xml:space="preserve">
-    <value>Import PackTracker plugin history</value>
+    <value>Importa cronologia del plugin PackTracker</value>
   </data>
   <data name="PackTracker_Import_Description" xml:space="preserve">
-    <value>Adds the packs from a PackTracker plugin history file (History.xml), for example one copied from another PC. Packs already in your history are skipped, and the file isn't changed.</value>
+    <value>Aggiunge i pacchetti da un file di cronologia del plugin PackTracker (History.xml), per esempio uno copiato da un altro PC. I pacchetti già presenti nella tua cronologia vengono saltati e il file non viene modificato.</value>
   </data>
   <data name="PackTracker_Import_File" xml:space="preserve">
     <value>File</value>
   </data>
   <data name="PackTracker_Import_Browse" xml:space="preserve">
-    <value>Browse…</value>
+    <value>Sfoglia…</value>
   </data>
   <data name="PackTracker_Import_FileFilter" xml:space="preserve">
-    <value>PackTracker history (*.xml)|*.xml|All files (*.*)|*.*</value>
+    <value>Cronologia PackTracker (*.xml)|*.xml|Tutti i file (*.*)|*.*</value>
   </data>
   <data name="PackTracker_Import_ImportsTo" xml:space="preserve">
-    <value>Imports to {0}, the current account.</value>
+    <value>Importa in {0}, l'account attuale.</value>
   </data>
   <data name="PackTracker_Import_NoAccount" xml:space="preserve">
-    <value>Start Hearthstone so HDT knows which account to import to.</value>
+    <value>Avvia Hearthstone così HDT sa in quale account importare.</value>
   </data>
   <data name="PackTracker_Import_Imported" xml:space="preserve">
-    <value>{0} packs imported</value>
+    <value>{0} pacchetti importati</value>
   </data>
   <data name="PackTracker_Import_Duplicates" xml:space="preserve">
-    <value>{0} already in your history</value>
+    <value>{0} già nella tua cronologia</value>
   </data>
   <data name="PackTracker_Import_Malformed" xml:space="preserve">
-    <value>{0} unreadable entries skipped</value>
+    <value>{0} voci illeggibili saltate</value>
   </data>
   <data name="PackTracker_Import_FileUnreadable" xml:space="preserve">
-    <value>The file couldn't be read. Nothing was imported.</value>
+    <value>Impossibile leggere il file. Niente è stato importato.</value>
   </data>
   <data name="PackTracker_Import_Undone" xml:space="preserve">
-    <value>Import undone.</value>
+    <value>Importazione annullata.</value>
   </data>
   <data name="PackTracker_ImportNotice_Message" xml:space="preserve">
-    <value>{0} packs were imported from the PackTracker plugin to {1}.</value>
+    <value>{0} pacchetti sono stati importati dal plugin PackTracker in {1}.</value>
   </data>
   <data name="PackTracker_ImportNotice_OneAccount" xml:space="preserve">
-    <value>The whole import went to this one account. If the plugin tracked packs from several accounts, some Guaranteed Drops may look uncertain, and you can delete single packs in History.</value>
+    <value>L'intera importazione è andata in questo unico account. Se il plugin ha tracciato pacchetti di più account, alcuni Drop garantiti potrebbero apparire incerti e puoi eliminare singoli pacchetti in Cronologia.</value>
   </data>
   <data name="PackTracker_ImportNotice_Malformed" xml:space="preserve">
-    <value>{0} unreadable entries in the plugin's file were skipped.</value>
+    <value>{0} voci illeggibili nel file del plugin sono state saltate.</value>
   </data>
   <data name="PackTracker_ImportNotice_WaitingForNextAccount" xml:space="preserve">
-    <value>The import will move to the next account you log in to in Hearthstone.</value>
+    <value>L'importazione passerà al prossimo account con cui accedi in Hearthstone.</value>
   </data>
   <data name="PackTracker_ImportNotice_Undone" xml:space="preserve">
-    <value>The import was undone. The plugin's file is unchanged, and you can import it again from Add Packs.</value>
+    <value>L'importazione è stata annullata. Il file del plugin è invariato e puoi importarlo di nuovo da Aggiungi pacchetti.</value>
   </data>
   <data name="PackTracker_ImportNotice_ChangeAccount" xml:space="preserve">
-    <value>Change account</value>
+    <value>Cambia account</value>
   </data>
   <data name="PackTracker_ImportNotice_MoveTo" xml:space="preserve">
-    <value>Move the whole import to</value>
+    <value>Sposta l'intera importazione in</value>
   </data>
   <data name="PackTracker_ImportNotice_NextAccount" xml:space="preserve">
-    <value>The next account I log in to</value>
+    <value>Il prossimo account con cui accedo</value>
   </data>
   <data name="PackTracker_ImportNotice_Undo" xml:space="preserve">
-    <value>Undo import</value>
+    <value>Annulla importazione</value>
   </data>
   <data name="PackTracker_Coverage" xml:space="preserve">
-    <value>{0} recorded · {1} opened · {2} unopened</value>
+    <value>{0} registrati · {1} aperti · {2} non aperti</value>
   </data>
   <data name="PackTracker_Coverage_Tooltip" xml:space="preserve">
-    <value>Recorded: packs of this kind in your history. Opened: packs of this kind Hearthstone says this account has opened. Unopened: packs of this kind still waiting to be opened.</value>
+    <value>Registrati: pacchetti di questo tipo nella tua cronologia. Aperti: pacchetti di questo tipo che Hearthstone dice che questo account ha aperto. Non aperti: pacchetti di questo tipo ancora in attesa di essere aperti.</value>
   </data>
   <data name="PackTracker_Coverage_GapExplanation" xml:space="preserve">
-    <value>Uncertain: {0} of these packs were opened without HDT recording them, for example packs opened several at once, on mobile, or while HDT was closed. These Guaranteed Drops can't be vouched for. Choose "Count from now" to start them fresh, or "Ignore" at the top of the window to keep them as they are.</value>
+    <value>Incerto: {0} di questi pacchetti sono stati aperti senza che HDT li registrasse, per esempio pacchetti aperti più d'uno alla volta, su mobile o mentre HDT era chiuso. Questi Drop garantiti non possono essere garantiti. Scegli "Conta da ora" per ricominciarli da capo, o "Ignora" in cima alla finestra per mantenerli così come sono.</value>
   </data>
   <data name="PackTracker_CoverageGap_Message" xml:space="preserve">
-    <value>{0} packs of {1} were opened without HDT recording them.</value>
+    <value>{0} pacchetti di {1} sono stati aperti senza che HDT li registrasse.</value>
   </data>
   <data name="PackTracker_CoverageGap_Detail" xml:space="preserve">
-    <value>HDT can't record packs opened several at once, catch-up packs, or packs opened on mobile or while HDT was closed. Until you choose, the Guaranteed Drops of these packs are uncertain.</value>
+    <value>HDT non può registrare i pacchetti aperti più d'uno alla volta, i pacchetti di recupero o i pacchetti aperti su mobile o mentre HDT era chiuso. Finché non scegli, i Drop garantiti di questi pacchetti sono incerti.</value>
   </data>
   <data name="PackTracker_CoverageGap_Ignore" xml:space="preserve">
-    <value>Ignore</value>
+    <value>Ignora</value>
   </data>
   <data name="PackTracker_CoverageGap_Ignore_Tooltip" xml:space="preserve">
-    <value>Keep the Guaranteed Drops as they are. You'll be asked again only if more packs go unrecorded.</value>
+    <value>Mantieni i Drop garantiti così come sono. Ti verrà chiesto di nuovo solo se altri pacchetti non vengono registrati.</value>
   </data>
   <data name="PackTracker_Manual_Title" xml:space="preserve">
-    <value>Add a pack</value>
+    <value>Aggiungi un pacchetto</value>
   </data>
   <data name="PackTracker_Manual_Description" xml:space="preserve">
-    <value>Enter a pack opened where HDT couldn't see it, for example on mobile. Each card's rarity and premium is enough; naming the card is optional.</value>
+    <value>Inserisci un pacchetto aperto dove HDT non poteva vederlo, per esempio su mobile. La rarità e il tipo premium di ogni carta sono sufficienti; nominare la carta è facoltativo.</value>
   </data>
   <data name="PackTracker_Manual_Booster" xml:space="preserve">
-    <value>Pack</value>
+    <value>Pacchetto</value>
   </data>
   <data name="PackTracker_Manual_Opened" xml:space="preserve">
-    <value>Opened</value>
+    <value>Aperto</value>
   </data>
   <data name="PackTracker_Manual_Account" xml:space="preserve">
     <value>Account</value>
   </data>
   <data name="PackTracker_Rarity" xml:space="preserve">
-    <value>Rarity</value>
+    <value>Rarità</value>
   </data>
   <data name="PackTracker_Manual_Premium" xml:space="preserve">
     <value>Premium</value>
   </data>
   <data name="PackTracker_Manual_Card" xml:space="preserve">
-    <value>Card (optional)</value>
+    <value>Carta (facoltativa)</value>
   </data>
   <data name="PackTracker_Manual_Save" xml:space="preserve">
-    <value>Save pack</value>
+    <value>Salva pacchetto</value>
   </data>
   <data name="PackTracker_Manual_SaveChanges" xml:space="preserve">
-    <value>Save changes</value>
+    <value>Salva modifiche</value>
   </data>
   <data name="PackTracker_Manual_Save_Tooltip" xml:space="preserve">
-    <value>Ctrl+Enter</value>
+    <value>Ctrl+Invio</value>
   </data>
   <data name="PackTracker_Manual_Saved" xml:space="preserve">
-    <value>Saved {0} at {1}. Ready for the next pack.</value>
+    <value>{0} salvato alle {1}. Pronto per il prossimo pacchetto.</value>
   </data>
   <data name="PackTracker_Manual_SavedChanges" xml:space="preserve">
-    <value>Changes saved.</value>
+    <value>Modifiche salvate.</value>
   </data>
   <data name="PackTracker_Manual_EditedPackGone" xml:space="preserve">
-    <value>The pack was deleted meanwhile, so the changes weren't saved.</value>
+    <value>Il pacchetto è stato eliminato nel frattempo, quindi le modifiche non sono state salvate.</value>
   </data>
   <data name="PackTracker_Manual_Editing" xml:space="preserve">
-    <value>Editing the {0} pack opened {1}.</value>
+    <value>Modifica del pacchetto {0} aperto {1}.</value>
   </data>
   <data name="PackTracker_Manual_NoAccount" xml:space="preserve">
-    <value>HDT doesn't know your account yet. Start Hearthstone once, then add the pack.</value>
+    <value>HDT non conosce ancora il tuo account. Avvia Hearthstone una volta, poi aggiungi il pacchetto.</value>
   </data>
   <data name="PackTracker_Manual_InvalidTime" xml:space="preserve">
-    <value>Enter the time as hours:minutes:seconds, for example 14:32:05.</value>
+    <value>Inserisci l'ora come ore:minuti:secondi, per esempio 14:32:05.</value>
   </data>
   <data name="PackTracker_Manual_Warning_NoRareOrBetter" xml:space="preserve">
-    <value>No Rare or better card: every pack holds at least one.</value>
+    <value>Nessuna carta Rara o migliore: ogni pacchetto ne contiene almeno una.</value>
   </data>
   <data name="PackTracker_Manual_Warning_PremiumDoesNotFitBooster" xml:space="preserve">
-    <value>A card's premium can't come from this kind of pack.</value>
+    <value>Il tipo premium di una carta non può provenire da questo tipo di pacchetto.</value>
   </data>
   <data name="PackTracker_Manual_Warning_TimerPastLimit" xml:space="preserve">
-    <value>{0}: this pack makes {1} packs in a row without one, but one is guaranteed within {2}.</value>
+    <value>{0}: questo pacchetto fa {1} pacchetti di fila senza di essa, ma una è garantita entro {2}.</value>
   </data>
   <data name="PackTracker_AddPacks_OnePack" xml:space="preserve">
-    <value>One pack</value>
+    <value>Un pacchetto</value>
   </data>
   <data name="PackTracker_AddPacks_SeveralPacks" xml:space="preserve">
-    <value>Several packs</value>
+    <value>Più pacchetti</value>
   </data>
   <data name="PackTracker_Bulk_Title" xml:space="preserve">
-    <value>Add several packs</value>
+    <value>Aggiungi più pacchetti</value>
   </data>
   <data name="PackTracker_Bulk_Description" xml:space="preserve">
-    <value>Enter packs opened where HDT couldn't see them, for example on mobile, when you only remember which packs held an Epic or a Legendary. One row per pack, in the order you opened them: tick the packs that held each one.</value>
+    <value>Inserisci i pacchetti aperti dove HDT non poteva vederli, per esempio su mobile, quando ricordi solo quali pacchetti contenevano un'Epica o una Leggendaria. Una riga per pacchetto, nell'ordine in cui li hai aperti: spunta i pacchetti che ne contenevano uno.</value>
   </data>
   <data name="PackTracker_Bulk_InvalidPackCount" xml:space="preserve">
-    <value>Enter a number of packs from 1 to 500.</value>
+    <value>Inserisci un numero di pacchetti da 1 a 500.</value>
   </data>
   <data name="PackTracker_Bulk_Until" xml:space="preserve">
-    <value>until</value>
+    <value>fino a</value>
   </data>
   <data name="PackTracker_Bulk_Until_Tooltip" xml:space="preserve">
-    <value>Spread the packs evenly from the first time to this one. Without it, the packs are a second apart.</value>
+    <value>Distribuisci i pacchetti uniformemente dalla prima ora a questa. Senza, i pacchetti sono distanti un secondo l'uno dall'altro.</value>
   </data>
   <data name="PackTracker_Bulk_RangeBackwards" xml:space="preserve">
-    <value>The end comes before the start.</value>
+    <value>La fine viene prima dell'inizio.</value>
   </data>
   <data name="PackTracker_Bulk_Mandatory_Tooltip" xml:space="preserve">
-    <value>Tick the packs that held one. The packs left unticked didn't.</value>
+    <value>Spunta i pacchetti che ne contenevano uno. I pacchetti lasciati non spuntati non ne contenevano.</value>
   </data>
   <data name="PackTracker_Bulk_Known_Tooltip" xml:space="preserve">
-    <value>Tick if you remember which of these packs held one, then tick those packs. Left unticked, these packs don't count toward this Guaranteed Drop, which shows as syncing until its next drop.</value>
+    <value>Spunta se ricordi quali di questi pacchetti ne contenevano uno, poi spunta quei pacchetti. Lasciati non spuntati, questi pacchetti non contano per questo Drop garantito, che appare come in sincronizzazione fino al suo prossimo drop.</value>
   </data>
   <data name="PackTracker_Bulk_Save" xml:space="preserve">
-    <value>Save {0} packs</value>
+    <value>Salva {0} pacchetti</value>
   </data>
   <data name="PackTracker_Bulk_Saved" xml:space="preserve">
-    <value>Saved {0} packs of {1}. Ready for more.</value>
+    <value>Salvati {0} pacchetti di {1}. Pronto per altri.</value>
   </data>
   <data name="PackTracker_History_Drops_Held" xml:space="preserve">
-    <value>Held: {0}</value>
+    <value>Conteneva: {0}</value>
   </data>
   <data name="PackTracker_History_Drops_NotHeld" xml:space="preserve">
-    <value>Didn't hold: {0}</value>
+    <value>Non conteneva: {0}</value>
   </data>
   <data name="PackTracker_CoverageGap_AddMissing" xml:space="preserve">
-    <value>Add the missing packs</value>
+    <value>Aggiungi i pacchetti mancanti</value>
   </data>
   <data name="PackTracker_CoverageGap_AddMissing_Tooltip" xml:space="preserve">
-    <value>Enter these packs in bulk, ticking which of them held an Epic or a Legendary.</value>
+    <value>Inserisci questi pacchetti in blocco, spuntando quali di essi contenevano un'Epica o una Leggendaria.</value>
   </data>
   <data name="PackTracker_Premium_Normal" xml:space="preserve">
-    <value>Normal</value>
+    <value>Normale</value>
   </data>
   <data name="PackTracker_Tab_Statistics" xml:space="preserve">
-    <value>Statistics</value>
+    <value>Statistiche</value>
   </data>
   <data name="PackTracker_Statistics_AllBoosters" xml:space="preserve">
-    <value>All packs</value>
+    <value>Tutti i pacchetti</value>
   </data>
   <data name="PackTracker_Statistics_Packs" xml:space="preserve">
-    <value>{0} packs</value>
+    <value>{0} pacchetti</value>
   </data>
   <data name="PackTracker_Statistics_NoPacks" xml:space="preserve">
-    <value>No packs recorded for this selection yet.</value>
+    <value>Nessun pacchetto registrato per questa selezione ancora.</value>
   </data>
   <data name="PackTracker_Statistics_CardShare" xml:space="preserve">
-    <value>% of cards</value>
+    <value>% di carte</value>
   </data>
   <data name="PackTracker_Statistics_PackShare" xml:space="preserve">
-    <value>% of packs</value>
+    <value>% di pacchetti</value>
   </data>
   <data name="PackTracker_Statistics_PackShare_Tooltip" xml:space="preserve">
-    <value>Packs holding at least one such card.</value>
+    <value>Pacchetti contenenti almeno una carta di questo tipo.</value>
   </data>
   <data name="PackTracker_Statistics_Timer" xml:space="preserve">
-    <value>Guaranteed Drop</value>
+    <value>Drop garantito</value>
   </data>
   <data name="PackTracker_Average" xml:space="preserve">
-    <value>Average</value>
+    <value>Media</value>
   </data>
   <data name="PackTracker_Statistics_Average_Tooltip" xml:space="preserve">
-    <value>Your personal average: packs per drop over your completed streaks.</value>
+    <value>La tua media personale: pacchetti per drop sulle tue serie completate.</value>
   </data>
   <data name="PackTracker_Statistics_LongestDrought" xml:space="preserve">
-    <value>Longest drought</value>
+    <value>Carenza più lunga</value>
   </data>
   <data name="PackTracker_Statistics_LongestDrought_Tooltip" xml:space="preserve">
-    <value>The most packs in a row without this drop, including the run still going.</value>
+    <value>Il maggior numero di pacchetti di fila senza questo drop, inclusa la serie ancora in corso.</value>
   </data>
   <data name="PackTracker_Statistics_Pulled" xml:space="preserve">
-    <value>Pulled</value>
+    <value>Ottenuto</value>
   </data>
   <data name="PackTracker_Statistics_Pulled_Tooltip" xml:space="preserve">
-    <value>Packs that reset this Guaranteed Drop: those holding this drop, and with the golden-reset setting on, a golden one of the rarity.</value>
+    <value>Pacchetti che azzerano questo Drop garantito: quelli contenenti questo drop e, con l'impostazione di azzeramento dorato attiva, uno dorato della rarità.</value>
   </data>
   <data name="PackTracker_Tab_Log" xml:space="preserve">
-    <value>Log</value>
+    <value>Registro</value>
   </data>
   <data name="PackTracker_Log_Count" xml:space="preserve">
-    <value>{0} {1}</value>
+    <value>{1} {0}</value>
   </data>
   <data name="PackTracker_PremiumRarity" xml:space="preserve">
-    <value>{0} {1}</value>
+    <value>{1} {0}</value>
   </data>
   <data name="PackTracker_Log_UnknownRarity" xml:space="preserve">
     <value>Sconosciuto</value>
   </data>
   <data name="PackTracker_Log_NoPacks" xml:space="preserve">
-    <value>No packs recorded yet.</value>
+    <value>Nessun pacchetto registrato ancora.</value>
   </data>
   <data name="PackTracker_Log_ExportCsv" xml:space="preserve">
-    <value>Export CSV…</value>
+    <value>Esporta CSV…</value>
   </data>
   <data name="PackTracker_Log_ExportCsv_Tooltip" xml:space="preserve">
-    <value>Saves every account's packs as a CSV file, one row per pack.</value>
+    <value>Salva i pacchetti di ogni account come file CSV, una riga per pacchetto.</value>
   </data>
   <data name="PackTracker_Log_SelectAll" xml:space="preserve">
-    <value>Select all</value>
+    <value>Seleziona tutto</value>
   </data>
   <data name="PackTracker_Log_CopyHint" xml:space="preserve">
-    <value>Select lines and press Ctrl+C to copy them.</value>
+    <value>Seleziona le righe e premi Ctrl+C per copiarle.</value>
   </data>
   <data name="PackTracker_Log_Exported" xml:space="preserve">
-    <value>Exported {0} packs to {1}.</value>
+    <value>Esportati {0} pacchetti in {1}.</value>
   </data>
   <data name="PackTracker_Log_ExportFailed" xml:space="preserve">
-    <value>The CSV couldn't be saved: {0}</value>
+    <value>Impossibile salvare il CSV: {0}</value>
   </data>
   <data name="PackTracker_Log_CsvFilter" xml:space="preserve">
-    <value>CSV files (*.csv)|*.csv</value>
+    <value>File CSV (*.csv)|*.csv</value>
   </data>
   <data name="PackTracker_Log_CsvFileName" xml:space="preserve">
-    <value>Pack history</value>
+    <value>Cronologia pacchetti</value>
   </data>
   <data name="PackTracker_Tab_Sets" xml:space="preserve">
-    <value>Sets</value>
+    <value>Set</value>
   </data>
   <data name="PackTracker_Sets_Playable" xml:space="preserve">
-    <value>Playable</value>
+    <value>Giocabile</value>
   </data>
   <data name="PackTracker_Sets_Playable_Tooltip" xml:space="preserve">
-    <value>How much of the set you can play with: a copy in any premium counts, up to 2 per card and 1 per Legendary.</value>
+    <value>Quanta parte del set puoi giocare: una copia in qualsiasi tipo premium conta, fino a 2 per carta e 1 per Leggendaria.</value>
   </data>
   <data name="PackTracker_Sets_PlayableDust_Tooltip" xml:space="preserve">
-    <value>The dust to craft the playable copies you're missing.</value>
+    <value>La polvere per creare le copie giocabili che ti mancano.</value>
   </data>
   <data name="PackTracker_Sets_Golden_Tooltip" xml:space="preserve">
-    <value>How much of the set you own in golden: only golden copies count, up to 2 per card and 1 per Legendary.</value>
+    <value>Quanta parte del set possiedi in dorato: contano solo le copie dorate, fino a 2 per carta e 1 per Leggendaria.</value>
   </data>
   <data name="PackTracker_Sets_GoldenDust_Tooltip" xml:space="preserve">
-    <value>The dust to craft the golden copies you're missing.</value>
+    <value>La polvere per creare le copie dorate che ti mancano.</value>
   </data>
   <data name="PackTracker_Sets_DustToComplete" xml:space="preserve">
-    <value>Dust to complete</value>
+    <value>Polvere per completare</value>
   </data>
   <data name="PackTracker_Sets_Signature_Tooltip" xml:space="preserve">
-    <value>Legendaries you own as signature.</value>
+    <value>Leggendarie che possiedi come pregiate.</value>
   </data>
   <data name="PackTracker_Sets_Diamond_Tooltip" xml:space="preserve">
-    <value>Legendaries you own as diamond.</value>
+    <value>Leggendarie che possiedi come diamante.</value>
   </data>
   <data name="PackTracker_Sets_DuplicateDust" xml:space="preserve">
-    <value>Duplicate dust</value>
+    <value>Polvere duplicati</value>
   </data>
   <data name="PackTracker_Sets_DuplicateDust_Tooltip" xml:space="preserve">
-    <value>The dust from disenchanting the copies beyond 2 per card and 1 per Legendary, keeping your best copies (diamond, signature, golden, then normal). Spare signature and diamond copies aren't counted.</value>
+    <value>La polvere dal disincanto delle copie oltre 2 per carta e 1 per Leggendaria, mantenendo le tue copie migliori (diamante, pregiata, dorata, poi normale). Le copie pregiate e diamante in eccesso non vengono conteggiate.</value>
   </data>
   <data name="PackTracker_Sets_NoCollection" xml:space="preserve">
-    <value>HDT hasn't read your collection yet. Start Hearthstone and it appears here.</value>
+    <value>HDT non ha ancora letto la tua collezione. Avvia Hearthstone e apparirà qui.</value>
   </data>
   <data name="PackTracker_Sets_Wild_Tooltip" xml:space="preserve">
-    <value>Every set, as the Wild format holds them all.</value>
+    <value>Ogni set, poiché il formato Selvaggio li contiene tutti.</value>
   </data>
 </root>
