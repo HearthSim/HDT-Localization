@@ -258,11 +258,14 @@
   <data name="MainWindow_TitleBar_Options" xml:space="preserve">
     <value>设置</value>
   </data>
+  <data name="MainWindow_TitleBar_Discord" xml:space="preserve">
+    <value>discord</value>
+  </data>
   <data name="MainWindow_TitleBar_Help" xml:space="preserve">
     <value>帮助</value>
   </data>
-  <data name="MainWindow_TitleBar_Donate" xml:space="preserve">
-    <value>捐助</value>
+  <data name="MainWindow_TitleBar_Feedback" xml:space="preserve">
+    <value>意见反馈</value>
   </data>
   <data name="MainWindow_Flyout_Options_Header" xml:space="preserve">
     <value>设置</value>
@@ -3443,7 +3446,7 @@
     <value>需要HDT v{0}：&lt;0&gt;立即更新&lt;/0&gt;</value>
   </data>
   <data name="BobsBuddyStatusMessage_Disabled" xml:space="preserve">
-    <value>Bob's Buddy will be back soon!</value>
+    <value>鲍勃之友很快就会回来！</value>
   </data>
   <data name="BobsBuddyStatusMessage_NotEnoughData" xml:space="preserve">
     <value>无法获得精确结果</value>
@@ -3668,7 +3671,7 @@
     <value>模拟结果可能不够准确，我们正在努力改进。</value>
   </data>
   <data name="BobsBuddyWarningTooltip_Disabled" xml:space="preserve">
-    <value>We're currently working on updating Bob's Buddy and it will be available again soon!</value>
+    <value>我们正在更新鲍勃之友，它很快就会再次可用！</value>
   </data>
   <data name="Enum_GameMode_Mercenaries" xml:space="preserve">
     <value>佣兵战纪</value>
