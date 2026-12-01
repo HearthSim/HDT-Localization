@@ -3442,6 +3442,9 @@
   <data name="BobsBuddyStatusMessage_UpdateRequired_UpdateNowLink" xml:space="preserve">
     <value>HDT v{0}が必要です: &lt;0&gt;今すぐアップデート&lt;/0&gt;</value>
   </data>
+  <data name="BobsBuddyStatusMessage_Disabled" xml:space="preserve">
+    <value>Bob's Buddy will be back soon!</value>
+  </data>
   <data name="BobsBuddyStatusMessage_NotEnoughData" xml:space="preserve">
     <value>正確な結果を取得できませんでした</value>
   </data>
@@ -3663,6 +3666,9 @@
   </data>
   <data name="BobsBuddyWarningTooltip_DataQuality" xml:space="preserve">
     <value>結果は通常よりも正確ではないかもしれません。私たちは積極的に改善に取り組んでいます。</value>
+  </data>
+  <data name="BobsBuddyWarningTooltip_Disabled" xml:space="preserve">
+    <value>We're currently working on updating Bob's Buddy and it will be available again soon!</value>
   </data>
   <data name="Enum_GameMode_Mercenaries" xml:space="preserve">
     <value>マーセナリーズ</value>
