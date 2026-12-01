@@ -256,13 +256,16 @@
     <value>Empty...</value>
   </data>
   <data name="MainWindow_TitleBar_Options" xml:space="preserve">
-    <value>การตั้งค่า</value>
+    <value>ตั้งค่า</value>
+  </data>
+  <data name="MainWindow_TitleBar_Discord" xml:space="preserve">
+    <value>discord</value>
   </data>
   <data name="MainWindow_TitleBar_Help" xml:space="preserve">
-    <value>Help</value>
+    <value>วิธีใช้</value>
   </data>
-  <data name="MainWindow_TitleBar_Donate" xml:space="preserve">
-    <value>Donate</value>
+  <data name="MainWindow_TitleBar_Feedback" xml:space="preserve">
+    <value>แสดงความคิดเห็น</value>
   </data>
   <data name="MainWindow_Flyout_Options_Header" xml:space="preserve">
     <value>การตั้งค่า</value>
@@ -3442,6 +3445,9 @@
   <data name="BobsBuddyStatusMessage_UpdateRequired_UpdateNowLink" xml:space="preserve">
     <value>ต้องใช้ HDT v{0}: &lt;0&gt;อัปเดตตอนนี้&lt;/0&gt;</value>
   </data>
+  <data name="BobsBuddyStatusMessage_Disabled" xml:space="preserve">
+    <value>Bob's Buddy จะกลับมาเร็วๆ นี้!</value>
+  </data>
   <data name="BobsBuddyStatusMessage_NotEnoughData" xml:space="preserve">
     <value>ไม่สามารถคำนวณผลที่แม่นยำได้</value>
   </data>
@@ -3663,6 +3669,9 @@
   </data>
   <data name="BobsBuddyWarningTooltip_DataQuality" xml:space="preserve">
     <value>Results may be less accurate than usual. We are actively working on improvements.</value>
+  </data>
+  <data name="BobsBuddyWarningTooltip_Disabled" xml:space="preserve">
+    <value>ขณะนี้เรากำลังอัปเดต Bob's Buddy และจะกลับมาใช้งานได้อีกครั้งเร็วๆ นี้!</value>
   </data>
   <data name="Enum_GameMode_Mercenaries" xml:space="preserve">
     <value>Mercenaries</value>

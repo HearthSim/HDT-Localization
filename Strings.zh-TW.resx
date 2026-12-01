@@ -258,11 +258,14 @@
   <data name="MainWindow_TitleBar_Options" xml:space="preserve">
     <value>設定</value>
   </data>
+  <data name="MainWindow_TitleBar_Discord" xml:space="preserve">
+    <value>discord</value>
+  </data>
   <data name="MainWindow_TitleBar_Help" xml:space="preserve">
     <value>幫助</value>
   </data>
-  <data name="MainWindow_TitleBar_Donate" xml:space="preserve">
-    <value>贊助</value>
+  <data name="MainWindow_TitleBar_Feedback" xml:space="preserve">
+    <value>意見反饋</value>
   </data>
   <data name="MainWindow_Flyout_Options_Header" xml:space="preserve">
     <value>設定</value>
@@ -3442,6 +3445,9 @@
   <data name="BobsBuddyStatusMessage_UpdateRequired_UpdateNowLink" xml:space="preserve">
     <value>需要 HDT v{0}：&lt;0&gt;立即更新&lt;/0&gt;</value>
   </data>
+  <data name="BobsBuddyStatusMessage_Disabled" xml:space="preserve">
+    <value>Bob's Buddy 即將回歸！</value>
+  </data>
   <data name="BobsBuddyStatusMessage_NotEnoughData" xml:space="preserve">
     <value>無法取得準確結果</value>
   </data>
@@ -3663,6 +3669,9 @@
   </data>
   <data name="BobsBuddyWarningTooltip_DataQuality" xml:space="preserve">
     <value>結果可能比平常不準確。我們正積極改善中。</value>
+  </data>
+  <data name="BobsBuddyWarningTooltip_Disabled" xml:space="preserve">
+    <value>我們正在更新Bob's Buddy，很快就會再次推出！</value>
   </data>
   <data name="Enum_GameMode_Mercenaries" xml:space="preserve">
     <value>傭兵戰隊</value>
