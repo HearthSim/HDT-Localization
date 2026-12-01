@@ -258,11 +258,14 @@
   <data name="MainWindow_TitleBar_Options" xml:space="preserve">
     <value>設定</value>
   </data>
+  <data name="MainWindow_TitleBar_Discord" xml:space="preserve">
+    <value>discord</value>
+  </data>
   <data name="MainWindow_TitleBar_Help" xml:space="preserve">
     <value>ヘルプ</value>
   </data>
-  <data name="MainWindow_TitleBar_Donate" xml:space="preserve">
-    <value>寄付</value>
+  <data name="MainWindow_TitleBar_Feedback" xml:space="preserve">
+    <value>feedback</value>
   </data>
   <data name="MainWindow_Flyout_Options_Header" xml:space="preserve">
     <value>設定</value>
@@ -3443,7 +3446,7 @@
     <value>HDT v{0}が必要です: &lt;0&gt;今すぐアップデート&lt;/0&gt;</value>
   </data>
   <data name="BobsBuddyStatusMessage_Disabled" xml:space="preserve">
-    <value>Bob's Buddy will be back soon!</value>
+    <value>Bob's Buddyはまもなく復活します！</value>
   </data>
   <data name="BobsBuddyStatusMessage_NotEnoughData" xml:space="preserve">
     <value>正確な結果を取得できませんでした</value>
@@ -3668,7 +3671,7 @@
     <value>結果は通常よりも正確ではないかもしれません。私たちは積極的に改善に取り組んでいます。</value>
   </data>
   <data name="BobsBuddyWarningTooltip_Disabled" xml:space="preserve">
-    <value>We're currently working on updating Bob's Buddy and it will be available again soon!</value>
+    <value>現在Bob's Buddyの更新作業を行っています。まもなく再び利用可能になります！</value>
   </data>
   <data name="Enum_GameMode_Mercenaries" xml:space="preserve">
     <value>マーセナリーズ</value>
