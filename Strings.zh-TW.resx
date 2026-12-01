@@ -4004,10 +4004,10 @@
     <value>Sign in to HSReplay.net to access Pick Rates, Average Placements, and more!</value>
   </data>
   <data name="BattlegroundsPreLobby_AnonymousTooltip_Subscribe" xml:space="preserve">
-    <value>Subscribe to HSReplay.net to unlock unlimited usage.</value>
+    <value>訂閱 HSReplay.net 以解鎖無限使用。</value>
   </data>
   <data name="BattlegroundsPreLobby_InteractivePanel_Header" xml:space="preserve">
-    <value>Data-driven Tier7 Features</value>
+    <value>數據驅動的 Tier7 功能</value>
   </data>
   <data name="BattlegroundsPreLobby_InteractivePanel_Loading" xml:space="preserve">
     <value>讀取中…</value>
@@ -4025,34 +4025,34 @@
     <value>Uses remaining:</value>
   </data>
   <data name="BattlegroundsPreLobby_MatchesRemaining" xml:space="preserve">
-    <value>Matches remaining:</value>
+    <value>剩餘對戰次數：</value>
   </data>
   <data name="BattlegroundsPreLobby_TrialsResetsIn" xml:space="preserve">
     <value>Resets In</value>
   </data>
   <data name="BattlegroundsPreLobby_ResetsIn" xml:space="preserve">
-    <value>Resets in {0}</value>
+    <value>重設倒數：{0}</value>
   </data>
   <data name="BattlegroundsPreLobby_ResetsIn_Days" xml:space="preserve">
-    <value>{0} days</value>
+    <value>{0}天</value>
   </data>
   <data name="BattlegroundsPreLobby_ResetsIn_Hours" xml:space="preserve">
-    <value>{0} hours</value>
+    <value>{0}小時</value>
   </data>
   <data name="BattlegroundsPreLobby_ResetsIn_LessThanTwoHours" xml:space="preserve">
-    <value>less than 2 hours</value>
+    <value>不到2小時</value>
   </data>
   <data name="BattlegroundsPreLobby_Tier7Description" xml:space="preserve">
-    <value>Data-driven features that enhance the overlay while you play.</value>
+    <value>在你遊玩時增強overlay的數據驅動功能。</value>
   </data>
   <data name="BattlegroundsPreLobby_BecomeSubscriber" xml:space="preserve">
-    <value>Become a Subscriber</value>
+    <value>成為訂閱者</value>
   </data>
   <data name="BattlegroundsPreLobby_Subscribed_Thanks" xml:space="preserve">
-    <value>Thanks for being a subscriber!</value>
+    <value>感謝你成為訂閱者！</value>
   </data>
   <data name="BattlegroundsPreLobby_Subscribed_Tier7Access" xml:space="preserve">
-    <value>As a subscriber you get to use the data-driven Tier7 features in all your matches.</value>
+    <value>身為訂閱者，你可以在所有對戰中使用數據驅動的 Tier7 功能。</value>
   </data>
   <data name="BattlegroundsPreLobby_Subscribed_AllTimeMMR" xml:space="preserve">
     <value>All-time highest MMR</value>
@@ -4061,7 +4061,7 @@
     <value>GO TO MY STATS</value>
   </data>
   <data name="BattlegroundsPreLobby_Subscribed_GoToMyStats" xml:space="preserve">
-    <value>Go to My Stats</value>
+    <value>前往我的數據</value>
   </data>
   <data name="BattlegroundsHeroPicking_Hero_ArmorTierTooltip_Range" xml:space="preserve">
     <value>Armor Range: {0} - {1}</value>
@@ -4142,10 +4142,10 @@
     <value>Show menu Overlay while Hearthstone is in the background</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_EnableTier7" xml:space="preserve">
-    <value>Enable data-driven Tier7 features</value>
+    <value>啟用數據驅動的 Tier7 功能</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_ShowTier7PreLobby" xml:space="preserve">
-    <value>Show Tier7 reminder in menu (rating &amp; stats link)</value>
+    <value>在選單中顯示 Tier7 提醒（評分與數據連結）</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Label_Tier7" xml:space="preserve">
     <value>Tier7</value>
@@ -4355,10 +4355,10 @@
     <value>最終戰鬥（未看到1名玩家）</value>
   </data>
   <data name="BattlegroundsPreLobby_TrialsRemaining_Tooltip" xml:space="preserve">
-    <value>Use the data-driven Tier7 features for free in some of your matches. Subscribers get to use them in all their matches.</value>
+    <value>在你的部分對戰中免費使用數據驅動的Tier7功能。訂閱者可在所有對戰中使用。</value>
   </data>
   <data name="BattlegroundsPreLobby_TrialsRemaining_Tooltip_Max" xml:space="preserve">
-    <value>Use the data-driven Tier7 features for free in {0} matches each week. Subscribers get to use them in all their matches.</value>
+    <value>每週可在{0}場對戰中免費使用數據驅動的Tier7功能。訂閱者可在所有對戰中使用。</value>
   </data>
   <data name="Toast_Mulligan_NotOnWebsite" xml:space="preserve">
     <value>Not on website</value>
@@ -4640,10 +4640,10 @@
     <value>Comp Guides</value>
   </data>
   <data name="Battlegrounds_CompGuide_CoreCards_Subscribe_Tooltip" xml:space="preserve">
-    <value>Subscribe to HSReplay.net to see 1st place lineups with the core cards right on this screen!</value>
+    <value>訂閱HSReplay.net，即可在此畫面上直接查看包含核心牌卡的第一名陣容！</value>
   </data>
   <data name="Battlegrounds_CompGuides_Subscribe_Tooltip" xml:space="preserve">
-    <value>Subscribe to HSReplay.net to filter the guide list by minion types and see the tiers for each comp right here while playing!</value>
+    <value>訂閱HSReplay.net，即可依手下類型篩選指南清單，並在遊玩時直接在此查看各陣容的等級！</value>
   </data>
   <data name="Battlegrounds_CompGuides_Tier7_Mode" xml:space="preserve">
     <value>Tier7 Version</value>
