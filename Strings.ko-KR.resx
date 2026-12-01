@@ -4003,11 +4003,11 @@
   <data name="BattlegroundsPreLobby_AnonymousTooltip_Top" xml:space="preserve">
     <value>HSReplay.net에 로그인하여 선택율, 평균 순위, 방어도 티어 등을 확인하세요!</value>
   </data>
-  <data name="BattlegroundsPreLobby_AnonymousTooltip_Bottom" xml:space="preserve">
-    <value>Tier7 무제한 사용을 위해 구독하세요.</value>
+  <data name="BattlegroundsPreLobby_AnonymousTooltip_Subscribe" xml:space="preserve">
+    <value>무제한 사용을 위해 HSReplay.net을 구독하세요.</value>
   </data>
   <data name="BattlegroundsPreLobby_InteractivePanel_Header" xml:space="preserve">
-    <value>Tier7 전장 오버레이</value>
+    <value>데이터 기반 Tier7 기능</value>
   </data>
   <data name="BattlegroundsPreLobby_InteractivePanel_Loading" xml:space="preserve">
     <value>로딩 중...</value>
@@ -4024,19 +4024,43 @@
   <data name="BattlegroundsPreLobby_TrialsRemaining" xml:space="preserve">
     <value>남은 사용 횟수:</value>
   </data>
+  <data name="BattlegroundsPreLobby_MatchesRemaining" xml:space="preserve">
+    <value>남은 매치:</value>
+  </data>
   <data name="BattlegroundsPreLobby_TrialsResetsIn" xml:space="preserve">
     <value>재설정</value>
   </data>
-  <data name="BattlegroundsPreLobby_Join" xml:space="preserve">
-    <value>제한 없는 사용을 위한 Tier7 가입.</value>
+  <data name="BattlegroundsPreLobby_ResetsIn" xml:space="preserve">
+    <value>{0} 후 재설정</value>
   </data>
-  <data name="BattlegroundsPreLobby_Subscribed_Tier7" xml:space="preserve">
-    <value>Tier7을 구독하였습니다!</value>
+  <data name="BattlegroundsPreLobby_ResetsIn_Days" xml:space="preserve">
+    <value>{0}일</value>
+  </data>
+  <data name="BattlegroundsPreLobby_ResetsIn_Hours" xml:space="preserve">
+    <value>{0}시간</value>
+  </data>
+  <data name="BattlegroundsPreLobby_ResetsIn_LessThanTwoHours" xml:space="preserve">
+    <value>2시간 미만</value>
+  </data>
+  <data name="BattlegroundsPreLobby_Tier7Description" xml:space="preserve">
+    <value>플레이하는 동안 오버레이를 강화하는 데이터 기반 기능입니다.</value>
+  </data>
+  <data name="BattlegroundsPreLobby_BecomeSubscriber" xml:space="preserve">
+    <value>구독자 되기</value>
+  </data>
+  <data name="BattlegroundsPreLobby_Subscribed_Thanks" xml:space="preserve">
+    <value>구독해 주셔서 감사합니다!</value>
+  </data>
+  <data name="BattlegroundsPreLobby_Subscribed_Tier7Access" xml:space="preserve">
+    <value>구독자는 모든 매치에서 데이터 기반 Tier7 기능을 사용할 수 있습니다.</value>
   </data>
   <data name="BattlegroundsPreLobby_Subscribed_AllTimeMMR" xml:space="preserve">
     <value>역대 최고 MMR</value>
   </data>
   <data name="BattlegroundsPreLobby_Subscribed_MyStats" xml:space="preserve">
+    <value>내 통계로 이동</value>
+  </data>
+  <data name="BattlegroundsPreLobby_Subscribed_GoToMyStats" xml:space="preserve">
     <value>내 통계로 이동</value>
   </data>
   <data name="BattlegroundsHeroPicking_Hero_ArmorTierTooltip_Range" xml:space="preserve">
@@ -4118,10 +4142,10 @@
     <value>하스스톤이 백그라운드에서 실행 중일 때도 오버레이 표시하기</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_EnableTier7" xml:space="preserve">
-    <value>Tier7 오버레이 활성화</value>
+    <value>데이터 기반 Tier7 기능 활성화</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_ShowTier7PreLobby" xml:space="preserve">
-    <value>메뉴에 Tier7 표시 (MMR &amp; 통계)</value>
+    <value>메뉴에 Tier7 알림 표시 (평점 및 통계 링크)</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Label_Tier7" xml:space="preserve">
     <value>Tier7</value>
@@ -4270,9 +4294,6 @@
   <data name="BattlegroundsPreLobby_RefreshSubscription" xml:space="preserve">
     <value>새로 고침</value>
   </data>
-  <data name="Options_HSReplay_Account_Subscription_Tier7" xml:space="preserve">
-    <value>Tier7 구독</value>
-  </data>
   <data name="Options_HSReplay_Account_Subscription_Generic" xml:space="preserve">
     <value>HSReplay.net 구독하기</value>
   </data>
@@ -4312,9 +4333,6 @@
   <data name="BattlegroundsPreLobby_Authenticated_TrialsResetsIn" xml:space="preserve">
     <value>재설정</value>
   </data>
-  <data name="BattlegroundsPreLobby_Authenticated_Join" xml:space="preserve">
-    <value>제한 없는 사용을 위한 Tier7 가입.</value>
-  </data>
   <data name="ConstructedMulliganGuide_VisibilityToggle_Hide" xml:space="preserve">
     <value>멀리건 가이드 숨기기</value>
   </data>
@@ -4337,7 +4355,10 @@
     <value>마지막 전투 (한 명 보이지 않음)</value>
   </data>
   <data name="BattlegroundsPreLobby_TrialsRemaining_Tooltip" xml:space="preserve">
-    <value>한정된 횟수의 게임에서 티어7 오버레이를 무료로 써보세요. 주기적으로 추가 횟수가 제공됩니다.</value>
+    <value>일부 대전에서 데이터 기반 Tier7 기능을 무료로 사용하세요. 구독자는 모든 대전에서 해당 기능을 사용할 수 있습니다.</value>
+  </data>
+  <data name="BattlegroundsPreLobby_TrialsRemaining_Tooltip_Max" xml:space="preserve">
+    <value>매주 {0}회의 대전에서 데이터 기반 Tier7 기능을 무료로 사용하세요. 구독자는 모든 대전에서 해당 기능을 사용할 수 있습니다.</value>
   </data>
   <data name="Toast_Mulligan_NotOnWebsite" xml:space="preserve">
     <value>웹사이트에 없음</value>
@@ -4618,11 +4639,11 @@
   <data name="Battlegrounds_CompGuides_Title" xml:space="preserve">
     <value>조합 가이드</value>
   </data>
-  <data name="Battlegrounds_CompGuide_CoreCards_Tier7_Tooltip" xml:space="preserve">
-    <value>이 화면에서 핵심 카드가 포함된 1위 라인업을 바로 확인하려면 티어7을 구독하세요!</value>
+  <data name="Battlegrounds_CompGuide_CoreCards_Subscribe_Tooltip" xml:space="preserve">
+    <value>이 화면에서 핵심 카드가 포함된 1위 라인업을 바로 확인하려면 HSReplay.net을 구독하세요!</value>
   </data>
-  <data name="Battlegrounds_CompGuides_Tier7_Tooltip" xml:space="preserve">
-    <value>Subscribe to Tier7 to filter the guide list by minion types and see the tiers for each comp right here while playing!</value>
+  <data name="Battlegrounds_CompGuides_Subscribe_Tooltip" xml:space="preserve">
+    <value>플레이하는 동안 이 화면에서 하수인 종류별로 가이드 목록을 필터링하고 각 조합의 티어를 바로 확인하려면 HSReplay.net을 구독하세요!</value>
   </data>
   <data name="Battlegrounds_CompGuides_Tier7_Mode" xml:space="preserve">
     <value>Tier7 버전</value>
@@ -4904,6 +4925,9 @@
     <value>가루</value>
   </data>
   <data name="BattlegroundsPreLobby_SaleTag" xml:space="preserve">
+    <value>할인!</value>
+  </data>
+  <data name="BattlegroundsPreLobby_SaleTag_Uppercase" xml:space="preserve">
     <value>할인!</value>
   </data>
   <data name="BattlegroundsPreLobby_SaleTooltip_Title" xml:space="preserve">

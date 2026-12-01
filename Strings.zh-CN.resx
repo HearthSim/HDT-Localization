@@ -4003,11 +4003,11 @@
   <data name="BattlegroundsPreLobby_AnonymousTooltip_Top" xml:space="preserve">
     <value>登录到 HSReplay.net 查看选取率，平均排名等信息！</value>
   </data>
-  <data name="BattlegroundsPreLobby_AnonymousTooltip_Bottom" xml:space="preserve">
-    <value>订阅Tier7以解锁无限制的使用。</value>
+  <data name="BattlegroundsPreLobby_AnonymousTooltip_Subscribe" xml:space="preserve">
+    <value>订阅HSReplay.net以解锁无限制的使用。</value>
   </data>
   <data name="BattlegroundsPreLobby_InteractivePanel_Header" xml:space="preserve">
-    <value>Tier7酒馆战棋内嵌</value>
+    <value>数据驱动的Tier7功能</value>
   </data>
   <data name="BattlegroundsPreLobby_InteractivePanel_Loading" xml:space="preserve">
     <value>读取中……</value>
@@ -4024,20 +4024,44 @@
   <data name="BattlegroundsPreLobby_TrialsRemaining" xml:space="preserve">
     <value>剩余可用：</value>
   </data>
+  <data name="BattlegroundsPreLobby_MatchesRemaining" xml:space="preserve">
+    <value>剩余比赛次数：</value>
+  </data>
   <data name="BattlegroundsPreLobby_TrialsResetsIn" xml:space="preserve">
     <value>重置</value>
   </data>
-  <data name="BattlegroundsPreLobby_Join" xml:space="preserve">
-    <value>加入Tier7以获取不受限的使用。</value>
+  <data name="BattlegroundsPreLobby_ResetsIn" xml:space="preserve">
+    <value>将在{0}后重置</value>
   </data>
-  <data name="BattlegroundsPreLobby_Subscribed_Tier7" xml:space="preserve">
-    <value>你已订阅Tier7！</value>
+  <data name="BattlegroundsPreLobby_ResetsIn_Days" xml:space="preserve">
+    <value>{0}天</value>
+  </data>
+  <data name="BattlegroundsPreLobby_ResetsIn_Hours" xml:space="preserve">
+    <value>{0}小时</value>
+  </data>
+  <data name="BattlegroundsPreLobby_ResetsIn_LessThanTwoHours" xml:space="preserve">
+    <value>不到2小时</value>
+  </data>
+  <data name="BattlegroundsPreLobby_Tier7Description" xml:space="preserve">
+    <value>数据驱动的功能，在你游戏时增强内嵌浮窗。</value>
+  </data>
+  <data name="BattlegroundsPreLobby_BecomeSubscriber" xml:space="preserve">
+    <value>成为订阅者</value>
+  </data>
+  <data name="BattlegroundsPreLobby_Subscribed_Thanks" xml:space="preserve">
+    <value>感谢您成为订阅者！</value>
+  </data>
+  <data name="BattlegroundsPreLobby_Subscribed_Tier7Access" xml:space="preserve">
+    <value>作为订阅者，你可以在所有比赛中使用数据驱动的Tier7功能。</value>
   </data>
   <data name="BattlegroundsPreLobby_Subscribed_AllTimeMMR" xml:space="preserve">
     <value>历史最高等级积分</value>
   </data>
   <data name="BattlegroundsPreLobby_Subscribed_MyStats" xml:space="preserve">
     <value>转到我的统计</value>
+  </data>
+  <data name="BattlegroundsPreLobby_Subscribed_GoToMyStats" xml:space="preserve">
+    <value>前往我的统计</value>
   </data>
   <data name="BattlegroundsHeroPicking_Hero_ArmorTierTooltip_Range" xml:space="preserve">
     <value>护甲范围：{0} - {1}</value>
@@ -4118,10 +4142,10 @@
     <value>当炉石传说处于后台时显示菜单内嵌</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_EnableTier7" xml:space="preserve">
-    <value>启用Tier7内嵌</value>
+    <value>启用数据驱动的Tier7功能</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_ShowTier7PreLobby" xml:space="preserve">
-    <value>在菜单中显示 Tier7（等级积分 &amp; 统计）</value>
+    <value>在菜单中显示Tier7提醒（评分和统计链接）</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Label_Tier7" xml:space="preserve">
     <value>Tier7</value>
@@ -4270,9 +4294,6 @@
   <data name="BattlegroundsPreLobby_RefreshSubscription" xml:space="preserve">
     <value>刷新</value>
   </data>
-  <data name="Options_HSReplay_Account_Subscription_Tier7" xml:space="preserve">
-    <value>你已订阅Tier7</value>
-  </data>
   <data name="Options_HSReplay_Account_Subscription_Generic" xml:space="preserve">
     <value>订阅到 HSReplay.net</value>
   </data>
@@ -4312,9 +4333,6 @@
   <data name="BattlegroundsPreLobby_Authenticated_TrialsResetsIn" xml:space="preserve">
     <value>重置</value>
   </data>
-  <data name="BattlegroundsPreLobby_Authenticated_Join" xml:space="preserve">
-    <value>加入Tier7以获得无限制的访问</value>
-  </data>
   <data name="ConstructedMulliganGuide_VisibilityToggle_Hide" xml:space="preserve">
     <value>隐藏换牌指南</value>
   </data>
@@ -4337,7 +4355,10 @@
     <value>最终战斗（1名玩家未出现）</value>
   </data>
   <data name="BattlegroundsPreLobby_TrialsRemaining_Tooltip" xml:space="preserve">
-    <value>在限定次数对局中免费体验内嵌Tier7会员，我们会定期赠送您更多。</value>
+    <value>在你的部分对局中免费使用基于数据的Tier7功能。订阅用户可在所有对局中使用它们。</value>
+  </data>
+  <data name="BattlegroundsPreLobby_TrialsRemaining_Tooltip_Max" xml:space="preserve">
+    <value>每周可在{0}场对局中免费使用基于数据的Tier7功能。订阅用户可在所有对局中使用它们。</value>
   </data>
   <data name="Toast_Mulligan_NotOnWebsite" xml:space="preserve">
     <value>不在站点</value>
@@ -4618,11 +4639,11 @@
   <data name="Battlegrounds_CompGuides_Title" xml:space="preserve">
     <value>流派指南</value>
   </data>
-  <data name="Battlegrounds_CompGuide_CoreCards_Tier7_Tooltip" xml:space="preserve">
-    <value>订阅Tier7，即可在此屏幕上看到包含核心卡的第一名战队！</value>
+  <data name="Battlegrounds_CompGuide_CoreCards_Subscribe_Tooltip" xml:space="preserve">
+    <value>订阅HSReplay.net，即可在此屏幕上看到包含核心卡的第一名战队！</value>
   </data>
-  <data name="Battlegrounds_CompGuides_Tier7_Tooltip" xml:space="preserve">
-    <value>订阅Tier7，即可按随从类型过滤流派指南列表，并在游戏时查看每个流派的梯队水平！</value>
+  <data name="Battlegrounds_CompGuides_Subscribe_Tooltip" xml:space="preserve">
+    <value>订阅HSReplay.net，即可按随从类型过滤指南列表，并在游戏时在此查看每个流派的梯队水平！</value>
   </data>
   <data name="Battlegrounds_CompGuides_Tier7_Mode" xml:space="preserve">
     <value>Tier7 版本</value>
@@ -4904,6 +4925,9 @@
     <value>奥术之尘</value>
   </data>
   <data name="BattlegroundsPreLobby_SaleTag" xml:space="preserve">
+    <value>促销！</value>
+  </data>
+  <data name="BattlegroundsPreLobby_SaleTag_Uppercase" xml:space="preserve">
     <value>促销！</value>
   </data>
   <data name="BattlegroundsPreLobby_SaleTooltip_Title" xml:space="preserve">

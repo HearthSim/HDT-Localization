@@ -4003,11 +4003,11 @@
   <data name="BattlegroundsPreLobby_AnonymousTooltip_Top" xml:space="preserve">
     <value>Logue no HSReplay.net para obter Taxas de Escolha, Colocações Médias e muito mais!</value>
   </data>
-  <data name="BattlegroundsPreLobby_AnonymousTooltip_Bottom" xml:space="preserve">
-    <value>Inscreva-se no Tier7 para uso ilimitado.</value>
+  <data name="BattlegroundsPreLobby_AnonymousTooltip_Subscribe" xml:space="preserve">
+    <value>Inscreva-se no HSReplay.net para uso ilimitado.</value>
   </data>
   <data name="BattlegroundsPreLobby_InteractivePanel_Header" xml:space="preserve">
-    <value>Campos de Batalha Tier7</value>
+    <value>Recursos do Tier7 baseados em dados</value>
   </data>
   <data name="BattlegroundsPreLobby_InteractivePanel_Loading" xml:space="preserve">
     <value>Carregando...</value>
@@ -4024,20 +4024,44 @@
   <data name="BattlegroundsPreLobby_TrialsRemaining" xml:space="preserve">
     <value>Uso restante:</value>
   </data>
+  <data name="BattlegroundsPreLobby_MatchesRemaining" xml:space="preserve">
+    <value>Partidas restantes:</value>
+  </data>
   <data name="BattlegroundsPreLobby_TrialsResetsIn" xml:space="preserve">
     <value>Reseta em</value>
   </data>
-  <data name="BattlegroundsPreLobby_Join" xml:space="preserve">
-    <value>Junte-se ao Tier7 para uso ilimitado.</value>
+  <data name="BattlegroundsPreLobby_ResetsIn" xml:space="preserve">
+    <value>Reseta em {0}</value>
   </data>
-  <data name="BattlegroundsPreLobby_Subscribed_Tier7" xml:space="preserve">
-    <value>Você está inscrito no Tier7!</value>
+  <data name="BattlegroundsPreLobby_ResetsIn_Days" xml:space="preserve">
+    <value>{0} dias</value>
+  </data>
+  <data name="BattlegroundsPreLobby_ResetsIn_Hours" xml:space="preserve">
+    <value>{0} horas</value>
+  </data>
+  <data name="BattlegroundsPreLobby_ResetsIn_LessThanTwoHours" xml:space="preserve">
+    <value>menos de 2 horas</value>
+  </data>
+  <data name="BattlegroundsPreLobby_Tier7Description" xml:space="preserve">
+    <value>Recursos baseados em dados que aprimoram o overlay enquanto você joga.</value>
+  </data>
+  <data name="BattlegroundsPreLobby_BecomeSubscriber" xml:space="preserve">
+    <value>Torne-se um assinante</value>
+  </data>
+  <data name="BattlegroundsPreLobby_Subscribed_Thanks" xml:space="preserve">
+    <value>Obrigado por ser um assinante!</value>
+  </data>
+  <data name="BattlegroundsPreLobby_Subscribed_Tier7Access" xml:space="preserve">
+    <value>Como assinante, você pode usar os recursos do Tier7 baseados em dados em todas as suas partidas.</value>
   </data>
   <data name="BattlegroundsPreLobby_Subscribed_AllTimeMMR" xml:space="preserve">
     <value>Maior MMR histórico</value>
   </data>
   <data name="BattlegroundsPreLobby_Subscribed_MyStats" xml:space="preserve">
     <value>VER MINHAS ESTATÍSTICAS</value>
+  </data>
+  <data name="BattlegroundsPreLobby_Subscribed_GoToMyStats" xml:space="preserve">
+    <value>Ir para minhas estatísticas</value>
   </data>
   <data name="BattlegroundsHeroPicking_Hero_ArmorTierTooltip_Range" xml:space="preserve">
     <value>Faixa de Armadura: {0} - {1}</value>
@@ -4118,10 +4142,10 @@
     <value>Mostrar menu de sobreposição com o Hearthstone em 2º plano</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_EnableTier7" xml:space="preserve">
-    <value>Habilitar sobreposição do Tier7</value>
+    <value>Ativar recursos do Tier7 baseados em dados</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_ShowTier7PreLobby" xml:space="preserve">
-    <value>Mostrar Tier7 no menu (MMR e Dados)</value>
+    <value>Mostrar lembrete do Tier7 no menu (link de avaliação e estatísticas)</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Label_Tier7" xml:space="preserve">
     <value>Tier7</value>
@@ -4270,9 +4294,6 @@
   <data name="BattlegroundsPreLobby_RefreshSubscription" xml:space="preserve">
     <value>Atualizar</value>
   </data>
-  <data name="Options_HSReplay_Account_Subscription_Tier7" xml:space="preserve">
-    <value>Inscrito no Tier7</value>
-  </data>
   <data name="Options_HSReplay_Account_Subscription_Generic" xml:space="preserve">
     <value>Inscrito no HSReplay.net</value>
   </data>
@@ -4312,9 +4333,6 @@
   <data name="BattlegroundsPreLobby_Authenticated_TrialsResetsIn" xml:space="preserve">
     <value>Reseta em</value>
   </data>
-  <data name="BattlegroundsPreLobby_Authenticated_Join" xml:space="preserve">
-    <value>Junte-se ao Tier7 para ter acesso ilimitado.</value>
-  </data>
   <data name="ConstructedMulliganGuide_VisibilityToggle_Hide" xml:space="preserve">
     <value>OCULTAR GUIA DE MULLIGAN</value>
   </data>
@@ -4337,7 +4355,10 @@
     <value>Combate Final (1 Jogador Não Visto)</value>
   </data>
   <data name="BattlegroundsPreLobby_TrialsRemaining_Tooltip" xml:space="preserve">
-    <value>Experimente a sobreposição do Tier7 gratuitamente por um número limitado de partidas. Enviaremos outras periodicamente.</value>
+    <value>Use os recursos baseados em dados do Tier7 gratuitamente em algumas das suas partidas. Assinantes podem usá-los em todas as partidas.</value>
+  </data>
+  <data name="BattlegroundsPreLobby_TrialsRemaining_Tooltip_Max" xml:space="preserve">
+    <value>Use os recursos baseados em dados do Tier7 gratuitamente em {0} partidas por semana. Assinantes podem usá-los em todas as partidas.</value>
   </data>
   <data name="Toast_Mulligan_NotOnWebsite" xml:space="preserve">
     <value>Nada no site</value>
@@ -4618,11 +4639,11 @@
   <data name="Battlegrounds_CompGuides_Title" xml:space="preserve">
     <value>Comp Guia</value>
   </data>
-  <data name="Battlegrounds_CompGuide_CoreCards_Tier7_Tooltip" xml:space="preserve">
-    <value>Assine o Tier7 para ver as formações de 1º lugar com os cards essenciais nesta tela!</value>
+  <data name="Battlegrounds_CompGuide_CoreCards_Subscribe_Tooltip" xml:space="preserve">
+    <value>Assine o HSReplay.net para ver as composições de 1º lugar com os cards principais diretamente nessa tela!</value>
   </data>
-  <data name="Battlegrounds_CompGuides_Tier7_Tooltip" xml:space="preserve">
-    <value>Subscribe to Tier7 to filter the guide list by minion types and see the tiers for each comp right here while playing!</value>
+  <data name="Battlegrounds_CompGuides_Subscribe_Tooltip" xml:space="preserve">
+    <value>Assine o HSReplay.net para filtrar a lista de guias por tipos de lacaio e ver os níveis de cada comp diretamente nessa tela enquanto joga!</value>
   </data>
   <data name="Battlegrounds_CompGuides_Tier7_Mode" xml:space="preserve">
     <value>Versão Tier7</value>
@@ -4905,6 +4926,9 @@
   </data>
   <data name="BattlegroundsPreLobby_SaleTag" xml:space="preserve">
     <value>Promoção!</value>
+  </data>
+  <data name="BattlegroundsPreLobby_SaleTag_Uppercase" xml:space="preserve">
+    <value>OFERTA!</value>
   </data>
   <data name="BattlegroundsPreLobby_SaleTooltip_Title" xml:space="preserve">
     <value>Oferta por Tempo Limitado!</value>
