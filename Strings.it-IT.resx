@@ -256,13 +256,16 @@
     <value>Vuoto...</value>
   </data>
   <data name="MainWindow_TitleBar_Options" xml:space="preserve">
-    <value>Impostazioni</value>
+    <value>impostazioni</value>
+  </data>
+  <data name="MainWindow_TitleBar_Discord" xml:space="preserve">
+    <value>discord</value>
   </data>
   <data name="MainWindow_TitleBar_Help" xml:space="preserve">
-    <value>Aiuto</value>
+    <value>aiuto</value>
   </data>
-  <data name="MainWindow_TitleBar_Donate" xml:space="preserve">
-    <value>Donazioni</value>
+  <data name="MainWindow_TitleBar_Feedback" xml:space="preserve">
+    <value>feedback</value>
   </data>
   <data name="MainWindow_Flyout_Options_Header" xml:space="preserve">
     <value>Impostazioni</value>
@@ -3443,7 +3446,7 @@
     <value>HDT v{0} richiesto: &lt;0&gt;Aggiorna ora&lt;/0&gt;</value>
   </data>
   <data name="BobsBuddyStatusMessage_Disabled" xml:space="preserve">
-    <value>Bob's Buddy will be back soon!</value>
+    <value>Bob's Buddy tornerà presto!</value>
   </data>
   <data name="BobsBuddyStatusMessage_NotEnoughData" xml:space="preserve">
     <value>Impossibile ottenere risultati accurati</value>
@@ -3668,7 +3671,7 @@
     <value>I risultati possono essere meno precisi del solito. Stiamo lavorando attivamente per migliorarli.</value>
   </data>
   <data name="BobsBuddyWarningTooltip_Disabled" xml:space="preserve">
-    <value>We're currently working on updating Bob's Buddy and it will be available again soon!</value>
+    <value>Stiamo aggiornando Bob's Buddy, che tornerà disponibile a breve!</value>
   </data>
   <data name="Enum_GameMode_Mercenaries" xml:space="preserve">
     <value>Mercenari</value>
