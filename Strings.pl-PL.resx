@@ -3442,6 +3442,9 @@
   <data name="BobsBuddyStatusMessage_UpdateRequired_UpdateNowLink" xml:space="preserve">
     <value>Wymagany HDT v{0}: &lt;0&gt;Zaktualizuj teraz&lt;/0&gt;</value>
   </data>
+  <data name="BobsBuddyStatusMessage_Disabled" xml:space="preserve">
+    <value>Bob's Buddy will be back soon!</value>
+  </data>
   <data name="BobsBuddyStatusMessage_NotEnoughData" xml:space="preserve">
     <value>Nie można uzyskać dokładnych wyników</value>
   </data>
@@ -3663,6 +3666,9 @@
   </data>
   <data name="BobsBuddyWarningTooltip_DataQuality" xml:space="preserve">
     <value>Wyniki mogą być mniej dokładne niż zwykle. Czynnie pracujemy nad poprawkami.</value>
+  </data>
+  <data name="BobsBuddyWarningTooltip_Disabled" xml:space="preserve">
+    <value>We're currently working on updating Bob's Buddy and it will be available again soon!</value>
   </data>
   <data name="Enum_GameMode_Mercenaries" xml:space="preserve">
     <value>Najemnicy</value>
