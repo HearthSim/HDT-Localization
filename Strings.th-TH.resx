@@ -3310,6 +3310,9 @@
   <data name="Overlay_Battlegrounds_Turns" xml:space="preserve">
     <value>{0} turn(s) ago</value>
   </data>
+  <data name="Overlay_Battlegrounds_Last_Opponent" xml:space="preserve">
+    <value>Last Opponent</value>
+  </data>
   <data name="DeckSetIcons_Tooltip_YOTD" xml:space="preserve">
     <value>Deck contains cards from the Galakrond's Awakening adventure.</value>
   </data>
@@ -3854,7 +3857,7 @@
     <value>Reset overlay to default</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_ResetPos_Desc" xml:space="preserve">
-    <value>Position of Battlegrounds Session will be reset to default. Are you sure?</value>
+    <value>Positions of the Battlegrounds session recap and counters will be reset to default. Are you sure?</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_ResetSession_Title" xml:space="preserve">
     <value>Reset session</value>
