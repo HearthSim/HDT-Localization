@@ -318,6 +318,9 @@
   <data name="MainWindow_StatusBarUpdate_UpdateFailed_Download" xml:space="preserve">
     <value>Auf HSReplay.net herunterladen</value>
   </data>
+  <data name="MainWindow_StatusBarUpdate_UpdateFailed_DownloadHongKong" xml:space="preserve">
+    <value>Auf lushihdt.com herunterladen</value>
+  </data>
   <data name="MainWindow_Button_StartHearthstone" xml:space="preserve">
     <value>Hearthstone / Launcher starten</value>
   </data>
@@ -3310,6 +3313,9 @@
   <data name="Overlay_Battlegrounds_Turns" xml:space="preserve">
     <value>Vor {0} Zug/Zügen</value>
   </data>
+  <data name="Overlay_Battlegrounds_Last_Opponent" xml:space="preserve">
+    <value>Letzter Gegner</value>
+  </data>
   <data name="DeckSetIcons_Tooltip_YOTD" xml:space="preserve">
     <value>Deck enthält Karten des Abenteuers 'Galakronds Erwachen'.</value>
   </data>
@@ -3854,7 +3860,7 @@
     <value>Reset overlay to default</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_ResetPos_Desc" xml:space="preserve">
-    <value>Position of Battlegrounds Session will be reset to default. Are you sure?</value>
+    <value>Die Positionen der Schlachtfeld-Sitzungsübersicht und der Zähler werden auf die Standardwerte zurückgesetzt. Bist du sicher?</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_ResetSession_Title" xml:space="preserve">
     <value>Sitzung zurücksetzen</value>
@@ -3912,6 +3918,9 @@
   </data>
   <data name="NewUserOnboarding_BackgroundMode" xml:space="preserve">
     <value>Der Deck Tracker befindet sich jetzt in deiner Taskleiste. Immer wenn du Hearthstone spielst, erscheint er automatisch. Wenn du auf Einstellungen oder Statistiken zugreifen möchtest, klicke auf das Symbol oder nutze die Verknüpfung auf deinem Desktop.</value>
+  </data>
+  <data name="NewUserOnboarding_BackgroundModeSettings" xml:space="preserve">
+    <value>Du kannst dies unter Einstellungen &gt; Tracker &gt; System ändern.</value>
   </data>
   <data name="NewUserOnboarding_GotItCloseToTray" xml:space="preserve">
     <value>Verstanden! (zur Taskleiste schließen)</value>
@@ -5631,7 +5640,7 @@
     <value>Auto-Squelch</value>
   </data>
   <data name="MessageDialogs_AutosquelchMigrated_Text" xml:space="preserve">
-    <value>Auto-Squelch ist jetzt in HDT integriert und das Plugin wurde deaktiviert. Du kannst es unter Optionen &gt; Overlay &gt; Allgemein ausschalten (aktiviere die erweiterten Optionen, um es zu sehen).</value>
+    <value>Auto-Squelch ist jetzt in HDT integriert und das Plugin wurde deaktiviert. Du kannst es unter Einstellungen &gt; Overlay &gt; Allgemein ausschalten (aktiviere Erweitert anzeigen, um es zu sehen).</value>
   </data>
   <data name="PackTracker_Booster_Unknown" xml:space="preserve">
     <value>Unbekanntes Pack ({0})</value>

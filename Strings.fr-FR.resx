@@ -318,6 +318,9 @@
   <data name="MainWindow_StatusBarUpdate_UpdateFailed_Download" xml:space="preserve">
     <value>Télécharger sur HSReplay.net</value>
   </data>
+  <data name="MainWindow_StatusBarUpdate_UpdateFailed_DownloadHongKong" xml:space="preserve">
+    <value>Télécharger sur lushihdt.com</value>
+  </data>
   <data name="MainWindow_Button_StartHearthstone" xml:space="preserve">
     <value>Démarrer lanceur / Hearthstone</value>
   </data>
@@ -3310,6 +3313,9 @@
   <data name="Overlay_Battlegrounds_Turns" xml:space="preserve">
     <value>Il y a {0} tour(s)</value>
   </data>
+  <data name="Overlay_Battlegrounds_Last_Opponent" xml:space="preserve">
+    <value>Dernier adversaire</value>
+  </data>
   <data name="DeckSetIcons_Tooltip_YOTD" xml:space="preserve">
     <value>Le deck contient des cartes de l'aventure Le Réveil de Galakrond.</value>
   </data>
@@ -3854,7 +3860,7 @@
     <value>Réinitialiser l'overlay</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_ResetPos_Desc" xml:space="preserve">
-    <value>Position of Battlegrounds Session will be reset to default. Are you sure?</value>
+    <value>Les positions du récapitulatif de session de Champs de bataille et des compteurs seront réinitialisées par défaut. Êtes-vous sûr ?</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_ResetSession_Title" xml:space="preserve">
     <value>Réinitialiser la session</value>
@@ -3912,6 +3918,9 @@
   </data>
   <data name="NewUserOnboarding_BackgroundMode" xml:space="preserve">
     <value>Le Deck Tracker réside désormais dans votre zone de notification. Dès que vous jouez à Hearthstone, il apparaît automatiquement. Si vous avez besoin d'accéder aux paramètres ou aux statistiques, cliquez sur l'icône ou utilisez le raccourci sur votre bureau.</value>
+  </data>
+  <data name="NewUserOnboarding_BackgroundModeSettings" xml:space="preserve">
+    <value>Vous pouvez modifier cela dans Paramètres &gt; Tracker &gt; Système.</value>
   </data>
   <data name="NewUserOnboarding_GotItCloseToTray" xml:space="preserve">
     <value>Compris ! (réduire dans la zone de notification)</value>
@@ -5631,7 +5640,7 @@
     <value>Coupure automatique des emotes</value>
   </data>
   <data name="MessageDialogs_AutosquelchMigrated_Text" xml:space="preserve">
-    <value>La coupure automatique des emotes est désormais intégrée à HDT et le plugin a été désactivé. Vous pouvez la désactiver dans Options &gt; Overlay &gt; Général (activez les options avancées pour la voir).</value>
+    <value>La coupure automatique des emotes est désormais intégrée à HDT et le plugin a été désactivé. Vous pouvez la désactiver dans Paramètres &gt; Overlay &gt; Général (activez les options avancées pour la voir).</value>
   </data>
   <data name="PackTracker_Booster_Unknown" xml:space="preserve">
     <value>Paquet inconnu ({0})</value>

@@ -318,6 +318,9 @@
   <data name="MainWindow_StatusBarUpdate_UpdateFailed_Download" xml:space="preserve">
     <value>Скачать на HSReplay.net</value>
   </data>
+  <data name="MainWindow_StatusBarUpdate_UpdateFailed_DownloadHongKong" xml:space="preserve">
+    <value>Скачать на lushihdt.com</value>
+  </data>
   <data name="MainWindow_Button_StartHearthstone" xml:space="preserve">
     <value>Запуск Battle.net / Hearthstone</value>
   </data>
@@ -3310,6 +3313,9 @@
   <data name="Overlay_Battlegrounds_Turns" xml:space="preserve">
     <value>{0} ходов назад</value>
   </data>
+  <data name="Overlay_Battlegrounds_Last_Opponent" xml:space="preserve">
+    <value>Последний противник</value>
+  </data>
   <data name="DeckSetIcons_Tooltip_YOTD" xml:space="preserve">
     <value>Колода содержит карты из приключения "Пробуждение Галакронда".</value>
   </data>
@@ -3854,7 +3860,7 @@
     <value>Восстановить интерфейс по умолчанию</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_ResetPos_Desc" xml:space="preserve">
-    <value>Position of Battlegrounds Session will be reset to default. Are you sure?</value>
+    <value>Положение обзора сессии Полей сражений и счётчиков будет сброшено до стандартного. Вы уверены?</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_ResetSession_Title" xml:space="preserve">
     <value>Сбросить сессию</value>
@@ -3912,6 +3918,9 @@
   </data>
   <data name="NewUserOnboarding_BackgroundMode" xml:space="preserve">
     <value>Hearthstone Deck Tracker теперь находится в области уведомлений. Как только вы запустите Hearthstone, он появится автоматически. Если вам нужно открыть настройки или статистику, нажмите на значок или воспользуйтесь ярлыком на рабочем столе.</value>
+  </data>
+  <data name="NewUserOnboarding_BackgroundModeSettings" xml:space="preserve">
+    <value>Вы можете изменить это в «Настройки &gt; Трекер &gt; Система».</value>
   </data>
   <data name="NewUserOnboarding_GotItCloseToTray" xml:space="preserve">
     <value>Понятно! (свернуть в трей)</value>

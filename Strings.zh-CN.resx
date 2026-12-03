@@ -318,6 +318,9 @@
   <data name="MainWindow_StatusBarUpdate_UpdateFailed_Download" xml:space="preserve">
     <value>在 HSReplay.net 上下载</value>
   </data>
+  <data name="MainWindow_StatusBarUpdate_UpdateFailed_DownloadHongKong" xml:space="preserve">
+    <value>在 lushihdt.com 下载</value>
+  </data>
   <data name="MainWindow_Button_StartHearthstone" xml:space="preserve">
     <value>启动战网/炉石传说</value>
   </data>
@@ -3310,6 +3313,9 @@
   <data name="Overlay_Battlegrounds_Turns" xml:space="preserve">
     <value>{0}个回合前</value>
   </data>
+  <data name="Overlay_Battlegrounds_Last_Opponent" xml:space="preserve">
+    <value>上一位对手</value>
+  </data>
   <data name="DeckSetIcons_Tooltip_YOTD" xml:space="preserve">
     <value>包含“迦拉克隆的觉醒”冒险模式的卡牌。</value>
   </data>
@@ -3854,7 +3860,7 @@
     <value>重置内嵌窗口位置</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_ResetPos_Desc" xml:space="preserve">
-    <value>酒馆战棋对局时段窗口的位置将会被重置为默认。确定要如此吗？</value>
+    <value>酒馆战棋对局时段回顾窗口和计数器的位置将会被重置为默认。确定要如此吗？</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_ResetSession_Title" xml:space="preserve">
     <value>重置时段数据</value>
@@ -3912,6 +3918,9 @@
   </data>
   <data name="NewUserOnboarding_BackgroundMode" xml:space="preserve">
     <value>Hearthstone Deck Tracker现在驻留在你的系统托盘中。每当你游玩炉石传说时，它都会自动出现。如果你需要访问设置或统计，请点击图标或使用桌面上的快捷方式。</value>
+  </data>
+  <data name="NewUserOnboarding_BackgroundModeSettings" xml:space="preserve">
+    <value>你可以在“设置 &gt; 追踪器 &gt; 系统”中更改此项。</value>
   </data>
   <data name="NewUserOnboarding_GotItCloseToTray" xml:space="preserve">
     <value>了解了！(最小化至托盘区)</value>
@@ -5631,7 +5640,7 @@
     <value>自动无视</value>
   </data>
   <data name="MessageDialogs_AutosquelchMigrated_Text" xml:space="preserve">
-    <value>自动无视现已内置于HDT中，相关插件已被禁用。你可以在选项 &gt; 内嵌浮窗 &gt; 常规中将其关闭（需启用高级选项才能看到）。</value>
+    <value>自动无视现已内置于HDT中，相关插件已被禁用。你可以在设置 &gt; 内嵌浮窗 &gt; 常规中将其关闭（勾选显示高级选项才能看到）。</value>
   </data>
   <data name="PackTracker_Booster_Unknown" xml:space="preserve">
     <value>未知卡牌包（{0}）</value>

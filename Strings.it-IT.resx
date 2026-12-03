@@ -318,6 +318,9 @@
   <data name="MainWindow_StatusBarUpdate_UpdateFailed_Download" xml:space="preserve">
     <value>Download on HSReplay.net</value>
   </data>
+  <data name="MainWindow_StatusBarUpdate_UpdateFailed_DownloadHongKong" xml:space="preserve">
+    <value>Scarica da lushihdt.com</value>
+  </data>
   <data name="MainWindow_Button_StartHearthstone" xml:space="preserve">
     <value>Avvia Hearthstone</value>
   </data>
@@ -3310,6 +3313,9 @@
   <data name="Overlay_Battlegrounds_Turns" xml:space="preserve">
     <value>{0} turno(i) fa</value>
   </data>
+  <data name="Overlay_Battlegrounds_Last_Opponent" xml:space="preserve">
+    <value>Ultimo avversario</value>
+  </data>
   <data name="DeckSetIcons_Tooltip_YOTD" xml:space="preserve">
     <value>Il mazzo contiene carte dell'avventura 'Risveglio di Galakrond'.</value>
   </data>
@@ -3854,7 +3860,7 @@
     <value>Ripristina alle impostazioni predefinite l'overlay</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_ResetPos_Desc" xml:space="preserve">
-    <value>Position of Battlegrounds Session will be reset to default. Are you sure?</value>
+    <value>Le posizioni del riepilogo della sessione di Battaglia e dei contatori saranno ripristinate ai valori predefiniti. Sei sicuro?</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_ResetSession_Title" xml:space="preserve">
     <value>Reset sessione</value>
@@ -3912,6 +3918,9 @@
   </data>
   <data name="NewUserOnboarding_BackgroundMode" xml:space="preserve">
     <value>Il Deck Tracker ora risiede nella barra delle applicazioni. Ogni volta che giochi a Hearthstone, apparirà automaticamente. Se hai bisogno di accedere alle impostazioni o alle statistiche, clicca sull'icona o usa il collegamento sul Desktop.</value>
+  </data>
+  <data name="NewUserOnboarding_BackgroundModeSettings" xml:space="preserve">
+    <value>Puoi modificarlo in Impostazioni &gt; Tracker &gt; Sistema.</value>
   </data>
   <data name="NewUserOnboarding_GotItCloseToTray" xml:space="preserve">
     <value>Ho capito! (riduci ad icona)</value>
@@ -5631,7 +5640,7 @@
     <value>Silenziamento automatico</value>
   </data>
   <data name="MessageDialogs_AutosquelchMigrated_Text" xml:space="preserve">
-    <value>Il silenziamento automatico è ora integrato in HDT e il plugin è stato disattivato. Puoi disattivarlo in Opzioni &gt; Overlay &gt; Generale (attiva le opzioni avanzate per vederlo).</value>
+    <value>Il silenziamento automatico è ora integrato in HDT e il plugin è stato disattivato. Puoi disattivarlo in Impostazioni &gt; Overlay &gt; Generale (attiva Mostra avanzate per vederlo).</value>
   </data>
   <data name="PackTracker_Booster_Unknown" xml:space="preserve">
     <value>Bustina sconosciuta ({0})</value>

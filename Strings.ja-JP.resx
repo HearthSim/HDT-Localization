@@ -318,6 +318,9 @@
   <data name="MainWindow_StatusBarUpdate_UpdateFailed_Download" xml:space="preserve">
     <value>HSReplay.net でダウンロード</value>
   </data>
+  <data name="MainWindow_StatusBarUpdate_UpdateFailed_DownloadHongKong" xml:space="preserve">
+    <value>lushihdt.comでダウンロード</value>
+  </data>
   <data name="MainWindow_Button_StartHearthstone" xml:space="preserve">
     <value>ランチャーを起動/ハースストーン</value>
   </data>
@@ -3310,6 +3313,9 @@
   <data name="Overlay_Battlegrounds_Turns" xml:space="preserve">
     <value>{0} ターン前</value>
   </data>
+  <data name="Overlay_Battlegrounds_Last_Opponent" xml:space="preserve">
+    <value>直前の対戦相手</value>
+  </data>
   <data name="DeckSetIcons_Tooltip_YOTD" xml:space="preserve">
     <value>デッキには"ガラクロンドの目覚め"のカードが含まれています。</value>
   </data>
@@ -3854,7 +3860,7 @@
     <value>Reset overlay to default</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_ResetPos_Desc" xml:space="preserve">
-    <value>Position of Battlegrounds Session will be reset to default. Are you sure?</value>
+    <value>バトルグラウンドのセッション要約とカウンターの位置がデフォルトにリセットされます。よろしいですか？</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_ResetSession_Title" xml:space="preserve">
     <value>Reset session</value>
@@ -3912,6 +3918,9 @@
   </data>
   <data name="NewUserOnboarding_BackgroundMode" xml:space="preserve">
     <value>Deck Trackerはシステムトレイに常駐するようになりました。Hearthstoneをプレイすると自動的に表示されます。設定や統計にアクセスしたい場合は、アイコンをクリックするか、デスクトップのショートカットを使用してください。</value>
+  </data>
+  <data name="NewUserOnboarding_BackgroundModeSettings" xml:space="preserve">
+    <value>この設定は「設定」&gt;「Tracker」&gt;「システム」から変更できます。</value>
   </data>
   <data name="NewUserOnboarding_GotItCloseToTray" xml:space="preserve">
     <value>分かりました！（トレイに最小化）</value>
@@ -5631,7 +5640,7 @@
     <value>自動で黙らせる</value>
   </data>
   <data name="MessageDialogs_AutosquelchMigrated_Text" xml:space="preserve">
-    <value>自動黙らせ機能がHDTに組み込まれ、プラグインは無効になりました。オプション &gt; オーバーレイ &gt; 一般（詳細オプションを有効にすると表示されます）でオフにできます。</value>
+    <value>Autosquelch機能がHDTに組み込まれ、プラグインは無効化されました。設定 &gt; オーバーレイ &gt; 全般（「詳細設定を表示」にチェックを入れると表示されます）からオフにできます。</value>
   </data>
   <data name="PackTracker_Booster_Unknown" xml:space="preserve">
     <value>不明なパック（{0}）</value>

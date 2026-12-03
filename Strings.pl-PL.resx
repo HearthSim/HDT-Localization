@@ -318,6 +318,9 @@
   <data name="MainWindow_StatusBarUpdate_UpdateFailed_Download" xml:space="preserve">
     <value>Download on HSReplay.net</value>
   </data>
+  <data name="MainWindow_StatusBarUpdate_UpdateFailed_DownloadHongKong" xml:space="preserve">
+    <value>Pobierz z lushihdt.com</value>
+  </data>
   <data name="MainWindow_Button_StartHearthstone" xml:space="preserve">
     <value>Uruchom Hearthstone</value>
   </data>
@@ -3310,6 +3313,9 @@
   <data name="Overlay_Battlegrounds_Turns" xml:space="preserve">
     <value>{0} tur(y) temu</value>
   </data>
+  <data name="Overlay_Battlegrounds_Last_Opponent" xml:space="preserve">
+    <value>Ostatni przeciwnik</value>
+  </data>
   <data name="DeckSetIcons_Tooltip_YOTD" xml:space="preserve">
     <value>Talia zawiera karty z przygody "Przebudzenie Galakronda".</value>
   </data>
@@ -3854,7 +3860,7 @@
     <value>Przywróć domyślną nakładkę</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_ResetPos_Desc" xml:space="preserve">
-    <value>Position of Battlegrounds Session will be reset to default. Are you sure?</value>
+    <value>Pozycje podsumowania sesji Ustawki oraz liczników zostaną zresetowane do ustawień domyślnych. Jesteś pewien?</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_ResetSession_Title" xml:space="preserve">
     <value>Zresetuj sesję</value>
@@ -3912,6 +3918,9 @@
   </data>
   <data name="NewUserOnboarding_BackgroundMode" xml:space="preserve">
     <value>Deck Tracker znajduje się teraz w zasobniku systemowym. Zawsze gdy zagrasz w Hearthstone, pojawi się automatycznie. Jeśli zechcesz uzyskać dostęp do ustawień lub statystyk, kliknij ikonę lub użyj skrótu na pulpicie.</value>
+  </data>
+  <data name="NewUserOnboarding_BackgroundModeSettings" xml:space="preserve">
+    <value>Możesz to zmienić w Ustawienia &gt; Tracker &gt; System.</value>
   </data>
   <data name="NewUserOnboarding_GotItCloseToTray" xml:space="preserve">
     <value>Got it! (close to tray)</value>
@@ -5631,7 +5640,7 @@
     <value>Autowyciszanie</value>
   </data>
   <data name="MessageDialogs_AutosquelchMigrated_Text" xml:space="preserve">
-    <value>Autosquelch jest teraz wbudowany w HDT, a wtyczka została wyłączona. Możesz go wyłączyć w Opcje &gt; Nakładka &gt; Ogólne (włącz opcje zaawansowane, aby go zobaczyć).</value>
+    <value>Autosquelch jest teraz wbudowany w HDT, a wtyczka została wyłączona. Możesz go wyłączyć w Ustawienia &gt; Nakładka &gt; Ogólne (zaznacz Pokaż zaawansowane, aby go zobaczyć).</value>
   </data>
   <data name="PackTracker_Booster_Unknown" xml:space="preserve">
     <value>Nieznany zestaw ({0})</value>

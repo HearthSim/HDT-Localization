@@ -318,6 +318,9 @@
   <data name="MainWindow_StatusBarUpdate_UpdateFailed_Download" xml:space="preserve">
     <value>Download on HSReplay.net</value>
   </data>
+  <data name="MainWindow_StatusBarUpdate_UpdateFailed_DownloadHongKong" xml:space="preserve">
+    <value>ดาวน์โหลดที่ lushihdt.com</value>
+  </data>
   <data name="MainWindow_Button_StartHearthstone" xml:space="preserve">
     <value>Start Launcher / Hearthstone</value>
   </data>
@@ -3310,6 +3313,9 @@
   <data name="Overlay_Battlegrounds_Turns" xml:space="preserve">
     <value>{0} turn(s) ago</value>
   </data>
+  <data name="Overlay_Battlegrounds_Last_Opponent" xml:space="preserve">
+    <value>คู่ต่อสู้คนล่าสุด</value>
+  </data>
   <data name="DeckSetIcons_Tooltip_YOTD" xml:space="preserve">
     <value>Deck contains cards from the Galakrond's Awakening adventure.</value>
   </data>
@@ -3854,7 +3860,7 @@
     <value>Reset overlay to default</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_ResetPos_Desc" xml:space="preserve">
-    <value>Position of Battlegrounds Session will be reset to default. Are you sure?</value>
+    <value>ตำแหน่งของสรุปเซสชัน Battlegrounds และเคาน์เตอร์จะถูกรีเซ็ตเป็นค่าเริ่มต้น คุณแน่ใจหรือไม่?</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_ResetSession_Title" xml:space="preserve">
     <value>Reset session</value>
@@ -3912,6 +3918,9 @@
   </data>
   <data name="NewUserOnboarding_BackgroundMode" xml:space="preserve">
     <value>ตอนนี้ Deck Tracker อยู่ในถาดระบบของคุณแล้ว เมื่อใดที่คุณเล่น Hearthstone มันจะปรากฏขึ้นโดยอัตโนมัติ หากคุณต้องการเข้าถึงการตั้งค่าหรือสถิติ ให้คลิกที่ไอคอนหรือใช้ทางลัดบนเดสก์ท็อปของคุณ</value>
+  </data>
+  <data name="NewUserOnboarding_BackgroundModeSettings" xml:space="preserve">
+    <value>คุณสามารถเปลี่ยนค่านี้ได้ที่ Settings &gt; Tracker &gt; System</value>
   </data>
   <data name="NewUserOnboarding_GotItCloseToTray" xml:space="preserve">
     <value>Got it! (close to tray)</value>
@@ -5631,7 +5640,7 @@
     <value>ปิดเสียงอิโมทอัตโนมัติ</value>
   </data>
   <data name="MessageDialogs_AutosquelchMigrated_Text" xml:space="preserve">
-    <value>ตอนนี้ฟีเจอร์ปิดการโต้ตอบอัตโนมัติรวมอยู่ใน HDT แล้ว และปลั๊กอินนี้ถูกปิดใช้งานแล้ว คุณสามารถปิดฟีเจอร์นี้ได้ที่ Options &gt; Overlay &gt; General (เปิดใช้งาน Advanced options เพื่อแสดงตัวเลือกนี้)</value>
+    <value>ตอนนี้ฟีเจอร์ปิดการโต้ตอบอัตโนมัติรวมอยู่ใน HDT แล้ว และปลั๊กอินนี้ถูกปิดใช้งานแล้ว คุณสามารถปิดฟีเจอร์นี้ได้ที่ Settings &gt; Overlay &gt; General (เลือก Show Advanced เพื่อแสดงตัวเลือกนี้)</value>
   </data>
   <data name="PackTracker_Booster_Unknown" xml:space="preserve">
     <value>แพ็กที่ไม่รู้จัก ({0})</value>

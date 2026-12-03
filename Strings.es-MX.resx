@@ -318,6 +318,9 @@
   <data name="MainWindow_StatusBarUpdate_UpdateFailed_Download" xml:space="preserve">
     <value>Download on HSReplay.net</value>
   </data>
+  <data name="MainWindow_StatusBarUpdate_UpdateFailed_DownloadHongKong" xml:space="preserve">
+    <value>Descarga en lushihdt.com</value>
+  </data>
   <data name="MainWindow_Button_StartHearthstone" xml:space="preserve">
     <value>Iniciar Launcher / Hearthstone</value>
   </data>
@@ -3310,6 +3313,9 @@
   <data name="Overlay_Battlegrounds_Turns" xml:space="preserve">
     <value>Hace {0} turno(s)</value>
   </data>
+  <data name="Overlay_Battlegrounds_Last_Opponent" xml:space="preserve">
+    <value>Último adversario</value>
+  </data>
   <data name="DeckSetIcons_Tooltip_YOTD" xml:space="preserve">
     <value>El mazo contiene cartas de la aventura El Despertar de Galakrond.</value>
   </data>
@@ -3854,7 +3860,7 @@
     <value>Reset overlay to default</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_ResetPos_Desc" xml:space="preserve">
-    <value>Position of Battlegrounds Session will be reset to default. Are you sure?</value>
+    <value>Las posiciones del resumen de sesión y los contadores de Campos de batalla se restablecerán a los valores predeterminados. ¿Estás seguro?</value>
   </data>
   <data name="Options_Overlay_Battlegrounds_Dialog_ResetSession_Title" xml:space="preserve">
     <value>Reset session</value>
@@ -3912,6 +3918,9 @@
   </data>
   <data name="NewUserOnboarding_BackgroundMode" xml:space="preserve">
     <value>El Deck Tracker ahora vive en la bandeja del sistema. Cada vez que juegues Hearthstone, aparecerá automáticamente. Si necesitas acceder a los ajustes o las estadísticas, haz clic en el ícono o usa el acceso directo en tu escritorio.</value>
+  </data>
+  <data name="NewUserOnboarding_BackgroundModeSettings" xml:space="preserve">
+    <value>Puedes cambiar esto en Ajustes &gt; Tracker &gt; Sistema.</value>
   </data>
   <data name="NewUserOnboarding_GotItCloseToTray" xml:space="preserve">
     <value>Listo (minimizar a la bandeja)</value>
@@ -5631,7 +5640,7 @@
     <value>Supresión automática</value>
   </data>
   <data name="MessageDialogs_AutosquelchMigrated_Text" xml:space="preserve">
-    <value>La supresión automática ahora está integrada en HDT y el plugin se ha desactivado. Puedes desactivarla en Opciones &gt; Overlay &gt; General (activa las opciones avanzadas para verla).</value>
+    <value>La supresión automática ahora está integrada en HDT y el plugin se ha desactivado. Puedes desactivarla en Configuración &gt; Overlay &gt; General (activa Mostrar avanzado para verla).</value>
   </data>
   <data name="PackTracker_Booster_Unknown" xml:space="preserve">
     <value>Sobre desconocido ({0})</value>
