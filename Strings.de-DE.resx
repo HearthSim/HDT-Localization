@@ -318,6 +318,9 @@
   <data name="MainWindow_StatusBarUpdate_UpdateFailed_Download" xml:space="preserve">
     <value>Auf HSReplay.net herunterladen</value>
   </data>
+  <data name="MainWindow_StatusBarUpdate_UpdateFailed_DownloadHongKong" xml:space="preserve">
+    <value>Download on lushihdt.com</value>
+  </data>
   <data name="MainWindow_Button_StartHearthstone" xml:space="preserve">
     <value>Hearthstone / Launcher starten</value>
   </data>
@@ -3915,6 +3918,9 @@
   </data>
   <data name="NewUserOnboarding_BackgroundMode" xml:space="preserve">
     <value>Der Deck Tracker befindet sich jetzt in deiner Taskleiste. Immer wenn du Hearthstone spielst, erscheint er automatisch. Wenn du auf Einstellungen oder Statistiken zugreifen möchtest, klicke auf das Symbol oder nutze die Verknüpfung auf deinem Desktop.</value>
+  </data>
+  <data name="NewUserOnboarding_BackgroundModeSettings" xml:space="preserve">
+    <value>You can change this in Settings &gt; Tracker &gt; System.</value>
   </data>
   <data name="NewUserOnboarding_GotItCloseToTray" xml:space="preserve">
     <value>Verstanden! (zur Taskleiste schließen)</value>
