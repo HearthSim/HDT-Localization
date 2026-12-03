@@ -318,6 +318,9 @@
   <data name="MainWindow_StatusBarUpdate_UpdateFailed_Download" xml:space="preserve">
     <value>Download on HSReplay.net</value>
   </data>
+  <data name="MainWindow_StatusBarUpdate_UpdateFailed_DownloadHongKong" xml:space="preserve">
+    <value>Download on lushihdt.com</value>
+  </data>
   <data name="MainWindow_Button_StartHearthstone" xml:space="preserve">
     <value>Uruchom Hearthstone</value>
   </data>
@@ -3915,6 +3918,9 @@
   </data>
   <data name="NewUserOnboarding_BackgroundMode" xml:space="preserve">
     <value>Deck Tracker znajduje się teraz w zasobniku systemowym. Zawsze gdy zagrasz w Hearthstone, pojawi się automatycznie. Jeśli zechcesz uzyskać dostęp do ustawień lub statystyk, kliknij ikonę lub użyj skrótu na pulpicie.</value>
+  </data>
+  <data name="NewUserOnboarding_BackgroundModeSettings" xml:space="preserve">
+    <value>You can change this in Settings &gt; Tracker &gt; System.</value>
   </data>
   <data name="NewUserOnboarding_GotItCloseToTray" xml:space="preserve">
     <value>Got it! (close to tray)</value>
