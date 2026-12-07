@@ -1,0 +1,42 @@
+name: Merge Crowdin updates
+
+on:
+  schedule:
+    # UTC, off the top of the hour to avoid delayed or dropped runs (https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)
+    - cron: "33 4 * * *"
+  workflow_dispatch:
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+      pull-requests: write
+
+    steps:
+      - name: Merge Crowdin pull requests
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          prs=$(gh pr list --state open --json number,headRefName,isCrossRepository \
+            --jq '.[] | select(.isCrossRepository | not) | select(.headRefName == "l10n") | .number')
+          if [ -z "$prs" ]; then
+            echo "No Crowdin pull requests to merge"
+            exit 0
+          fi
+
+          failed=0
+          for pr in $prs; do
+            # never merge changes to the English source strings or anything else
+            unexpected=$(gh pr view "$pr" --json files \
+              --jq '.files[].path | select(test("^Strings\\.[a-z]{2}-[A-Z]{2}\\.resx$") | not)')
+            if [ -n "$unexpected" ]; then
+              echo "::error::#$pr changes files other than translations: $unexpected"
+              failed=1
+              continue
+            fi
+            gh pr merge "$pr" --squash || failed=1
+          done
+          exit $failed
