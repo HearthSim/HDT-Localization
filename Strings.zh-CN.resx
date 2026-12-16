@@ -3910,26 +3910,29 @@
   <data name="NewUserOnboarding_WelcomeBackTo" xml:space="preserve">
     <value>欢迎回到</value>
   </data>
+  <data name="NewUserOnboarding_ReadyWhenYouPlay" xml:space="preserve">
+    <value>Ready When You Play</value>
+  </data>
   <data name="NewUserOnboarding_WelcomeTo" xml:space="preserve">
     <value>欢迎来到</value>
   </data>
   <data name="NewUserOnboarding_Preamble" xml:space="preserve">
-    <value>使用Hearthstone Deck Tracker记牌器和HSreplay.net解放你的潜能</value>
+    <value>Ready to unleash your potential?</value>
   </data>
   <data name="NewUserOnboarding_Continue" xml:space="preserve">
     <value>开始</value>
   </data>
   <data name="NewUserOnboarding_BackgroundMode" xml:space="preserve">
-    <value>Hearthstone Deck Tracker现在驻留在你的系统托盘中。每当你游玩炉石传说时，它都会自动出现。如果你需要访问设置或统计，请点击图标或使用桌面上的快捷方式。</value>
+    <value>The app now lives in your system tray. It will stay up-to-date and show the overlay automatically whenever you play Hearthstone. To access settings and stats you can either use the shortcut on your desktop, or click the icon in your tray.</value>
   </data>
   <data name="NewUserOnboarding_BackgroundModeSettings" xml:space="preserve">
-    <value>你可以在“设置 &gt; 追踪器 &gt; 系统”中更改此项。</value>
+    <value>You can switch back to the previous behavior in Settings &gt; System &gt; Background behavior.</value>
   </data>
   <data name="NewUserOnboarding_GotItCloseToTray" xml:space="preserve">
     <value>了解了！(最小化至托盘区)</value>
   </data>
-  <data name="NewUserOnboarding_BackgroundModeContinue" xml:space="preserve">
-    <value>继续</value>
+  <data name="NewUserOnboarding_ContinueToDecks" xml:space="preserve">
+    <value>Continue to Decks</value>
   </data>
   <data name="NewUserOnboarding_CloseToTray" xml:space="preserve">
     <value>关闭时隐藏到系统托盘</value>
