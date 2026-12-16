@@ -3910,26 +3910,29 @@
   <data name="NewUserOnboarding_WelcomeBackTo" xml:space="preserve">
     <value>Welcome back to</value>
   </data>
+  <data name="NewUserOnboarding_ReadyWhenYouPlay" xml:space="preserve">
+    <value>พร้อมทันทีที่คุณเล่น</value>
+  </data>
   <data name="NewUserOnboarding_WelcomeTo" xml:space="preserve">
     <value>Welcome to</value>
   </data>
   <data name="NewUserOnboarding_Preamble" xml:space="preserve">
-    <value>Unleash your potential with Hearthstone Deck Tracker and HSReplay.net</value>
+    <value>พร้อมปลดปล่อยศักยภาพของคุณแล้วหรือยัง?</value>
   </data>
   <data name="NewUserOnboarding_Continue" xml:space="preserve">
     <value>Let's Go</value>
   </data>
   <data name="NewUserOnboarding_BackgroundMode" xml:space="preserve">
-    <value>ตอนนี้ Deck Tracker อยู่ในถาดระบบของคุณแล้ว เมื่อใดที่คุณเล่น Hearthstone มันจะปรากฏขึ้นโดยอัตโนมัติ หากคุณต้องการเข้าถึงการตั้งค่าหรือสถิติ ให้คลิกที่ไอคอนหรือใช้ทางลัดบนเดสก์ท็อปของคุณ</value>
+    <value>ตอนนี้แอปจะทำงานอยู่ใน system tray ของคุณ โดยจะอัปเดตอยู่เสมอและแสดง overlay ให้อัตโนมัติทุกครั้งที่คุณเล่น Hearthstone หากต้องการเข้าถึงการตั้งค่าและสถิติ คุณสามารถใช้ช็อตคัตบนเดสก์ท็อป หรือคลิกไอคอนใน tray ของคุณได้</value>
   </data>
   <data name="NewUserOnboarding_BackgroundModeSettings" xml:space="preserve">
-    <value>คุณสามารถเปลี่ยนค่านี้ได้ที่ Settings &gt; Tracker &gt; System</value>
+    <value>คุณสามารถสลับกลับไปใช้พฤติกรรมแบบเดิมได้ที่ การตั้งค่า &gt; ระบบ &gt; พฤติกรรมเบื้องหลัง</value>
   </data>
   <data name="NewUserOnboarding_GotItCloseToTray" xml:space="preserve">
     <value>Got it! (close to tray)</value>
   </data>
-  <data name="NewUserOnboarding_BackgroundModeContinue" xml:space="preserve">
-    <value>ดำเนินการต่อ</value>
+  <data name="NewUserOnboarding_ContinueToDecks" xml:space="preserve">
+    <value>ไปยังเด็ค</value>
   </data>
   <data name="NewUserOnboarding_CloseToTray" xml:space="preserve">
     <value>ย่อลงถาดระบบ</value>
