@@ -877,6 +877,18 @@
   <data name="Options_Tracker_System_Label_BackgroundBehavior" xml:space="preserve">
     <value>Comportamento em segundo plano:</value>
   </data>
+  <data name="Options_Tracker_System_Dialog_DisableStartWithWindows_Title" xml:space="preserve">
+    <value>Also turn off Start with Windows?</value>
+  </data>
+  <data name="Options_Tracker_System_Dialog_DisableStartWithWindows_Desc" xml:space="preserve">
+    <value>Without background mode, HDT opens its window every time Windows starts.</value>
+  </data>
+  <data name="Options_Tracker_System_Dialog_DisableStartWithWindows_TurnOff" xml:space="preserve">
+    <value>Turn off</value>
+  </data>
+  <data name="Options_Tracker_System_Dialog_DisableStartWithWindows_LeaveAsIs" xml:space="preserve">
+    <value>Leave as-is</value>
+  </data>
   <data name="Enum_BackgroundBehavior_KeepRunning" xml:space="preserve">
     <value>Manter em execução em segundo plano</value>
   </data>
