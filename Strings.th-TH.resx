@@ -878,16 +878,16 @@
     <value>พฤติกรรมการทำงานเบื้องหลัง:</value>
   </data>
   <data name="Options_Tracker_System_Dialog_DisableStartWithWindows_Title" xml:space="preserve">
-    <value>Also turn off Start with Windows?</value>
+    <value>ปิดการเริ่มทำงานพร้อม Windows ด้วยหรือไม่?</value>
   </data>
   <data name="Options_Tracker_System_Dialog_DisableStartWithWindows_Desc" xml:space="preserve">
-    <value>Without background mode, HDT opens its window every time Windows starts.</value>
+    <value>หากไม่มีโหมดพื้นหลัง HDT จะเปิดหน้าต่างขึ้นมาทุกครั้งที่ Windows เริ่มทำงาน</value>
   </data>
   <data name="Options_Tracker_System_Dialog_DisableStartWithWindows_TurnOff" xml:space="preserve">
-    <value>Turn off</value>
+    <value>ปิด</value>
   </data>
   <data name="Options_Tracker_System_Dialog_DisableStartWithWindows_LeaveAsIs" xml:space="preserve">
-    <value>Leave as-is</value>
+    <value>คงไว้ตามเดิม</value>
   </data>
   <data name="Enum_BackgroundBehavior_KeepRunning" xml:space="preserve">
     <value>ทำงานต่อในเบื้องหลัง</value>
