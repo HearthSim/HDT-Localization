@@ -877,6 +877,18 @@
   <data name="Options_Tracker_System_Label_BackgroundBehavior" xml:space="preserve">
     <value>Działanie w tle:</value>
   </data>
+  <data name="Options_Tracker_System_Dialog_DisableStartWithWindows_Title" xml:space="preserve">
+    <value>Wyłączyć także uruchamianie z systemem Windows?</value>
+  </data>
+  <data name="Options_Tracker_System_Dialog_DisableStartWithWindows_Desc" xml:space="preserve">
+    <value>Bez trybu w tle HDT otwiera swoje okno przy każdym uruchomieniu systemu Windows.</value>
+  </data>
+  <data name="Options_Tracker_System_Dialog_DisableStartWithWindows_TurnOff" xml:space="preserve">
+    <value>Wyłącz</value>
+  </data>
+  <data name="Options_Tracker_System_Dialog_DisableStartWithWindows_LeaveAsIs" xml:space="preserve">
+    <value>Pozostaw bez zmian</value>
+  </data>
   <data name="Enum_BackgroundBehavior_KeepRunning" xml:space="preserve">
     <value>Pozostaw działającą w tle</value>
   </data>

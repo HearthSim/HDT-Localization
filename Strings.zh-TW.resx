@@ -877,6 +877,18 @@
   <data name="Options_Tracker_System_Label_BackgroundBehavior" xml:space="preserve">
     <value>背景行為：</value>
   </data>
+  <data name="Options_Tracker_System_Dialog_DisableStartWithWindows_Title" xml:space="preserve">
+    <value>同時關閉「隨Windows啟動」？</value>
+  </data>
+  <data name="Options_Tracker_System_Dialog_DisableStartWithWindows_Desc" xml:space="preserve">
+    <value>若未啟用背景模式，HDT會在每次Windows啟動時開啟視窗。</value>
+  </data>
+  <data name="Options_Tracker_System_Dialog_DisableStartWithWindows_TurnOff" xml:space="preserve">
+    <value>關閉</value>
+  </data>
+  <data name="Options_Tracker_System_Dialog_DisableStartWithWindows_LeaveAsIs" xml:space="preserve">
+    <value>維持原狀</value>
+  </data>
   <data name="Enum_BackgroundBehavior_KeepRunning" xml:space="preserve">
     <value>在背景持續執行</value>
   </data>
